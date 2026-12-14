@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shahbadar · Aleppo Kitchen · Abu Dhabi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14263a;--blue:#1f3d5c;--sky:#a9cbe0;--sand:#efe3cf;--cream:#faf6ef;--copper:#b5643a;--ink:#1b1b1b;--muted:#6b6458}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+header{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:90px}
+.brand{font-family:'Amiri',serif;font-size:30px;font-weight:700;letter-spacing:.5px}
+.brand span{font-size:22px;opacity:.85;margin-left:10px}
+nav ul{display:flex;gap:32px;list-style:none;font-size:15px;font-weight:600}
+.btn{display:inline-block;padding:14px 28px;border-radius:6px;font-weight:700;font-size:15px;transition:.2s}
+.btn-c{background:var(--copper);color:#fff}.btn-c:hover{background:#9c512c}
+.btn-g{border:1.5px solid rgba(255,255,255,.7);color:#fff}.btn-g:hover{background:#fff;color:var(--night)}
+.hero{background:linear-gradient(135deg,var(--night) 0%,var(--blue) 70%);color:#fff;padding:190px 0 130px;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;right:-180px;top:-120px;width:640px;height:640px;border-radius:50%;border:80px solid rgba(169,203,224,.08)}
+.hero:before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}
+.kicker{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--sky);font-weight:700}
+.hero h1{font-family:'Amiri',serif;font-size:76px;line-height:1.05;margin:18px 0 20px}
+.hero .ar{font-family:'Amiri',serif;font-size:34px;color:var(--sand);direction:rtl;text-align:left;margin-bottom:20px}
+.hero p{font-size:19px;color:#d6e3ec;max-width:540px}
+.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.rating{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:34px;backdrop-filter:blur(4px)}
+.rating b{font-family:'Amiri',serif;font-size:84px;line-height:1;display:block;color:#fff}
+.rating .st{color:#f2c36b;font-size:22px;letter-spacing:4px}
+.rating p{font-size:15px;margin-top:8px;color:#cfdde7}
+section{padding:100px 0}
+.h2{font-family:'Amiri',serif;font-size:50px;line-height:1.1;color:var(--night);margin:12px 0 18px}
+.kick2{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--copper);font-weight:700}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about p{color:var(--muted);font-size:17px;margin-bottom:14px}
+.quote-box{background:var(--sand);border-radius:16px;padding:48px;position:relative}
+.quote-box .big{font-family:'Amiri',serif;font-size:120px;line-height:.6;color:var(--copper);opacity:.35}
+.quote-box h3{font-family:'Amiri',serif;font-size:34px;color:var(--night);line-height:1.25;margin-top:10px}
+.quote-box p{color:var(--muted);margin-top:16px;font-size:15px}
+.hl{background:var(--night);color:#fff}
+.hl .h2{color:#fff}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.tile{border-top:2px solid var(--copper);padding-top:28px}
+.tile .n{font-family:'Amiri',serif;font-size:22px;color:var(--sky)}
+.tile h3{font-family:'Amiri',serif;font-size:32px;margin:6px 0 10px}
+.tile p{color:#b9c8d4;font-size:16px}
+.menu{text-align:center}
+.menu .box{max-width:760px;margin:0 auto;border:1.5px solid #d9cbb3;border-radius:18px;padding:64px 48px;background:#fff}
+.menu p{color:var(--muted);font-size:17px;margin-bottom:28px}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.info{background:#fff;border:1px solid #e6dccb;border-radius:18px;padding:44px}
+.info dl{display:grid;grid-template-columns:120px 1fr;gap:16px 20px;font-size:16px}
+.info dt{color:var(--copper);font-weight:700}
+.info dd{color:var(--ink)}
+.mapph{border-radius:18px;background:linear-gradient(135deg,var(--sand),#e4d3b6);display:grid;place-items:center;text-align:center;padding:40px;min-height:320px}
+.mapph h3{font-family:'Amiri',serif;font-size:34px;color:var(--night)}
+.mapph p{color:var(--muted);margin:10px 0 24px}
+footer{background:#0d1a28;color:#8fa3b4;padding:44px 0 30px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer .brand{color:#fff;font-size:24px}
+.credit{text-align:center;font-size:12px;color:#5f7385;margin-top:28px;border-top:1px solid #1d2f42;padding-top:18px}
+@media(max-width:900px){.hero .wrap,.about .wrap,.visit .wrap{grid-template-columns:1fr}.hero h1{font-size:52px}.grid3{grid-template-columns:1fr}nav ul{display:none}section{padding:70px 0}.hero{padding:150px 0 90px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">Shahbadar<span>شهبادار</span></a><nav><ul><li><a href="#story">Our story</a></li><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li><li><a href="#visit">العربية</a></li></ul></nav><a class="btn btn-c" href="tel:+971561261379">Reserve a table</a></div></header>
+<section class="hero"><div class="wrap"><div><div class="kicker">Syrian cuisine of Aleppo · Abu Dhabi</div><h1>The taste of Aleppo, served with love.</h1><div class="ar">نكهة حلب الأصيلة في قلب أبوظبي</div><p>Generous plates, warm hospitality and recipes from Aleppo — on Sheikh Zayed Bin Sultan Street, open until midnight.</p><div class="cta"><a class="btn btn-c" href="tel:+971561261379">Reserve a table</a><a class="btn btn-g" href="#menu">See the menu</a></div></div><div class="rating"><b>5.0</b><div class="st">★★★★★</div><p>Rated 5.0 on Google from 637 reviews</p></div></div></section>
+<section class="about" id="story"><div class="wrap"><div><div class="kick2">Our story</div><h2 class="h2">A family kitchen named after Aleppo.</h2><p>Shahba is one of the old names of Aleppo — and Shahbadar is our home for its food in Abu Dhabi.</p><p>We cook the dishes we grew up with, the Aleppian way, and serve them with the hospitality our guests write about again and again.</p><a class="btn btn-c" href="tel:+971561261379" style="margin-top:10px">Book your table</a></div><div class="quote-box"><div class="big">“</div><h3>Rated 5.0 by 637 guests on Google.</h3><p>Fresh food, big portions and service that makes you feel at home — that's what our guests come back for.</p></div></div></section>
+<section class="hl"><div class="wrap"><div class="kick2" style="color:var(--sky)">Why guests return</div><h2 class="h2">Three things we never compromise on</h2><div class="grid3"><div class="tile"><div class="n">01</div><h3>Authentic Aleppo</h3><p>Recipes from the city's kitchens, cooked the traditional way.</p></div><div class="tile"><div class="n">02</div><h3>Generous portions</h3><p>Dishes made for sharing around a full table.</p></div><div class="tile"><div class="n">03</div><h3>Warm hospitality</h3><p>A welcome that feels like being invited to a family home.</p></div></div></div></section>
+<section class="menu" id="menu"><div class="wrap"><div class="box"><div class="kick2">قائمة الطعام · Menu</div><h2 class="h2">Our menu</h2><p>The full Shahbadar menu lives here — in Arabic and English, easy to read on any phone.</p><a class="btn btn-c" href="tel:+971561261379">Call to order</a></div></div></section>
+<section class="visit" id="visit" style="padding-top:0"><div class="wrap"><div class="info"><div class="kick2">Visit us</div><h2 class="h2" style="font-size:40px">Find Shahbadar</h2><dl><dt>Address</dt><dd>Sheikh Zayed Bin Sultan St, Al Danah, Abu Dhabi</dd><dt>Phone</dt><dd><a href="tel:+971561261379">056 126 1379</a> · <a href="tel:+97122458072">02 245 8072</a></dd><dt>Email</dt><dd>Shahbadar.auh@gmail.com</dd><dt>Hours</dt><dd>Open daily until 12 AM</dd></dl></div><div class="mapph"><div><h3>Al Danah, Abu Dhabi</h3><p>Sheikh Zayed Bin Sultan Street</p><a class="btn btn-c" href="https://www.google.com/maps/search/Shahbadar+Restaurant+Abu+Dhabi">Get directions</a></div></div></div></section>
+<footer><div class="wrap"><span class="brand">Shahbadar · شهبادار</span><span>Instagram @shahbadar.ae · 056 126 1379</span></div><div class="wrap credit">Homepage concept by Hadi Moussawi · hadimoussawi.com</div></footer>
+<script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/shahbaadar-com-mqn9"}' async src="https://gc.zgo.at/count.js"></script></body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hajir Ladies Salon · Abu Dhabi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4a1f3d;--plum2:#6b2d57;--rose:#e8c4c8;--blush:#f7ece9;--cream:#fdf9f6;--gold:#b8925a;--ink:#2a1a24;--muted:#7a6670}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+header{position:sticky;top:0;z-index:5;background:rgba(253,249,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eadcd6}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--plum);letter-spacing:.5px}
+.logo small{display:block;font-family:'Tajawal';font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-top:-4px}
+nav ul{display:flex;gap:34px;list-style:none;font-size:15px}
+nav a:hover{color:var(--plum2)}
+.btn{display:inline-block;padding:14px 28px;border-radius:40px;font-weight:700;font-size:15px;transition:.2s}
+.btn-p{background:var(--plum);color:#fff}.btn-p:hover{background:var(--plum2)}
+.btn-o{border:1.5px solid var(--plum);color:var(--plum)}.btn-o:hover{background:var(--plum);color:#fff}
+.hero{background:radial-gradient(1200px 500px at 85% 10%,var(--rose),transparent 60%),linear-gradient(160deg,var(--blush),var(--cream));padding:110px 0 120px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:72px;line-height:1.02;color:var(--plum);margin:18px 0 22px;font-weight:600}
+.hero p{font-size:19px;color:var(--muted);max-width:520px}
+.ar{font-size:22px;color:var(--plum2);margin-top:14px;direction:rtl;text-align:left;font-weight:500}
+.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.badge{margin-top:34px;display:flex;align-items:center;gap:12px;font-size:15px;color:var(--ink)}
+.stars{color:var(--gold);letter-spacing:2px}
+.card{background:var(--plum);color:#fff;border-radius:28px;padding:44px 40px;box-shadow:0 30px 70px -30px rgba(74,31,61,.55);position:relative}
+.card:before{content:'';position:absolute;inset:14px;border:1px solid rgba(232,196,200,.35);border-radius:20px;pointer-events:none}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:30px;margin-bottom:18px}
+.card li{list-style:none;display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:16px}
+.card li span{color:var(--rose)}
+section{padding:100px 0}
+.sec-h{text-align:center;max-width:640px;margin:0 auto 60px}
+.sec-h h2{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--plum);font-weight:600;margin:10px 0 14px}
+.sec-h p{color:var(--muted);font-size:17px}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about h2{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--plum);line-height:1.1;margin:10px 0 20px;font-weight:600}
+.about p{color:var(--muted);font-size:17px;margin-bottom:14px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat{background:#fff;border:1px solid #eadcd6;border-radius:20px;padding:30px}
+.stat b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--plum);display:block;line-height:1}
+.stat span{color:var(--muted);font-size:14px}
+.hl{background:var(--blush)}
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.hl-item{background:#fff;border-radius:22px;padding:40px 34px;border:1px solid #eadcd6;transition:.25s}
+.hl-item:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(74,31,61,.35)}
+.ico{width:54px;height:54px;border-radius:50%;background:var(--rose);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--plum);font-weight:700;margin-bottom:22px}
+.hl-item h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--plum);margin-bottom:10px}
+.hl-item p{color:var(--muted);font-size:16px}
+.menu-box{background:var(--plum);color:#fff;border-radius:28px;padding:60px;text-align:center}
+.menu-box h2{font-family:'Cormorant Garamond',serif;font-size:44px;margin-bottom:12px}
+.menu-box p{color:var(--rose);font-size:17px;margin-bottom:28px}
+.menu-box .btn{background:#fff;color:var(--plum)}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.br{background:#fff;border:1px solid #eadcd6;border-radius:22px;padding:34px}
+.br h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--plum);margin-bottom:6px}
+.br p{color:var(--muted);font-size:15px;margin-bottom:18px}
+.br .row{display:flex;gap:10px;flex-wrap:wrap}
+.br .btn{padding:10px 18px;font-size:14px}
+footer{background:var(--ink);color:#cbb9c1;padding:50px 0 34px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .logo{color:#fff}
+.credit{border-top:1px solid #3d2a35;margin-top:30px;padding-top:20px;text-align:center;font-size:12px;color:#8f7a85}
+@media(max-width:900px){.hero .wrap,.about .wrap{grid-template-columns:1fr}.hero h1{font-size:50px}.hl-grid,.branches{grid-template-columns:1fr}nav ul{display:none}section{padding:70px 0}.menu-box{padding:40px 24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="#" class="logo">Hajir<small>Ladies Salon · صالون هاجر</small></a><nav><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#menu">Price list</a></li><li><a href="#visit">Branches</a></li></ul></nav><a class="btn btn-p" href="https://wa.me/971506120817">Book on WhatsApp</a></div></header>
+<section class="hero"><div class="wrap"><div><div class="eyebrow">Abu Dhabi · Three branches</div><h1>Beauty you can trust, close to home.</h1><p>Hair, threading, nails, Moroccan bath and bridal — at three Hajir branches across Abu Dhabi.</p><p class="ar">جمالك بين أيدٍ أمينة، في ثلاثة فروع في أبوظبي</p><div class="cta"><a class="btn btn-p" href="https://wa.me/971506120817">Book an appointment</a><a class="btn btn-o" href="#visit">Find your branch</a></div><div class="badge"><span class="stars">★★★★★</span> Rated 4.5 on Google from 441 reviews</div></div><div class="card"><h3>Our branches</h3><ul><li>Khalifa City A <span>Sector 32</span></li><li>Al Shamkhah <span>Branch</span></li><li>Al Zahiyah <span>Branch</span></li></ul><p style="margin-top:22px;color:var(--rose);font-size:15px">One number to book any branch: +971 50 612 0817</p></div></div></section>
+<section class="about" id="about"><div class="wrap"><div><div class="eyebrow">About Hajir</div><h2>A neighbourhood salon Abu Dhabi has relied on for years.</h2><p>Hajir Ladies Salon looks after women across Abu Dhabi from three branches — Khalifa City A, Al Shamkhah and Al Zahiyah.</p><p>Clients come back for careful threading, relaxing Moroccan bath rituals and a team that takes its time.</p></div><div class="stat-grid"><div class="stat"><b>3</b><span>Branches in Abu Dhabi</span></div><div class="stat"><b>441</b><span>Google reviews</span></div><div class="stat"><b>4.5</b><span>Average Google rating</span></div><div class="stat"><b>1</b><span>WhatsApp number to book</span></div></div></div></section>
+<section class="hl" id="services"><div class="wrap"><div class="sec-h"><div class="eyebrow">What we do best</div><h2>Made for your routine — and your big day</h2></div><div class="hl-grid"><div class="hl-item"><div class="ico">I</div><h3>Threading &amp; brows</h3><p>Precise, quick and gentle — the service our clients mention most.</p></div><div class="hl-item"><div class="ico">II</div><h3>Moroccan bath</h3><p>A traditional ritual to unwind, cleanse and leave your skin glowing.</p></div><div class="hl-item"><div class="ico">III</div><h3>Hair, nails &amp; bridal</h3><p>Everyday care and complete bridal preparation under one roof.</p></div></div></div></section>
+<section id="menu"><div class="wrap"><div class="menu-box"><h2>Our price list</h2><p>The full service menu and prices for all three branches live here — clear, up to date, in English and Arabic.</p><a class="btn" href="https://wa.me/971506120817">Ask about today's offers</a></div></div></section>
+<section id="visit" style="padding-top:0"><div class="wrap"><div class="sec-h"><div class="eyebrow">Visit us</div><h2>Choose your branch</h2><p>Call the branch directly or book any of them on WhatsApp.</p></div><div class="branches"><div class="br"><h3>Khalifa City A</h3><p>Sector 32, Khalifa City A, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+97125562612">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div><div class="br"><h3>Al Shamkhah</h3><p>Al Shamkhah, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+97125651070">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div><div class="br"><h3>Al Zahiyah</h3><p>Al Zahiyah, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+971506120817">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div></div></div></section>
+<footer><div class="wrap"><a class="logo" href="#">Hajir</a><span>+971 50 612 0817 · hlsabudhabi@gmail.com</span></div><div class="wrap credit">Homepage concept by Hadi Moussawi · hadimoussawi.com</div></footer>
+<script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/hajir-ladies-salon-abu-dhabi-exlf"}' async src="https://gc.zgo.at/count.js"></script></body>
+</html>
