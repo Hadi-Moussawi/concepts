@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kefita Coffee — Ethiopian coffee house in Houston</title>
+<meta name="description" content="Houston's Ethiopian specialty coffee house at 2506 La Branch St, Midtown. Rated 4.8 on Google from 335 reviews.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Kefita Coffee — Houston's Ethiopian coffee house">
+<meta property="og:description" content="A homepage concept for Kefita Coffee.">
+<meta property="og:image" content="img/1.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f7f4ee;--surface:#efeae1;--ink:#151311;--muted:#5f5850;--accent:#9a3c14;--accent-ink:#fff;--line:#ddd6ca;
+--overlay:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.5));
+--f:'Manrope',system-ui,sans-serif;
+--t-hero:clamp(40px,7.6vw,96px);--t-h2:clamp(28px,3.8vw,48px);--t-body:clamp(15px,1.1vw,17px);
+--lh-hero:1.0;--lh-body:1.6;--pad:clamp(96px,12vw,176px);--gut:clamp(24px,4.4vw,64px);
+--r-s:0;--r-m:2px;--r-l:4px;--ease:cubic-bezier(.19,1,.22,1);--fast:300ms;--base:800ms;--slow:1300ms;--stagger:110ms}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);font-weight:400;font-size:var(--t-body);line-height:var(--lh-body);color:var(--ink);background:var(--bg)}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.w{max-width:1280px;margin:0 auto;padding:0 var(--gut)}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:88px;display:flex;align-items:center;background:rgba(247,244,238,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:height var(--base) var(--ease),background var(--base)}
+.hd.sm{height:64px;background:rgba(247,244,238,.9);backdrop-filter:blur(18px)}
+.hd .w{display:flex;justify-content:space-between;align-items:center;width:100%}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;letter-spacing:.02em}
+.logo img{width:36px;height:36px;object-fit:contain}
+.nav{display:none;gap:30px;list-style:none;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}.nav b{font-weight:600;color:var(--ink);margin-right:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:0;border-radius:var(--r-m);cursor:pointer;transition:background var(--fast),transform var(--fast)}
+.btn:hover{background:var(--accent)}.btn:active{transform:scale(.97)}
+.btn i{font-style:normal;transition:transform var(--fast) var(--ease)}.btn:hover i{transform:translateX(4px)}
+.lnk{font-weight:600;text-decoration:none;display:inline-flex;gap:8px;align-items:center;padding:10px 0}
+.lnk i{font-style:normal;transition:transform var(--fast) var(--ease)}.lnk:hover i{transform:translateX(4px)}
+.hero{padding:150px 0 0}
+h1{font-weight:300;font-size:var(--t-hero);line-height:var(--lh-hero);letter-spacing:-.02em;max-width:14ch;margin:22px 0 26px;text-wrap:balance}
+h1 b{font-weight:600}
+.hrow{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.hero figure{margin-top:clamp(40px,6vw,72px);overflow:hidden;border-radius:var(--r-l);aspect-ratio:16/9}
+.hero figure img{width:100%;height:100%;object-fit:cover;animation:zoom 1.4s var(--ease) both}
+@keyframes zoom{from{transform:scale(1.08)}}
+.rise{animation:rise 1s var(--ease) both}.rise:nth-child(2){animation-delay:.09s}.rise:nth-child(3){animation-delay:.18s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+section{padding:var(--pad) 0}
+h2{font-weight:300;font-size:var(--t-h2);line-height:1.1;letter-spacing:-.01em;margin:16px 0 20px;max-width:18ch}
+h2 b{font-weight:600}
+.sub{color:var(--muted);max-width:32em}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);margin-top:clamp(56px,7vw,96px)}
+.facts div{padding:24px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.1}
+.facts span{font-size:13px;color:var(--muted)}
+.scroll{height:220vh;position:relative}
+.scroll .stick{position:sticky;top:0;height:100vh;display:grid;align-items:center}
+.big{font-weight:300;font-size:clamp(32px,5.4vw,72px);line-height:1.12;letter-spacing:-.015em;max-width:20ch}
+.big span{color:#cfc7ba;transition:color .5s var(--ease)}
+.big span.on{color:var(--ink)}
+.big span.acc.on{color:var(--accent)}
+.idx{list-style:none;border-top:1px solid var(--line);margin-top:48px;position:relative}
+.idx li{display:grid;grid-template-columns:48px 1fr;gap:8px 16px;padding:26px 0;border-bottom:1px solid var(--line);cursor:default}
+.idx .n{font-size:12px;color:var(--muted);padding-top:10px}
+.idx h3{font-weight:300;font-size:clamp(26px,3.2vw,44px);line-height:1.15;transition:transform var(--base) var(--ease)}
+.idx li:hover h3{transform:translateX(12px)}
+.idx p{grid-column:2;color:var(--muted);max-width:34em}
+.idx .ph{grid-column:2;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-l);margin-top:8px}
+.idx .ph img{width:100%;height:100%;object-fit:cover}
+.sample{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px dashed #bdb4a6;padding:4px 10px;display:inline-block;margin-top:10px}
+.shop{background:var(--surface)}
+.shop .w{display:grid;gap:40px;align-items:center}
+.bag{border:1px solid var(--line);padding:clamp(28px,4vw,48px);background:var(--bg);border-radius:var(--r-l)}
+.bag .price{font-weight:300;font-size:clamp(40px,5vw,64px);line-height:1;margin:18px 0}
+.visit .w{display:grid;gap:48px}
+.hours{list-style:none;border-top:1px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:56px 0 110px;font-size:14px;color:var(--muted)}
+footer .w{display:grid;gap:20px}
+footer .word{font-weight:600;font-size:clamp(56px,13vw,180px);line-height:.9;letter-spacing:-.04em;color:var(--ink)}
+.credit{font-size:12px}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(247,244,238,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.bar a{flex:1;min-height:48px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;background:#fff}
+.bar a:last-child{background:var(--ink);color:#fff}
+.rv{opacity:0;transform:translateY(24px);transition:opacity var(--slow) var(--ease),transform var(--slow) var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(min-width:640px){.facts{grid-template-columns:repeat(4,1fr)}.facts div{padding-right:16px}}
+@media(min-width:960px){.nav{display:flex}.idx li{grid-template-columns:80px 1fr 320px}.idx p{grid-column:2}.idx .ph{grid-column:3;grid-row:1/3;margin:0;opacity:0;transform:scale(.96);transition:opacity var(--base) var(--ease),transform var(--base) var(--ease)}.idx li:hover .ph,.idx li:focus-within .ph{opacity:1;transform:none}.shop .w{grid-template-columns:1fr 1fr}.visit .w{grid-template-columns:1fr 1fr}.bar{display:none}footer{padding-bottom:56px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.big span{color:var(--ink)}.scroll{height:auto}.scroll .stick{position:static;height:auto;padding:96px 0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="w">
+<a class="logo" href="#top"><img src="img/2.webp" alt="Kefita Coffee logo" width="36" height="36">Kefita Coffee</a>
+<ul class="nav"><li><a href="#story"><b>01</b>Story</a></li><li><a href="#cups"><b>02</b>Cups</a></li><li><a href="#shop"><b>03</b>Shop</a></li><li><a href="#visit"><b>04</b>Visit</a></li></ul>
+<a class="btn" href="https://kefita-coffee.square.site">Order ahead <i>→</i></a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+<div class="w">
+<p class="lab rise">Houston's Ethiopian coffee house · Midtown</p>
+<h1 class="rise">The original <b>language</b> of coffee.</h1>
+<div class="hrow rise"><a class="btn" href="https://kefita-coffee.square.site">Order ahead <i>→</i></a><a class="lnk" href="#visit">Visit 2506 La Branch St <i>→</i></a></div>
+<figure><img src="img/1.webp" alt="Photo from Kefita Coffee, Houston" fetchpriority="high"></figure>
+<div class="facts rv">
+<div><b>4.8</b><span>on Google</span></div>
+<div><b>335</b><span>Google reviews</span></div>
+<div><b>Ethiopian</b><span>specialty coffee</span></div>
+<div><b>Midtown</b><span>2506 La Branch St</span></div>
+</div>
+</div>
+</section>
+
+<section class="scroll" id="story" aria-label="Our story">
+<div class="stick"><div class="w">
+<p class="lab">Our story</p>
+<p class="big" id="big">Ethiopia is the birthplace of coffee. We share that story through every cup — with art, culture and community.</p>
+</div></div>
+</section>
+
+<section id="cups" style="padding-top:0">
+<div class="w">
+<p class="lab rv">Every cup is special</p>
+<h2 class="rv">Crafted with care, <b>meant to be remembered.</b></h2>
+<ul class="idx">
+<li class="rv" tabindex="0"><span class="n">01</span><h3>The coffee flight</h3><p>Three coffees side by side — the way guests like to taste their way through the menu.</p><div class="ph"><img src="img/3.webp" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
+<li class="rv" tabindex="0"><span class="n">02</span><h3>Stay and work</h3><p>Bring the laptop. Guests settle in for hours to the smell of fresh coffee and good music.</p><div class="ph"><img src="img/4.webp.jpg?format=750w" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
+<li class="rv" tabindex="0"><span class="n">03</span><h3>Beer, wine &amp; bites</h3><p>Evenings at Kefita go beyond coffee.</p><span class="sample">Sample content — your menu goes here</span><div class="ph"><img src="img/5.webp" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
+</ul>
+</div>
+</section>
+
+<section class="shop" id="shop">
+<div class="w">
+<div class="rv"><p class="lab">Take it home</p><h2>Brew Ethiopia <b>in your own kitchen.</b></h2><p class="sub">Bags from the coffee house, ready to order online.</p></div>
+<div class="bag rv"><p class="lab">Single origin</p><h3 style="font-weight:600;font-size:22px;margin-top:10px">Guji · Washed</h3><p class="price">$24</p><a class="btn" href="https://kefita-coffee.square.site">Order a bag <i>→</i></a></div>
+</div>
+</section>
+
+<section class="visit" id="visit" style="padding-top:clamp(72px,9vw,128px)">
+<div class="w">
+<div class="rv"><p class="lab">Visit</p><h2>2506 La Branch St, <b>Houston.</b></h2>
+<p class="sub">Black- and women-owned. A home for coffee, art and community in Midtown.</p>
+<div class="hrow" style="margin-top:24px"><a class="btn" href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z">Get directions <i>→</i></a><a class="lnk" href="mailto:kefita@wonderlikewander.com">kefita@wonderlikewander.com <i>→</i></a></div></div>
+<div class="rv"><ul class="hours"><li><span>Monday – Thursday</span><span>8 AM – 10 PM</span></li><li><span>Friday – Sunday</span><span>8 AM – 5 PM</span></li></ul><p class="lab" style="margin-top:14px">Hours as listed on Instagram</p></div>
+</div>
+</section>
+</main>
+
+<footer><div class="w">
+<div class="word">kefita</div>
+<p>2506 La Branch St, Houston, TX 77004 · <a href="https://www.instagram.com/kefita.coffee/">Instagram</a></p>
+<p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com">hadimoussawi.com</a></p>
+</div></footer>
+
+<nav class="bar" aria-label="Quick actions"><a href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z">Directions</a><a href="https://kefita-coffee.square.site">Order ahead</a></nav>
+
+<script>
+(()=>{const d=document,h=d.querySelector('.hd'),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const b=d.getElementById('big');b.innerHTML=b.textContent.split(' ').map(w=>'<span'+(/birthplace|coffee\./.test(w)?' class="acc"':'')+'>'+w+'</span>').join(' ');
+const ws=[...b.querySelectorAll('span')],sec=d.getElementById('story');
+const up=()=>{h.classList.toggle('sm',scrollY>40);if(R)return;const r=sec.getBoundingClientRect(),p=Math.min(Math.max(-r.top/(r.height-innerHeight),0),1),n=Math.round(p*1.15*ws.length);ws.forEach((s,i)=>s.classList.toggle('on',i<n))};
+addEventListener('scroll',up,{passive:true});up();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);if(R)return;
+e.target.querySelectorAll('[data-n]').forEach(c=>{const t=+c.dataset.n,f=+(c.dataset.f||0),s=performance.now(),st=k=>{const q=Math.min((k-s)/1000,1);c.textContent=(t*q).toFixed(f);if(q<1)requestAnimationFrame(st)};requestAnimationFrame(st)})}),{threshold:.15});
+d.querySelectorAll('.rv').forEach(x=>io.observe(x));})();
+</script>
+<script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/kefita-coffee-jrvm"}' async src="https://gc.zgo.at/count.js"></script></body>
+</html>
