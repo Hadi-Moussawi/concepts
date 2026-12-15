@@ -1,79 +1,573 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta name="robots" content="noindex, nofollow">
+<html lang="en" dir="ltr">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shahbadar · Aleppo Kitchen · Abu Dhabi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shahbadar — Aleppo restaurant in Abu Dhabi</title>
+<meta name="description" content="Shahbadar: Aleppo cooking on Sheikh Zayed Bin Sultan Street, Al Danah, Abu Dhabi. Kibbeh, mahashi, freekeh and lamb with sour cherries. Rated 5.0 on Google from 637 reviews.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shahbadar — Aleppo restaurant in Abu Dhabi">
+<meta property="og:description" content="Not a restaurant. A home. Aleppo cooking in Al Danah, rated 5.0 on Google from 637 reviews.">
+<meta name="theme-color" content="#120c0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--night:#14263a;--blue:#1f3d5c;--sky:#a9cbe0;--sand:#efe3cf;--cream:#faf6ef;--copper:#b5643a;--ink:#1b1b1b;--muted:#6b6458}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Cairo',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+:root{
+--bg:#120c0b;--surface:#1b1311;--surface2:#231916;--ink:#efe8dc;--muted:#b8ab98;--accent:#c9a86a;--accent-ink:#120c0b;--line:rgba(201,168,106,.22);
+--cherry:#7d1424;--cherry2:#4a0a14;--pist:#8fa86a;
+--overlay:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55));
+--f-head:'Cormorant Garamond',Georgia,serif;--f-body:'Tajawal',system-ui,sans-serif;
+--h1:clamp(48px,9vw,112px);--h2:clamp(34px,5.2vw,60px);--body:clamp(16px,1.2vw,18px);--eyebrow:11px;
+--pad:clamp(96px,12vw,184px);--gut:clamp(20px,4.5vw,64px);--max:1280px;
+--r-s:0;--r-m:0;--r-l:2px;
+--ease:cubic-bezier(.65,0,.35,1);--ease-out:cubic-bezier(.2,.8,.2,1);
+--fast:400ms;--base:1000ms;--slow:1600ms;--stagger:140ms
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-weight:300;font-size:var(--body);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
-header{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;height:90px}
-.brand{font-family:'Amiri',serif;font-size:30px;font-weight:700;letter-spacing:.5px}
-.brand span{font-size:22px;opacity:.85;margin-left:10px}
-nav ul{display:flex;gap:32px;list-style:none;font-size:15px;font-weight:600}
-.btn{display:inline-block;padding:14px 28px;border-radius:6px;font-weight:700;font-size:15px;transition:.2s}
-.btn-c{background:var(--copper);color:#fff}.btn-c:hover{background:#9c512c}
-.btn-g{border:1.5px solid rgba(255,255,255,.7);color:#fff}.btn-g:hover{background:#fff;color:var(--night)}
-.hero{background:linear-gradient(135deg,var(--night) 0%,var(--blue) 70%);color:#fff;padding:190px 0 130px;position:relative;overflow:hidden}
-.hero:after{content:'';position:absolute;right:-180px;top:-120px;width:640px;height:640px;border-radius:50%;border:80px solid rgba(169,203,224,.08)}
-.hero:before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px)}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}
-.kicker{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--sky);font-weight:700}
-.hero h1{font-family:'Amiri',serif;font-size:76px;line-height:1.05;margin:18px 0 20px}
-.hero .ar{font-family:'Amiri',serif;font-size:34px;color:var(--sand);direction:rtl;text-align:left;margin-bottom:20px}
-.hero p{font-size:19px;color:#d6e3ec;max-width:540px}
-.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
-.rating{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:34px;backdrop-filter:blur(4px)}
-.rating b{font-family:'Amiri',serif;font-size:84px;line-height:1;display:block;color:#fff}
-.rating .st{color:#f2c36b;font-size:22px;letter-spacing:4px}
-.rating p{font-size:15px;margin-top:8px;color:#cfdde7}
-section{padding:100px 0}
-.h2{font-family:'Amiri',serif;font-size:50px;line-height:1.1;color:var(--night);margin:12px 0 18px}
-.kick2{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--copper);font-weight:700}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.about p{color:var(--muted);font-size:17px;margin-bottom:14px}
-.quote-box{background:var(--sand);border-radius:16px;padding:48px;position:relative}
-.quote-box .big{font-family:'Amiri',serif;font-size:120px;line-height:.6;color:var(--copper);opacity:.35}
-.quote-box h3{font-family:'Amiri',serif;font-size:34px;color:var(--night);line-height:1.25;margin-top:10px}
-.quote-box p{color:var(--muted);margin-top:16px;font-size:15px}
-.hl{background:var(--night);color:#fff}
-.hl .h2{color:#fff}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
-.tile{border-top:2px solid var(--copper);padding-top:28px}
-.tile .n{font-family:'Amiri',serif;font-size:22px;color:var(--sky)}
-.tile h3{font-family:'Amiri',serif;font-size:32px;margin:6px 0 10px}
-.tile p{color:#b9c8d4;font-size:16px}
-.menu{text-align:center}
-.menu .box{max-width:760px;margin:0 auto;border:1.5px solid #d9cbb3;border-radius:18px;padding:64px 48px;background:#fff}
-.menu p{color:var(--muted);font-size:17px;margin-bottom:28px}
-.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.info{background:#fff;border:1px solid #e6dccb;border-radius:18px;padding:44px}
-.info dl{display:grid;grid-template-columns:120px 1fr;gap:16px 20px;font-size:16px}
-.info dt{color:var(--copper);font-weight:700}
-.info dd{color:var(--ink)}
-.mapph{border-radius:18px;background:linear-gradient(135deg,var(--sand),#e4d3b6);display:grid;place-items:center;text-align:center;padding:40px;min-height:320px}
-.mapph h3{font-family:'Amiri',serif;font-size:34px;color:var(--night)}
-.mapph p{color:var(--muted);margin:10px 0 24px}
-footer{background:#0d1a28;color:#8fa3b4;padding:44px 0 30px;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
-footer .brand{color:#fff;font-size:24px}
-.credit{text-align:center;font-size:12px;color:#5f7385;margin-top:28px;border-top:1px solid #1d2f42;padding-top:18px}
-@media(max-width:900px){.hero .wrap,.about .wrap,.visit .wrap{grid-template-columns:1fr}.hero h1{font-size:52px}.grid3{grid-template-columns:1fr}nav ul{display:none}section{padding:70px 0}.hero{padding:150px 0 90px}}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+main,footer{overflow-x:clip}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{font-size:var(--eyebrow);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500;display:inline-flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
+h1,h2,h3{font-family:var(--f-head);font-weight:300;line-height:.98;letter-spacing:-.01em}
+h2{font-size:var(--h2);margin:18px 0 22px}
+h2 em,h1 em{font-style:italic;color:var(--accent)}
+.lead{color:var(--muted);max-width:560px}
+.ar{font-family:var(--f-body);font-weight:300;letter-spacing:0}
+html[lang=ar] body{font-size:calc(var(--body)*1.08)}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:var(--f-body);font-weight:300;line-height:1.25;letter-spacing:0}
+html[lang=ar] em,html[lang=ar] .hero h1,html[lang=ar] .pull,html[lang=ar] h3{font-style:normal}
+html[lang=ar] .eyebrow{letter-spacing:0;font-size:13px}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 28px;border:1px solid var(--accent);color:var(--ink);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;overflow:hidden;isolation:isolate;transition:color var(--fast) var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 600ms var(--ease);z-index:-1}
+.btn:hover::before,.btn.solid::before{transform:scaleX(1)}
+.btn:hover,.btn.solid{color:var(--accent-ink)}
+.btn.solid:hover::before{transform:scaleX(.0)}.btn.solid:hover{color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:16px;height:16px;transition:transform var(--fast) var(--ease-out)}
+.btn:hover svg{transform:translateX(4px)}
+html[lang=ar] .btn{letter-spacing:0;font-size:15px}
+html[lang=ar] .btn svg.arr{transform:scaleX(-1)}
+.tlink{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);position:relative;padding-bottom:4px}
+.tlink::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--accent);transform:scaleX(.3);transform-origin:left;transition:transform 600ms var(--ease)}
+.tlink:hover::after{transform:scaleX(1)}
+html[lang=ar] .tlink{letter-spacing:0;font-size:15px}
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top)}
+.hdr::before{content:"";position:absolute;inset:0;background:rgba(18,12,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);opacity:0;transition:opacity 600ms var(--ease)}
+.hdr.sc::before{opacity:1}
+.hdr .in{position:relative;display:flex;align-items:center;justify-content:space-between;height:76px;max-width:var(--max);margin:0 auto;padding-inline:var(--gut);transform-origin:top center;transition:transform 600ms var(--ease)}
+.hdr.sc .in{transform:scale(.9)}
+.mark{font-family:var(--f-head);font-size:26px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:baseline;gap:10px}
+.mark small{font-family:var(--f-body);font-size:17px;letter-spacing:0;color:var(--accent);font-weight:400}
+.nav{display:flex;gap:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+html[lang=ar] .nav{letter-spacing:0;font-size:15px}
+.hr{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid var(--line);font-size:12px}
+.lang button{padding:8px 12px;color:var(--muted);transition:color .3s}
+.lang button[aria-pressed=true]{color:var(--accent-ink);background:var(--accent)}
+.hdr .btn{min-height:42px;padding:0 18px}
+@media(max-width:960px){.nav{display:none}}
+@media(max-width:640px){.hdr .btn{display:none}.mark{font-size:20px}.mark small{font-size:15px}}
+/* hero X1 */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:120px var(--gut) 90px;background:radial-gradient(80% 60% at 50% 110%,rgba(125,20,36,.45),transparent 70%),radial-gradient(50% 40% at 50% 0%,rgba(201,168,106,.12),transparent 70%),var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:radial-gradient(rgba(255,255,255,.6) .5px,transparent .6px);background-size:3px 3px}
+.glow{position:absolute;left:0;top:0;width:70vmax;height:70vmax;margin:-35vmax 0 0 -35vmax;border-radius:50%;background:radial-gradient(circle,rgba(201,168,106,.16),rgba(201,168,106,0) 60%);pointer-events:none;will-change:transform;transform:translate3d(50vw,50vh,0)}
+.hc{position:relative;z-index:2;max-width:1200px}
+.word{font-family:var(--f-head);font-weight:300;font-size:clamp(40px,13.2vw,200px);line-height:.85;letter-spacing:.04em;text-transform:uppercase;display:flex;justify-content:center;white-space:nowrap;direction:ltr}
+.word .l{display:inline-block}
+.arw{font-size:clamp(30px,5vw,64px);font-weight:300;color:var(--accent);margin-top:8px;line-height:1.3}
+.rule{width:min(360px,60vw);height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);margin:26px auto;transform-origin:center}
+.hero h1{font-size:clamp(28px,4vw,48px);font-style:italic;font-weight:300;line-height:1.15}
+.hero .sub{color:var(--muted);margin:14px auto 0;max-width:520px;font-size:clamp(15px,1.2vw,17px)}
+.ctas{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:34px}
+.chip{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.chip b{color:var(--accent);font-weight:500;letter-spacing:.15em}
+.corner{position:absolute;z-index:2;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.corner.a{left:var(--gut);bottom:28px}.corner.b{right:var(--gut);bottom:28px}
+html[lang=ar] .corner{letter-spacing:0;font-size:12px}
+.cue{position:absolute;left:50%;bottom:0;width:1px;height:64px;background:linear-gradient(var(--accent),transparent);transform-origin:top;z-index:2;animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.curtain{position:absolute;inset:0;z-index:5;display:flex;direction:ltr;pointer-events:none}
+.cp{width:50.5%;height:100%;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 20%,rgba(0,0,0,0) 70%,rgba(0,0,0,.5)),repeating-linear-gradient(90deg,#3d0911 0,#6e1323 2.2vw,#8a1a2d 3vw,#5a0e1b 4.4vw,#3d0911 6vw);transition:transform var(--slow) var(--ease);will-change:transform}
+.cp.cl{box-shadow:inset -2px 0 0 var(--accent)}.cp.cr{box-shadow:inset 2px 0 0 var(--accent)}
+.val{position:absolute;inset:0 0 auto;height:9vh;z-index:6;background:linear-gradient(#2a050b,#5a0e1b);border-bottom:1px solid var(--accent);transition:transform var(--slow) var(--ease) .5s}
+.open .cp.cl{transform:translate3d(-101%,0,0)}.open .cp.cr{transform:translate3d(101%,0,0)}.open .val{transform:translate3d(0,-105%,0)}
+.js .hero .l,.js .hero .fx{opacity:0;transform:translate3d(0,40%,0)}
+.js .hero .rule{transform:scaleX(0)}
+.open .l,.open .fx{opacity:1!important;transform:none!important;transition:opacity var(--base) var(--ease),transform var(--base) var(--ease)}
+.open .rule{transform:scaleX(1)!important;transition:transform var(--slow) var(--ease) 1.1s}
+/* proof S11 */
+.proof{border-block:1px solid var(--line);background:var(--surface)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:38px 12px;text-align:center;border-inline-start:1px solid var(--line)}
+.stat:first-child{border-inline-start:0}
+.stat b{display:block;font-family:var(--f-head);font-weight:300;font-size:clamp(44px,5vw,72px);line-height:1;color:var(--ink)}
+.stat span{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+html[lang=ar] .stat span{letter-spacing:0;font-size:14px}
+@media(max-width:640px){.proof .wrap{grid-template-columns:1fr 1fr;padding:0}.stat:nth-child(3){border-inline-start:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+/* spotlight X5 */
+.spot{position:relative;min-height:min(100svh,820px);overflow:hidden;background:radial-gradient(60% 60% at 50% 50%,#2a1815,#120c0b);cursor:none;touch-action:pan-y}
+.spot .below{position:relative;min-height:inherit;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--gut);max-width:var(--max);margin:0 auto;padding:var(--pad) var(--gut)}
+.plate{position:relative;aspect-ratio:1;width:min(460px,80vw);margin-inline:auto;border-radius:50%;background:radial-gradient(circle,#efe6d6 0 54%,#d9ccb6 55% 58%,#efe6d6 59% 66%,#c9b9a0 67% 68%,transparent 69%)}
+.plate i{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
+.plate .ch{width:7.5%;aspect-ratio:1;background:radial-gradient(circle at 35% 30%,#e0546a,#8d1426 55%,#4d0612)}
+.plate .ps{width:3.2%;aspect-ratio:1;background:radial-gradient(circle at 40% 35%,#b9d08f,#6f8a46)}
+.plate .pn{width:2.6%;height:4.4%;border-radius:50%;background:#f3e2bc}
+.plate .kb{width:14%;height:9%;border-radius:45%;background:radial-gradient(ellipse at 40% 30%,#8a5135,#4a2414)}
+.dish .ar-big{font-size:clamp(54px,7vw,104px);line-height:1.05;color:var(--accent);font-weight:300}
+.dish h3{font-size:clamp(30px,3.4vw,46px);font-style:italic;margin:6px 0 16px}
+.dish p{color:var(--muted);max-width:440px}
+.price{display:inline-block;margin-top:22px;font-family:var(--f-head);font-size:28px;border-top:1px solid var(--line);padding-top:12px;color:var(--ink)}
+.price small{font-family:var(--f-body);font-size:12px;letter-spacing:.2em;color:var(--muted);margin-inline-start:8px}
+.dark{position:absolute;left:-100%;top:-100%;width:300%;height:300%;pointer-events:none;will-change:transform;background:radial-gradient(circle at 50% 50%,rgba(255,200,130,.06) 0,rgba(10,6,5,0) clamp(80px,12vw,150px),rgba(10,6,5,.9) clamp(150px,22vw,280px),#0a0605 clamp(220px,32vw,400px))}
+.spot .top{position:absolute;inset:0 0 auto;z-index:3;padding:40px var(--gut);display:flex;justify-content:space-between;gap:20px;pointer-events:none;max-width:var(--max);margin:0 auto}
+.spot .hint{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+html[lang=ar] .spot .hint{letter-spacing:0;font-size:13px}
+@media(max-width:860px){.spot .below{grid-template-columns:1fr;text-align:center;padding-top:130px}.dish p{margin-inline:auto}.plate{width:min(320px,74vw)}}
+@media(hover:none){.spot{cursor:auto}}
+/* section shells */
+.sec{padding-block:var(--pad)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.head h2{margin-bottom:0}
+/* bento L4 */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(220px,auto);gap:1px;background:var(--line);border:1px solid var(--line)}
+.tile{position:relative;background:var(--bg);padding:30px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform 700ms var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;border:1px solid var(--accent);opacity:0;transition:opacity 700ms var(--ease);pointer-events:none}
+.tile:hover{transform:translateY(-4px)}.tile:hover::after{opacity:.7}
+.tile .an{font-size:clamp(30px,3vw,40px);color:var(--accent);line-height:1.2;font-weight:300}
+.tile h3{font-size:26px;font-style:italic;margin-top:6px}
+.tile p{color:var(--muted);font-size:15px;margin-top:10px}
+.tile .pr{font-family:var(--f-head);font-size:22px;margin-top:18px}
+.tile.big{grid-column:span 2;grid-row:span 2;background:radial-gradient(90% 80% at 100% 100%,rgba(125,20,36,.5),transparent 60%),var(--surface)}
+.tile.big h3{font-size:clamp(40px,4.4vw,64px);font-style:normal;line-height:1}
+.kibs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.kibs span{border:1px solid var(--line);padding:6px 12px;font-size:15px;color:var(--ink)}
+.n{font-size:11px;letter-spacing:.3em;color:var(--muted)}
+@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2;grid-row:auto}}
+@media(max-width:520px){.bento{grid-template-columns:1fr}.tile.big{grid-column:auto}}
+/* swipe Z5 L1 */
+.sw{display:grid;grid-template-columns:5fr 7fr;gap:var(--gut);align-items:center}
+.deckw{position:relative}
+.deck{position:relative;height:470px;max-width:380px;margin-inline:auto;touch-action:pan-y}
+.card{position:absolute;inset:0;border:1px solid var(--line);background:var(--surface);padding:34px 30px;display:flex;flex-direction:column;justify-content:space-between;user-select:none;-webkit-user-select:none;will-change:transform;transition:transform 700ms var(--ease),opacity 700ms var(--ease);cursor:grab;overflow:hidden}
+.card:active{cursor:grabbing}
+.card .art{position:absolute;inset:auto -20% -30% auto;width:85%;aspect-ratio:1;border-radius:50%;opacity:.9;pointer-events:none}
+.card .an{font-size:clamp(40px,4.4vw,54px);color:var(--accent);line-height:1.15;position:relative}
+.card h3{font-size:30px;font-style:italic;margin:6px 0 12px;position:relative}
+.card p{color:var(--muted);font-size:15px;position:relative;max-width:90%}
+.card .pr{font-family:var(--f-head);font-size:30px;position:relative}
+.stamp{position:absolute;top:26px;padding:6px 12px;border:1px solid;font-size:12px;letter-spacing:.25em;opacity:0;text-transform:uppercase}
+.stamp.y{inset-inline-start:24px;color:var(--pist);transform:rotate(-8deg)}.stamp.n{inset-inline-end:24px;color:#e0546a;transform:rotate(8deg)}
+.swb{display:flex;justify-content:center;gap:18px;margin-top:26px}
+.swb button{width:60px;height:60px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .4s var(--ease-out),border-color .4s}
+.swb button:hover{transform:translateY(-3px);border-color:var(--accent)}
+.swb svg{width:22px;height:22px}
+.picks{position:absolute;inset:0;border:1px solid var(--accent);background:var(--surface2);padding:34px 30px;display:flex;flex-direction:column;opacity:0;transform:scale(.96);pointer-events:none;transition:opacity 800ms var(--ease),transform 800ms var(--ease)}
+.picks.on{opacity:1;transform:none;pointer-events:auto}
+.picks ul{list-style:none;margin:16px 0 24px;flex:1;overflow:auto}
+.picks li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.picks .again{margin-top:14px;align-self:center}
+.cnt{font-size:12px;letter-spacing:.2em;color:var(--muted);text-align:center;margin-top:14px}
+@media(max-width:860px){.sw{grid-template-columns:1fr}.deck{height:440px}}
+/* story & promise L6 + L8 */
+.story{background:var(--surface);border-block:1px solid var(--line)}
+.sp{display:grid;grid-template-columns:6fr 6fr;gap:calc(var(--gut)*1.5)}
+.drop::first-letter{font-family:var(--f-head);float:left;font-size:5.4em;line-height:.8;padding:6px 12px 0 0;color:var(--accent)}
+html[lang=ar] .drop::first-letter{float:none;font-size:inherit;padding:0;color:inherit}
+.pull{font-family:var(--f-head);font-style:italic;font-size:clamp(26px,2.6vw,36px);line-height:1.25;margin-top:30px;padding-inline-start:22px;border-inline-start:1px solid var(--accent)}
+.pull .ar{display:block;font-style:normal;color:var(--accent);font-size:.85em;margin-top:8px}
+.idx{list-style:none;counter-reset:i}
+.idx li{counter-increment:i;display:grid;grid-template-columns:64px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line);transition:background .6s var(--ease)}
+.idx li:last-child{border-bottom:1px solid var(--line)}
+.idx li::before{content:counter(i,upper-roman);font-family:var(--f-head);font-size:28px;color:var(--accent);line-height:1.1}
+.idx b{font-weight:500;display:block}
+.idx span{color:var(--muted);font-size:15px}
+@media(max-width:860px){.sp{grid-template-columns:1fr}}
+/* board W9 L16 */
+.poster{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:10px;margin:10px;padding:clamp(28px,5vw,70px) clamp(16px,4vw,64px);text-align:center;background:radial-gradient(70% 90% at 50% 0%,rgba(201,168,106,.08),transparent 70%)}
+.board{display:inline-flex;flex-direction:column;gap:6px;padding:16px;background:#070504;border:1px solid #2a211c;margin:34px auto 0;max-width:100%}
+.row{display:flex;gap:3px;direction:ltr}
+.cell{width:clamp(16px,3.6vw,46px);height:clamp(28px,5.6vw,68px);position:relative;perspective:300px}
+.cell .f{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(#1d1714 49.5%,#0c0908 50%,#171210 51%);border-radius:3px;font-family:var(--f-body);font-weight:500;font-size:clamp(13px,2.6vw,32px);color:#f2e6cc;backface-visibility:hidden;will-change:transform}
+.row.s .cell .f{color:var(--accent)}
+.bcap{margin-top:22px;font-size:clamp(22px,2.6vw,32px);color:var(--accent);min-height:1.5em;transition:opacity .6s var(--ease)}
+.bnote{color:var(--muted);font-size:14px;margin-top:6px}
+/* platter E2A L3 */
+.pl{display:grid;grid-template-columns:6fr 6fr;align-items:center;gap:var(--gut)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips button{border:1px solid var(--line);padding:12px 16px;font-size:15px;display:flex;gap:12px;align-items:center;transition:border-color .5s var(--ease),background .5s var(--ease),transform .3s var(--ease-out)}
+.chips button span{color:var(--muted);font-size:13px}
+.chips button[aria-pressed=true]{border-color:var(--accent);background:rgba(201,168,106,.12)}
+.chips button:active{transform:scale(.97)}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.tray{position:relative;width:min(480px,86vw);aspect-ratio:1;margin-inline:auto;border-radius:50%;background:radial-gradient(circle,#2a1d18 0 60%,#3a2a22 61% 63%,#241915 64% 70%,var(--accent) 70.4% 70.8%,transparent 71.2%)}
+.tray .it{position:absolute;width:22%;aspect-ratio:1;border-radius:50%;left:39%;top:39%;display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.2;color:#1a120f;font-weight:500;padding:6px;will-change:transform;box-shadow:inset 0 -6px 12px rgba(0,0,0,.25)}
+.total{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none}
+.total b{display:block;font-family:var(--f-head);font-size:clamp(40px,5vw,60px);font-weight:300;line-height:1}
+.total span{font-size:11px;letter-spacing:.25em;color:var(--muted)}
+.tray.has .total{opacity:0;transition:opacity .5s}
+.sum{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.sum b{font-family:var(--f-head);font-size:34px;font-weight:400}
+.src{font-size:13px;color:var(--muted);margin-top:14px}
+@media(max-width:860px){.pl{grid-template-columns:1fr}.pl .tray{order:-1}}
+/* booking E17B L1 */
+.bk{background:linear-gradient(180deg,var(--bg),#1a0c0e 60%,var(--bg))}
+.bkg{display:grid;grid-template-columns:7fr 5fr;gap:var(--gut);align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.form label{display:block;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+html[lang=ar] .form label{letter-spacing:0;font-size:14px}
+.form .full{grid-column:1/-1}
+.form input,.form textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;padding:10px 0;transition:border-color .5s var(--ease);color-scheme:dark}
+.form input:focus,.form textarea:focus{outline:0;border-color:var(--accent)}
+.step{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:4px 0}
+.step button{width:40px;height:40px;border:1px solid var(--line);font-size:20px;transition:border-color .3s}
+.step button:hover{border-color:var(--accent)}
+.step output{font-family:var(--f-head);font-size:30px;min-width:40px;text-align:center}
+.dchips{display:flex;gap:8px;flex-wrap:wrap}
+.dchips button{border:1px solid var(--line);padding:9px 14px;font-size:14px;transition:all .4s var(--ease)}
+.dchips button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.phone{position:sticky;top:110px;border:1px solid var(--line);border-radius:34px;padding:14px;background:#0b0807;max-width:360px;margin-inline:auto;width:100%}
+.scr{border-radius:24px;background:#0e1512;min-height:420px;padding:16px;display:flex;flex-direction:column;overflow:hidden}
+.wh{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}
+.wh i{width:34px;height:34px;border-radius:50%;background:var(--cherry);display:grid;place-items:center;font-style:normal;font-family:var(--f-head);color:var(--ink)}
+.wh small{display:block;color:#8aa59a;font-size:11px}
+.bub{margin-top:auto;align-self:flex-end;max-width:88%;background:#1f5c4a;color:#eef5f1;border-radius:14px 14px 4px 14px;padding:12px 14px;font-size:14px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.bub::after{content:"";display:inline-block;width:2px;height:1em;background:#eef5f1;vertical-align:-2px;margin-left:2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.wabtn{margin-top:28px}
+@media(max-width:860px){.bkg{grid-template-columns:1fr}.phone{position:relative;top:0}.form{grid-template-columns:1fr}}
+/* visit S19 L19 */
+.visit{background:linear-gradient(90deg,var(--surface) 50%,var(--bg) 50%)}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:var(--gut);align-items:center}
+.map{position:relative;aspect-ratio:4/3;border:1px solid var(--line);background:#160f0d;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:56%;top:44%;width:16px;height:16px;margin:-8px;border-radius:50%;background:var(--accent)}
+.pin::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--accent);animation:pulse 2.4s var(--ease-out) infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(5);opacity:0}}
+.ml{position:absolute;left:calc(56% + 18px);top:calc(44% - 12px);font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:var(--bg);border:1px solid var(--line);padding:6px 10px}
+.dl{display:grid;gap:22px;margin:30px 0}
+.dl dt{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--accent)}
+html[lang=ar] .dl dt{letter-spacing:0;font-size:14px}
+.dl dd{font-size:18px;margin-top:4px}
+.dl dd a{border-bottom:1px solid var(--line)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+@media(max-width:860px){.visit{background:var(--surface)}.vg{grid-template-columns:1fr}}
+/* footer */
+footer{padding:80px 0 120px;border-top:1px solid var(--line);overflow:hidden}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.fg a:hover{color:var(--ink)}
+.soc{display:flex;gap:20px}
+.fbig{font-family:var(--f-head);font-weight:300;font-size:clamp(44px,13vw,200px);line-height:.8;letter-spacing:.04em;text-align:center;margin-top:60px;color:transparent;-webkit-text-stroke:1px rgba(201,168,106,.45);white-space:nowrap}
+.credit{text-align:center;font-size:12px;color:var(--muted);margin-top:30px}
+.credit a{border-bottom:1px solid var(--line)}
+/* mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:none;grid-template-columns:1fr 1fr 1.2fr;border:1px solid var(--line);background:rgba(18,12,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;overflow:hidden;transform:translate3d(0,140%,0);transition:transform 800ms var(--ease)}
+.mbar.on{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;font-size:13px;letter-spacing:.08em}
+.mbar a+a{border-inline-start:1px solid var(--line)}
+.mbar a.p{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.mbar svg{width:18px;height:18px}
+@media(max-width:860px){.mbar{display:grid}}
+/* reveal */
+.js .rv{opacity:0;transform:translate3d(0,32px,0);transition:opacity var(--base) var(--ease),transform var(--base) var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important}
+.cp,.val{display:none}
+.js .hero .l,.js .hero .fx,.js .rv{opacity:1!important;transform:none!important}
+.js .hero .rule{transform:none}
+.dark{display:none}.spot{cursor:auto}
+html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">Shahbadar<span>شهبادار</span></a><nav><ul><li><a href="#story">Our story</a></li><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li><li><a href="#visit">العربية</a></li></ul></nav><a class="btn btn-c" href="tel:+971561261379">Reserve a table</a></div></header>
-<section class="hero"><div class="wrap"><div><div class="kicker">Syrian cuisine of Aleppo · Abu Dhabi</div><h1>The taste of Aleppo, served with love.</h1><div class="ar">نكهة حلب الأصيلة في قلب أبوظبي</div><p>Generous plates, warm hospitality and recipes from Aleppo — on Sheikh Zayed Bin Sultan Street, open until midnight.</p><div class="cta"><a class="btn btn-c" href="tel:+971561261379">Reserve a table</a><a class="btn btn-g" href="#menu">See the menu</a></div></div><div class="rating"><b>5.0</b><div class="st">★★★★★</div><p>Rated 5.0 on Google from 637 reviews</p></div></div></section>
-<section class="about" id="story"><div class="wrap"><div><div class="kick2">Our story</div><h2 class="h2">A family kitchen named after Aleppo.</h2><p>Shahba is one of the old names of Aleppo — and Shahbadar is our home for its food in Abu Dhabi.</p><p>We cook the dishes we grew up with, the Aleppian way, and serve them with the hospitality our guests write about again and again.</p><a class="btn btn-c" href="tel:+971561261379" style="margin-top:10px">Book your table</a></div><div class="quote-box"><div class="big">“</div><h3>Rated 5.0 by 637 guests on Google.</h3><p>Fresh food, big portions and service that makes you feel at home — that's what our guests come back for.</p></div></div></section>
-<section class="hl"><div class="wrap"><div class="kick2" style="color:var(--sky)">Why guests return</div><h2 class="h2">Three things we never compromise on</h2><div class="grid3"><div class="tile"><div class="n">01</div><h3>Authentic Aleppo</h3><p>Recipes from the city's kitchens, cooked the traditional way.</p></div><div class="tile"><div class="n">02</div><h3>Generous portions</h3><p>Dishes made for sharing around a full table.</p></div><div class="tile"><div class="n">03</div><h3>Warm hospitality</h3><p>A welcome that feels like being invited to a family home.</p></div></div></div></section>
-<section class="menu" id="menu"><div class="wrap"><div class="box"><div class="kick2">قائمة الطعام · Menu</div><h2 class="h2">Our menu</h2><p>The full Shahbadar menu lives here — in Arabic and English, easy to read on any phone.</p><a class="btn btn-c" href="tel:+971561261379">Call to order</a></div></div></section>
-<section class="visit" id="visit" style="padding-top:0"><div class="wrap"><div class="info"><div class="kick2">Visit us</div><h2 class="h2" style="font-size:40px">Find Shahbadar</h2><dl><dt>Address</dt><dd>Sheikh Zayed Bin Sultan St, Al Danah, Abu Dhabi</dd><dt>Phone</dt><dd><a href="tel:+971561261379">056 126 1379</a> · <a href="tel:+97122458072">02 245 8072</a></dd><dt>Email</dt><dd>Shahbadar.auh@gmail.com</dd><dt>Hours</dt><dd>Open daily until 12 AM</dd></dl></div><div class="mapph"><div><h3>Al Danah, Abu Dhabi</h3><p>Sheikh Zayed Bin Sultan Street</p><a class="btn btn-c" href="https://www.google.com/maps/search/Shahbadar+Restaurant+Abu+Dhabi">Get directions</a></div></div></div></section>
-<footer><div class="wrap"><span class="brand">Shahbadar · شهبادار</span><span>Instagram @shahbadar.ae · 056 126 1379</span></div><div class="wrap credit">Homepage concept by Hadi Moussawi · hadimoussawi.com</div></footer>
+<header class="hdr" id="hdr"><div class="in">
+<a href="#top" class="mark" aria-label="Shahbadar home">Shahbadar <small class="ar" lang="ar">شهبادار</small></a>
+<nav class="nav" aria-label="Main">
+<a href="#menu" data-ar="القائمة">Menu</a><a href="#promise" data-ar="وعدنا">Our promise</a><a href="#platter" data-ar="صحن المقبلات">Mezze</a><a href="#visit" data-ar="موقعنا">Visit</a>
+</nav>
+<div class="hr">
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button></div>
+<a class="btn solid" href="#book" data-ar="احجز طاولتك">Reserve</a>
+</div>
+</div></header>
+
+<main id="top">
+<!-- X1 curtain hero -->
+<section class="hero" id="hero" aria-label="Shahbadar">
+<div class="glow" id="glow" aria-hidden="true"></div>
+<div class="hc">
+<p class="eyebrow fx" style="transition-delay:.2s" data-ar="مطبخ حلبي · أبوظبي">Aleppo kitchen · Abu Dhabi</p>
+<div class="word" id="word" aria-hidden="true">Shahbadar</div>
+<div class="arw ar fx" lang="ar" aria-hidden="true">شهبادار</div>
+<div class="rule" aria-hidden="true"></div>
+<h1 class="fx" data-ar="شهبادار مو مطعم… شهبادار بيت."><span class="sr">Shahbadar. </span>Not a restaurant. <em>A home.</em></h1>
+<p class="sub fx" data-ar="أطباق حلب كما تُطبخ في البيوت، على شارع الشيخ زايد بن سلطان في الدانة.">Aleppo's home cooking — kibbeh, mahashi, freekeh — on Sheikh Zayed Bin Sultan Street, Al Danah.</p>
+<div class="ctas fx">
+<a class="btn" href="#book"><span data-ar="احجز عبر واتساب">Reserve on WhatsApp</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+<a class="tlink" href="#menu" data-ar="شاهد القائمة">See the menu</a>
+</div>
+<p class="chip fx"><b>5.0</b> <span data-ar="على جوجل · 637 تقييمًا">on Google · 637 reviews</span></p>
+</div>
+<span class="corner a fx" data-ar="الدانة · أبوظبي">Al Danah · Abu Dhabi</span>
+<span class="corner b fx" data-ar="مطبخ حلبي">Cuisine of Aleppo</span>
+<div class="cue" aria-hidden="true"></div>
+<div class="curtain" aria-hidden="true"><div class="cp cl"></div><div class="cp cr"></div><div class="val"></div></div>
+</section>
+
+<!-- S11 proof -->
+<section class="proof" aria-label="Shahbadar in numbers"><div class="wrap">
+<div class="stat rv"><b data-c="5.0" data-d="1">5.0</b><span data-ar="تقييم جوجل">Google rating</span></div>
+<div class="stat rv"><b data-c="637">637</b><span data-ar="تقييمًا">Google reviews</span></div>
+<div class="stat rv"><b data-c="9">9</b><span data-ar="أنواع من الكبة">kinds of kibbeh</span></div>
+<div class="stat rv"><b>0</b><span data-ar="محسّنات نكهة">flavour enhancers</span></div>
+</div></section>
+
+<!-- X5 spotlight (wow) -->
+<section class="spot" id="spot" aria-labelledby="spot-h">
+<div class="below">
+<div class="plate" id="plate" aria-hidden="true"></div>
+<div class="dish">
+<p class="eyebrow" data-ar="على الطريقة الحلبية">The Aleppo way</p>
+<div class="ar-big ar" lang="ar">لحمة بكرز</div>
+<h3 id="spot-h" data-ar="لحمة بالكرز">Lahmeh bi karaz</h3>
+<p data-ar="كباب لحم غنم مشوي بعصير الكرز الحامض، مع الصنوبر والخبز والفستق الحلبي.">Grilled lamb kebab in sour cherry juice, crowned with pine nuts, bread and Aleppo pistachio.</p>
+<span class="price">116 <small>AED</small></span>
+</div>
+</div>
+<div class="dark" id="dark" aria-hidden="true"></div>
+<div class="top"><span class="eyebrow" data-ar="الطبق المميّز">Signature</span><span class="hint" id="hint" data-ar="حرّك الضوء">Move the candle</span></div>
+</section>
+
+<!-- Signature bento -->
+<section class="sec" id="menu" aria-labelledby="sig-h"><div class="wrap">
+<div class="head rv"><div><p class="eyebrow" data-ar="من مطبخنا">From our kitchen</p><h2 id="sig-h" data-ar="أطباق <em>شهبادار</em>">The <em>Shahbadar</em> table</h2></div>
+<p class="lead" data-ar="أطباق حلبية تُطبخ بالسمن البلدي ولحم الغنم الطازج. الأسعار كما في قائمتنا.">Aleppian dishes cooked in cow's-milk ghee with fresh lamb. Prices as listed on our menu.</p></div>
+<div class="bento">
+<article class="tile big rv"><div><p class="n" data-ar="الكبب والمحاشي">KIBBEH &amp; MAHSHI</p><h3 data-ar="تسعة أنواع من الكبة">Nine kinds<br>of kibbeh</h3><p data-ar="بالصينية، على السيخ، باللبن، مقلية، صاجية… اختر نوعك.">Baked, skewered, in yogurt, fried, flat on the saj — pick yours.</p></div>
+<div class="kibs ar" lang="ar"><span>كبة بالصينية</span><span>كبة على السيخ</span><span>كبة شهبادار</span><span>كبة باللبن شامية</span><span>كبة مقلية</span><span>كبة مشوية</span><span>صحن كبة مشكل</span><span>كبة لبنية حلبية</span><span>كبة صاجية</span></div></article>
+<article class="tile rv"><div><div class="an ar" lang="ar">معجوقة</div><h3>Ma'jouqa</h3><p data-ar="لحم غنم مفروم محشو بالفطر والجبنة والفليفلة والمكسرات.">Minced lamb stuffed with mushroom, cheese, peppers and nuts.</p></div><div class="pr">113 AED</div></article>
+<article class="tile rv"><div><div class="an ar" lang="ar">فتة لسانات</div><h3>Fatteh lisanat</h3><p data-ar="لسانات مطهوة على مهل بالمكسرات والرمان.">Slow-cooked lamb tongue with nuts and pomegranate.</p></div><div class="pr">91 AED</div></article>
+<article class="tile rv"><div><div class="an ar" lang="ar">سندوانات</div><h3>Sandawanat</h3><p data-ar="خضار محشية بالأرز واللحم، حمص بالسمن البلدي وفستق حلبي.">Vegetables stuffed with rice and meat, chickpeas in ghee, Aleppo pistachio.</p></div><div class="pr">95 AED</div></article>
+<article class="tile rv"><div><div class="an ar" lang="ar">كبة لبنية حلبية</div><h3>Kibbeh labaniyeh</h3><p data-ar="لبن بلحم الغنم مع الأرز والثوم والنعناع، وكبة مقلية وصحن فريكة.">Lamb yogurt with rice, garlic and mint, fried kibbeh and a plate of freekeh.</p></div><div class="pr">118 AED</div></article>
+</div>
+</div></section>
+
+<!-- Z5 swipe the menu -->
+<section class="sec" aria-labelledby="sw-h" style="padding-top:0"><div class="wrap sw">
+<div class="rv"><p class="eyebrow" data-ar="اختر أطباقك">Plan your table</p><h2 id="sw-h" data-ar="اسحب <em>القائمة</em>">Swipe <em>the menu</em></h2>
+<p class="lead" data-ar="يمين للحفظ، يسار للتخطّي. ثم أرسل اختياراتك مع حجزك على واتساب.">Right to save, left to skip. Then send your picks with your booking on WhatsApp.</p></div>
+<div class="deckw rv">
+<div class="deck" id="deck" aria-live="polite"></div>
+<div class="swb"><button type="button" id="no" aria-label="Skip"><svg viewBox="0 0 24 24" fill="none" stroke="#e0546a" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button type="button" id="yes" aria-label="Save"><svg viewBox="0 0 24 24" fill="none" stroke="#8fa86a" stroke-width="1.5"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button></div>
+<p class="cnt" id="cnt"></p>
+</div>
+</div></section>
+
+<!-- Story + promise -->
+<section class="sec story" id="promise" aria-labelledby="st-h"><div class="wrap sp">
+<div class="rv"><p class="eyebrow" data-ar="قصتنا">Our story</p><h2 id="st-h" data-ar="أربع أخوات <em>ومطبخ حلبي</em>">Four sisters, <em>one Aleppo kitchen</em></h2>
+<p class="drop" data-ar="بدأت شهبادار بحلم أربع أخوات: أن يحملن نكهة بيوت حلب ودفئها إلى الإمارات. وفي المطبخ، يجمع أسلوب الشيف نور بين تقنيات حلب الأصيلة ولمسة عصرية.">Shahbadar began with four sisters who wanted to bring the flavours and warmth of Aleppo's homes to the UAE. In the kitchen, Chef Nour pairs classic Aleppian technique with a modern hand.</p>
+<p class="pull">“Not a restaurant… a home.”<span class="ar" lang="ar">شهبادار مو مطعم… شهبادار بيت</span></p></div>
+<div class="rv"><p class="eyebrow" data-ar="وعدنا">Our promise</p>
+<ol class="idx" style="margin-top:26px">
+<li><div><b data-ar="زيت دوار الشمس وزيت الزيتون فقط">Only sunflower and olive oil</b><span data-ar="لا زيوت صناعية أو مهدرجة.">No industrial or hydrogenated oils.</span></div></li>
+<li><div><b data-ar="سمن بلدي أو دهن غنم طبيعي">Cow's-milk ghee or natural sheep fat</b><span data-ar="في كل أطباقنا.">In every dish that needs it.</span></div></li>
+<li><div><b data-ar="لحم غنم طازج فقط">Fresh lamb, always</b><span data-ar="في جميع أطباق اللحوم.">In all our meat dishes.</span></div></li>
+<li><div><b data-ar="حليب طازج كامل الدسم">Fresh double-cream milk</b><span data-ar="في كل طبق فيه حليب.">Wherever a dish calls for milk.</span></div></li>
+<li><div><b data-ar="بلا محسّنات نكهة">No flavour enhancers</b><span data-ar="ولا محسّنات طعام، لأن صحتكم وثقتكم أولويتنا.">And no food improvers — your health and trust come first.</span></div></li>
+</ol></div>
+</div></section>
+
+<!-- W9 split-flap: made to order -->
+<section class="sec" aria-labelledby="bd-h"><div class="wrap">
+<div class="poster rv">
+<p class="eyebrow" data-ar="أطباق حسب الطلب">Made to order</p>
+<h2 id="bd-h" data-ar="أطباق <em>تستحق الانتظار</em>">Worth <em>asking for</em></h2>
+<p class="lead" style="margin-inline:auto" data-ar="ستة أطباق تُحضَّر حسب الطلب. اذكرها عند الحجز.">Six dishes cooked to order. Mention yours when you book.</p>
+<div class="board" id="board" aria-hidden="true"><div class="row" id="r1"></div><div class="row s" id="r2"></div></div>
+<p class="bcap ar" lang="ar" id="bcap" aria-live="polite"></p>
+<p class="bnote" id="bnote"></p>
+</div>
+</div></section>
+
+<!-- E2A build your platter -->
+<section class="sec" id="platter" aria-labelledby="pl-h" style="padding-top:0"><div class="wrap pl">
+<div class="rv"><p class="eyebrow" data-ar="المقبلات">Cold &amp; hot mezze</p><h2 id="pl-h" data-ar="جهّز <em>صحنك</em>">Build your <em>mezze</em></h2>
+<p class="lead" data-ar="اختر مقبلاتك وشاهد صحنك يمتلئ. أرسل الطلب على واتساب.">Tap the plates you want and watch the tray fill. Send it to us on WhatsApp.</p>
+<div class="chips" id="chips"></div>
+<div class="sum"><div><span class="eyebrow" data-ar="المجموع">Total</span><br><b id="tot">0 AED</b></div><a class="btn" id="plgo" href="#" target="_blank" rel="noopener"><span data-ar="اطلب عبر واتساب">Order on WhatsApp</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+<p class="src" data-ar="الأسعار كما في قائمة shahbaadar.com.">Prices as listed on the shahbaadar.com menu.</p></div>
+<div class="tray rv" id="tray" aria-hidden="true"><div class="total"><b id="tot2">0</b><span>AED</span></div></div>
+</div></section>
+
+<!-- E17B WhatsApp booking -->
+<section class="sec bk" id="book" aria-labelledby="bk-h"><div class="wrap bkg">
+<div class="rv"><p class="eyebrow" data-ar="الحجز">Reservations</p><h2 id="bk-h" data-ar="احجز طاولتك <em>بثوانٍ</em>">Reserve in <em>one message</em></h2>
+<p class="lead" data-ar="املأ التفاصيل وستُكتب رسالة واتساب جاهزة للإرسال.">Fill in the details and your WhatsApp message writes itself, ready to send.</p>
+<form class="form" id="form" onsubmit="return false">
+<div><label for="fn" data-ar="الاسم">Name</label><input id="fn" autocomplete="name" placeholder="Your name" data-arph="اسمك"></div>
+<div><label id="gl" data-ar="عدد الضيوف">Guests</label><div class="step" role="group" aria-labelledby="gl"><button type="button" id="gm" aria-label="Fewer guests">−</button><output id="gv">4</output><button type="button" id="gp" aria-label="More guests">+</button></div></div>
+<div class="full"><label id="dlb" data-ar="اليوم">Day</label><div class="dchips" id="days" role="group" aria-labelledby="dlb"></div></div>
+<div><label for="ft" data-ar="الوقت">Time</label><input id="ft" type="time" value="20:00"></div>
+<div><label for="fo" data-ar="مناسبة">Occasion</label><input id="fo" placeholder="Birthday, family lunch…" data-arph="عيد ميلاد، غداء عائلي…"></div>
+<div class="full"><label for="fx" data-ar="ملاحظة">Note</label><textarea id="fx" rows="2" placeholder="Dishes to order ahead, seating…" data-arph="أطباق حسب الطلب، الجلسة…"></textarea></div>
+</form>
+<a class="btn solid wabtn" id="wago" href="#" target="_blank" rel="noopener"><span data-ar="افتح واتساب">Open WhatsApp</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+</div>
+<div class="phone rv" aria-label="Message preview"><div class="scr"><div class="wh"><i>S</i><div>Shahbadar<small class="ltr">+971 56 126 1379</small></div></div><div class="bub" id="bub" dir="auto"></div></div></div>
+</div></section>
+
+<!-- S19 visit -->
+<section class="sec visit" id="visit" aria-labelledby="vi-h"><div class="wrap vg">
+<div class="rv"><p class="eyebrow" data-ar="زورونا">Visit</p><h2 id="vi-h" data-ar="في قلب <em>الدانة</em>">In the heart of <em>Al Danah</em></h2>
+<dl class="dl">
+<div><dt data-ar="العنوان">Address</dt><dd data-ar="شارع الشيخ زايد بن سلطان، الدانة، E18 03، أبوظبي">Sheikh Zayed Bin Sultan St, Al Danah, E18 03, Abu Dhabi</dd></div>
+<div><dt data-ar="الهاتف">Phone</dt><dd><a class="ltr" href="tel:+971561261379">056 126 1379</a> · <a class="ltr" href="tel:+97122458072">02 245 8072</a></dd></div>
+<div><dt data-ar="البريد">Email</dt><dd><a href="mailto:Shahbadar.auh@gmail.com">Shahbadar.auh@gmail.com</a></dd></div>
+</dl>
+<div class="ctas" style="justify-content:flex-start"><a class="btn" href="https://www.google.com/maps/place/Shahbadar+Restaurant+-+%D9%85%D8%B7%D8%B9%D9%85+%D8%B4%D9%87%D8%A8%D8%A7%D8%AF%D8%A7%D8%B1%E2%80%AD/@24.4827978,54.3842595,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5e67d8b4744d0d:0xc95f58645b618e2!8m2!3d24.4827978!4d54.3842595!16s%2Fg%2F11xcxrjm38" target="_blank" rel="noopener"><span data-ar="الاتجاهات">Get directions</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="tlink" href="#book" data-ar="احجز طاولتك">Reserve a table</a></div></div>
+<div class="map rv" aria-hidden="true">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="rgba(201,168,106,.14)" stroke-width="1"><path d="M-10 60L420 20M-10 150L420 110M-10 250L420 210M60 -10L100 310M170 -10L210 310M300 -10L340 310M-10 290L420 260"/></g><path d="M-10 190L420 140" stroke="rgba(201,168,106,.5)" stroke-width="3" fill="none"/><path d="M240 -10L262 310" stroke="rgba(201,168,106,.3)" stroke-width="2" fill="none"/><text x="20" y="200" fill="rgba(239,232,220,.45)" font-size="9" letter-spacing="2" transform="rotate(-6.6 20 200)">SHEIKH ZAYED BIN SULTAN ST</text></svg>
+<span class="pin"></span><span class="ml">Shahbadar</span>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg"><div><b style="color:var(--ink);font-weight:500">Shahbadar · <span lang="ar">شهبادار</span></b><br><span data-ar="شارع الشيخ زايد بن سلطان، الدانة، أبوظبي">Sheikh Zayed Bin Sultan St, Al Danah, Abu Dhabi</span></div>
+<div class="soc"><a href="https://www.instagram.com/shahbadar.ae/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@shahbadar.restaur" target="_blank" rel="noopener">TikTok</a><a href="https://snapchat.com/t/S6u5GNCL" target="_blank" rel="noopener">Snapchat</a></div></div>
+<div class="fbig" aria-hidden="true">SHAHBADAR</div>
+<p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com/" target="_blank" rel="noopener">hadimoussawi.com</a></p>
+</div></footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+<a href="https://wa.me/971561261379" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-3.9-1z"/></svg><span>WhatsApp</span></a>
+<a href="tel:+971561261379"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1"/></svg><span data-ar="اتصل">Call</span></a>
+<a class="p" href="#book"><span data-ar="احجز طاولة">Book a table</span></a>
+</nav>
+
+<script>
+(function(){
+var d=document,H=d.documentElement,W='971561261379',RM=matchMedia('(prefers-reduced-motion: reduce)').matches,TOUCH=matchMedia('(hover: none)').matches,AR=false;
+H.classList.add('js');
+function $(s,c){return (c||d).querySelector(s)}function $$(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function T(en,ar){return AR?ar:en}
+/* ---------- hero ---------- */
+var word=$('#word'),hero=$('#hero');
+word.innerHTML=word.textContent.split('').map(function(c,i){return '<span class="l" style="transition-delay:'+(0.7+i*0.09)+'s">'+c+'</span>'}).join('');
+$$('.hero .fx').forEach(function(e,i){if(!e.style.transitionDelay)e.style.transitionDelay=(1.5+i*0.12)+'s'});
+requestAnimationFrame(function(){requestAnimationFrame(function(){hero.classList.add('open')})});
+/* ambient glow follows pointer, drifts on touch; paused off-screen */
+var glow=$('#glow'),gx=innerWidth/2,gy=innerHeight/2,tx=gx,ty=gy,heroOn=true,gt=0;
+if(!RM){
+ if(!TOUCH)hero.addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY},{passive:true});
+ (function loop(t){if(heroOn){if(TOUCH){gt=t/1000;tx=innerWidth*(.5+.3*Math.sin(gt*.35));ty=innerHeight*(.45+.2*Math.cos(gt*.27))}gx+=(tx-gx)*.06;gy+=(ty-gy)*.06;glow.style.transform='translate3d('+gx+'px,'+gy+'px,0)'}requestAnimationFrame(loop)})(0);
+}
+new IntersectionObserver(function(es){heroOn=es[0].isIntersecting},{}).observe(hero);
+/* ---------- header + mobile bar ---------- */
+var hdr=$('#hdr'),mbar=$('#mbar'),ticking=false;
+function onS(){ticking=false;var y=scrollY;hdr.classList.toggle('sc',y>40);mbar.classList.toggle('on',y>innerHeight*.6)}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onS)}},{passive:true});onS();
+/* ---------- reveal + count-up ---------- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);var b=e.target.querySelector('[data-c]');if(b&&!RM)count(b)}})},{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(function(e){var p=e.parentElement,sib=$$(':scope > .rv',p),i=sib.indexOf(e);e.style.transitionDelay=(i*0.14)+'s';io.observe(e)});
+function count(b){var to=parseFloat(b.dataset.c),dec=+(b.dataset.d||0),t0=null;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1),v=to*(1-Math.pow(1-k,3));b.textContent=v.toFixed(dec);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+/* ---------- X5 spotlight ---------- */
+var spot=$('#spot'),dark=$('#dark'),plate=$('#plate'),spotOn=false,sx=0,sy=0,stx=0,sty=0,sw=1,sh=1,userMoved=false;
+var P=[[50,50,'kb'],[38,44,'kb'],[60,40,'kb'],[44,60,'kb'],[62,58,'kb']],i;
+for(i=0;i<14;i++){var a=i/14*6.283,r=18+(i%3)*5;P.push([50+Math.cos(a)*r,50+Math.sin(a)*r,'ch'])}
+for(i=0;i<16;i++){var a2=i/16*6.283+.3,r2=10+(i%4)*7;P.push([50+Math.cos(a2)*r2,50+Math.sin(a2)*r2,i%2?'ps':'pn'])}
+plate.innerHTML=P.map(function(p){return '<i class="'+p[2]+'" style="left:'+p[0]+'%;top:'+p[1]+'%;transform:translate(-50%,-50%) rotate('+(p[0]*7%90)+'deg)"></i>'}).join('');
+function sz(){var r=spot.getBoundingClientRect();sw=r.width;sh=r.height}sz();addEventListener('resize',sz,{passive:true});
+if(!RM){
+ spot.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=spot.getBoundingClientRect();stx=e.clientX-r.left;sty=e.clientY-r.top;userMoved=true},{passive:true});
+ spot.addEventListener('pointerleave',function(){userMoved=false},{passive:true});
+ new IntersectionObserver(function(es){spotOn=es[0].isIntersecting;if(spotOn)requestAnimationFrame(sl)},{}).observe(spot);
+}
+function sl(t){if(!spotOn)return;if(!userMoved){var k=t/1000;stx=sw*(.5+.32*Math.sin(k*.5));sty=sh*(.5+.22*Math.sin(k*.83))}sx+=(stx-sx)*.08;sy+=(sty-sy)*.08;dark.style.transform='translate3d('+(sx-sw/2)+'px,'+(sy-sh/2)+'px,0)';requestAnimationFrame(sl)}
+sx=sw/2;sy=sh/2;
+if(TOUCH)$('#hint').setAttribute('data-ar','الضوء يتحرّك وحده'),$('#hint').textContent='The candle drifts on its own';
+/* ---------- Z5 swipe deck ---------- */
+var DISH=[
+['محاشي حلبية مشكلة','Aleppo mahashi','Eggplant and zucchini stuffed with rice and lamb, in tomato and lemon.','كوسا وباذنجان محشي بالأرز واللحم، بصلصة البندورة والليمون.',75,'#8d1426','#c9a86a'],
+['فريكة (منسف حلبي)','Freekeh, Aleppo mansaf','Freekeh and rice layered with minced lamb, lamb shank and nuts, with yogurt sauce.','طبقات فريكة وأرز مع لحم مفروم وموزات غنم ومكسرات، مع لبن مطبوخ بالسمن.',128,'#6f8a46','#e7d3a6'],
+['كبة شهبادار','Shahbadar kibbeh','Fried kibbeh patties with the house spice blend and hot pepper.','أقراص كبة مقلية بخلطة بهارات شهبادار والفلفل الحار.',66,'#7a3a1f','#d27a45'],
+['كماية باللحم (فقع)','Kammayeh with lamb','Slow-cooked brown truffle with lamb, Shahbadar rice and nuts.','فقع مطهو على مهل مع قطع لحم الغنم وأرز شهبادار والمكسرات.',140,'#5a4330','#c9a86a'],
+['حراق إصبعه','Harraq esba’o','Lentils and dough in tamarind, crispy onion, coriander and pomegranate.','عدس وعجين بدبس التمر الهندي، بصل مقرمش وكزبرة ورمان.',63,'#4a0a14','#e0546a'],
+['شيخ المحشي','Sheikh el-mahshi','Zucchini stuffed with lamb and pine nuts, cooked in yogurt, with rice.','كوسا محشية باللحم والصنوبر، مطبوخة باللبن، مع الأرز.',87,'#d9ccb6','#8fa86a'],
+['يبرق (ورق عنب باللحم)','Yabraq','Grape leaves stuffed with rice and minced meat, in lemon and garlic, with lamb.','ورق عنب محشي بالأرز واللحم، بصلصة الليمون والثوم، مع لحم الغنم.',115,'#3f5a2c','#8fa86a'],
+['هيطلية','Haytaliyeh','Milk pudding with orange blossom, Arabic ice cream and Aleppo pistachio.','حلوى الحليب بماء الزهر مع البوظة العربية والفستق الحلبي.',42,'#efe6d6','#8fa86a']];
+var deck=$('#deck'),cnt=$('#cnt'),idx=0,saved=[],cards=[];
+function renderDeck(){deck.innerHTML='';cards=[];idx=0;saved=[];
+ DISH.forEach(function(x,k){var c=d.createElement('article');c.className='card';c.innerHTML='<span class="stamp y">'+T('Save','احفظ')+'</span><span class="stamp n">'+T('Skip','تخطَّ')+'</span><div class="art" style="background:radial-gradient(circle at 40% 35%,'+x[6]+' 0 14%,'+x[5]+' 15% 42%,transparent 43%),radial-gradient(circle,transparent 52%,rgba(201,168,106,.25) 53% 54%,transparent 55%)"></div><div><div class="an ar" lang="ar">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+T(x[2],x[3])+'</p></div><div class="pr">'+x[4]+' AED</div>';deck.appendChild(c);cards.push(c)});
+ var pk=d.createElement('div');pk.className='picks';pk.id='picks';deck.appendChild(pk);layout();}
+function layout(){cards.forEach(function(c,k){var o=k-idx;if(o<0)return;c.style.zIndex=100-o;c.style.opacity=o>2?0:1;c.style.transform='translate3d(0,'+(o*14)+'px,0) scale('+(1-o*.05)+')';c.style.pointerEvents=o===0?'auto':'none'});cnt.textContent=idx<DISH.length?(idx+1)+' / '+DISH.length:''}
+function fly(dir){if(idx>=DISH.length)return;var c=cards[idx];if(dir>0)saved.push(DISH[idx]);c.style.transition='transform 700ms cubic-bezier(.2,.8,.2,1),opacity 700ms cubic-bezier(.2,.8,.2,1)';c.style.transform='translate3d('+(dir*140)+'%,-6%,0) rotate('+(dir*18)+'deg)';c.style.opacity=0;c.style.pointerEvents='none';idx++;layout();if(idx>=DISH.length)setTimeout(showPicks,400)}
+function showPicks(){var p=$('#picks'),tot=0;p.innerHTML='<p class="eyebrow">'+T('Your picks','اختياراتك')+'</p><ul>'+(saved.length?saved.map(function(x){tot+=x[4];return '<li><span>'+(AR?x[0]:x[1])+'</span><span>'+x[4]+' AED</span></li>'}).join(''):'<li>'+T('Nothing saved yet — every dish deserves a second look.','لم تحفظ شيئًا بعد، كل طبق يستحق نظرة ثانية.')+'</li>')+'</ul><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/'+W+'?text='+encodeURIComponent(T('Hi Shahbadar, I’d like to book a table. Dishes I’d love to try: ','مرحباً شهبادار، أود حجز طاولة. الأطباق التي أود تجربتها: ')+saved.map(function(x){return x[0]}).join('، '))+'"><span>'+T('Book with my picks','احجز مع اختياراتي')+'</span></a><button type="button" class="tlink again" id="again">'+T('Start again','ابدأ من جديد')+'</button>';p.classList.add('on');$('#again').onclick=function(){p.classList.remove('on');setTimeout(renderDeck,300)}}
+var drag=null,dx=0,dragRaf=0;
+deck.addEventListener('pointerdown',function(e){var c=e.target.closest('.card');if(!c||c!==cards[idx])return;drag={c:c,x:e.clientX,y:e.clientY,id:e.pointerId,on:false};dx=0},{passive:true});
+addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.id)return;var mx=e.clientX-drag.x,my=e.clientY-drag.y;if(!drag.on){if(Math.abs(mx)<8)return;if(Math.abs(my)>Math.abs(mx)){drag=null;return}drag.on=true;drag.c.style.transition='none';try{drag.c.setPointerCapture(e.pointerId)}catch(_){}}dx=mx;if(!dragRaf)dragRaf=requestAnimationFrame(function(){dragRaf=0;if(!drag)return;drag.c.style.transform='translate3d('+dx+'px,0,0) rotate('+(dx*.05)+'deg)';drag.c.children[0].style.opacity=Math.max(0,Math.min(1,dx/90));drag.c.children[1].style.opacity=Math.max(0,Math.min(1,-dx/90))})},{passive:true});
+addEventListener('pointerup',function(e){if(!drag)return;var c=drag.c,on=drag.on;drag=null;if(!on)return;c.style.transition='';c.children[0].style.opacity=0;c.children[1].style.opacity=0;if(Math.abs(dx)>90)fly(dx>0?1:-1);else layout()},{passive:true});
+$('#yes').onclick=function(){fly(1)};$('#no').onclick=function(){fly(-1)};
+deck.tabIndex=0;deck.addEventListener('keydown',function(e){if(e.key==='ArrowRight')fly(AR?-1:1);if(e.key==='ArrowLeft')fly(AR?1:-1)});
+/* ---------- W9 split-flap ---------- */
+var MTO=[['MOLOKHIA','ملوخية','Chicken molokhia, Aleppo style, with pine nuts','ملوخية بالدجاج على الطريقة الحلبية مع الصنوبر'],['SUMAC KIBBEH','كبة سماقية','Eggplant and lamb in sumac, with kibbeh and rice','باذنجان ولحم بالسماق، مع الكبة والأرز'],['QUINCE KIBBEH','كبة سفرجلية','Quince in pomegranate with lamb, kibbeh and rice','سفرجل بدبس الرمان مع اللحم والكبة والأرز'],['MAMOUNIYEH','مامونية','Semolina in ghee, syrup and cinnamon, with cream and cheeses','سميد بالسمن العربي والقطر والقرفة، مع القشطة والأجبان'],['NOUR BASBOUSA','بسبوسة نور','Saffron semolina cake with cream, pistachio and rose','بسبوسة بالزعفران محشوة بالقشطة مع الفستق وبتلات الورد'],['SHAHBADAR CAKE','كيك شهبادار','Butter cake rich with nuts and cinnamon','كيك غني بالزبدة والمكسرات والقرفة']];
+var COLS=innerWidth<640?14:16,r1=$('#r1'),r2=$('#r2'),bcap=$('#bcap'),bnote=$('#bnote'),bi=0,bOn=false,bTimer=0;
+function mk(row){row.innerHTML='';for(var k=0;k<COLS;k++){var c=d.createElement('span');c.className='cell';c.innerHTML='<span class="f"> </span>';row.appendChild(c)}}
+mk(r1);mk(r2);
+function pad(s){s=s.slice(0,COLS);var l=Math.floor((COLS-s.length)/2);return (' '.repeat(l)+s+' '.repeat(COLS)).slice(0,COLS)}
+function setRow(row,s,anim){$$('.f',row).forEach(function(f,k){var ch=s[k];if(f.textContent===ch)return;if(!anim||RM||!f.animate){f.textContent=ch;return}
+ var a=f.animate([{transform:'rotateX(0)'},{transform:'rotateX(-90deg)'}],{duration:160,delay:k*28,easing:'cubic-bezier(.55,0,1,.45)',fill:'forwards'});a.onfinish=function(){f.textContent=ch;f.animate([{transform:'rotateX(90deg)'},{transform:'rotateX(0)'}],{duration:220,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'})}})}
+function showB(anim){var x=MTO[bi];setRow(r1,pad(x[0]),anim);setRow(r2,pad('TO ORDER '+(bi+1)+'/6'),anim);bcap.style.opacity=0;setTimeout(function(){bcap.textContent=x[1];bnote.textContent=T(x[2],x[3]);bcap.style.opacity=1},anim?300:0)}
+showB(false);
+function tick(){if(!bOn)return;bi=(bi+1)%MTO.length;showB(true);bTimer=setTimeout(tick,4200)}
+new IntersectionObserver(function(es){bOn=es[0].isIntersecting;clearTimeout(bTimer);if(bOn&&!RM)bTimer=setTimeout(tick,1800)},{}).observe($('#board'));
+/* ---------- E2A platter ---------- */
+var MEZ=[['حمص','Hummus',32,'#e3cfa3','Hummus','حمص'],['متبل الشمندر','Beetroot mutabal',42,'#a3385f','Beetroot','شمندر'],['متبل بانجان','Eggplant mutabal',42,'#b89a78','Mutabal','متبل'],['المحمرة','Muhammara',51,'#c0472e','Muhammara','محمرة'],['مكمور البانجان','Makmour batinjan',62,'#7a4a33','Makmour','مكمور'],['كبة نية','Kibbeh nayeh',85,'#d98a86','Kibbeh nayeh','كبة نية'],['بطاطا حرّة','Batata harra',47,'#e09a3e','Batata harra','بطاطا حرّة'],['حمص باللحمة والصنوبر','Hummus with meat & pine nuts',55,'#cdae78','Hummus &amp; meat','حمص باللحمة'],['تريت باللبن','Tirit bil laban',72,'#efe6d6','Tirit','تريت'],['باطرش حموي','Batersh hamawi',76,'#9a6a4a','Batersh','باطرش']];
+var chips=$('#chips'),tray=$('#tray'),sel=[],shown=0,totEl=$('#tot'),tot2=$('#tot2'),plgo=$('#plgo');
+function renderChips(){chips.innerHTML=MEZ.map(function(m,k){return '<button type="button" aria-pressed="'+(sel.indexOf(k)>-1)+'" data-k="'+k+'"><i class="dot" style="background:'+m[3]+'"></i>'+(AR?m[0]:m[1])+'<span>'+m[2]+'</span></button>'}).join('')}
+renderChips();
+chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=+b.dataset.k,p=sel.indexOf(k);if(p>-1){sel.splice(p,1);var el=tray.querySelector('[data-k="'+k+'"]');if(el){if(el.animate&&!RM){var a=el.animate([{transform:el.style.transform,opacity:1},{transform:el.style.transform+' scale(.4)',opacity:0}],{duration:400,easing:'cubic-bezier(.65,0,.35,1)'});a.onfinish=function(){el.remove();arrange()}}else{el.remove();arrange()}}}else{sel.push(k);var it=d.createElement('div');it.className='it';it.dataset.k=k;it.style.background=MEZ[k][3];it.innerHTML=AR?MEZ[k][5]:MEZ[k][4];tray.appendChild(it);arrange(it)}b.setAttribute('aria-pressed',p<0);upd()});
+function arrange(fresh){var its=$$('.it',tray),n=its.length,w=tray.clientWidth,R=n===1?0:w*(n<5?.19:.22),sc=n<=4?1:n<=7?.82:.68;tray.classList.toggle('has',n>0);its.forEach(function(el,j){var a=n===1?0:j/n*6.283-1.57,t='translate3d('+(Math.cos(a)*R).toFixed(1)+'px,'+(Math.sin(a)*R).toFixed(1)+'px,0) scale('+sc+')';if(el===fresh&&el.animate&&!RM){el.style.transform=t;el.animate([{transform:t+' translate3d(0,-160%,0)',opacity:0},{transform:t,opacity:1}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'})}else if(el.animate&&!RM&&el.style.transform&&el.style.transform!==t){var from=el.style.transform;el.style.transform=t;el.animate([{transform:from},{transform:t}],{duration:600,easing:'cubic-bezier(.65,0,.35,1)'})}else el.style.transform=t})}
+var shownT=0;
+function upd(){var to=sel.reduce(function(s,k){return s+MEZ[k][2]},0),from=shownT,t0=null;shownT=to;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/600,1),v=Math.round(from+(to-from)*(1-Math.pow(1-k,3)));totEl.textContent=v+' AED';tot2.textContent=v;if(k<1)requestAnimationFrame(f)}if(RM){totEl.textContent=to+' AED';tot2.textContent=to}else requestAnimationFrame(f);
+ plgo.href='https://wa.me/'+W+'?text='+encodeURIComponent(T('Hi Shahbadar, I’d like to order: ','مرحباً شهبادار، أود طلب: ')+(sel.length?sel.map(function(k){return MEZ[k][0]}).join('، '):'')) }
+upd();
+/* ---------- E17B booking ---------- */
+var fn=$('#fn'),gv=$('#gv'),ft=$('#ft'),fo=$('#fo'),fx=$('#fx'),bub=$('#bub'),wago=$('#wago'),days=$('#days'),guests=4,day=0,typed='',target='',typT=0;
+function dayList(){var o=[],n=new Date();for(var k=0;k<5;k++){var x=new Date(n);x.setDate(n.getDate()+k);o.push(k===0?T('Today','اليوم'):k===1?T('Tomorrow','غدًا'):x.toLocaleDateString(AR?'ar-AE':'en-GB',{weekday:'short',day:'numeric',month:'short'}))}return o}
+function renderDays(){days.innerHTML=dayList().map(function(s,k){return '<button type="button" aria-pressed="'+(k===day)+'" data-k="'+k+'">'+s+'</button>'}).join('')}
+days.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;day=+b.dataset.k;renderDays();msg()});
+$('#gm').onclick=function(){guests=Math.max(1,guests-1);gv.textContent=guests;msg()};$('#gp').onclick=function(){guests=Math.min(30,guests+1);gv.textContent=guests;msg()};
+[fn,ft,fo,fx].forEach(function(e){e.addEventListener('input',msg)});
+function msg(){var dl=dayList()[day];target=AR?('مرحباً شهبادار 👋\nأود حجز طاولة'+(fn.value?' باسم '+fn.value:'')+'.\nعدد الضيوف: '+guests+'\nاليوم: '+dl+'\nالوقت: '+ft.value+(fo.value?'\nالمناسبة: '+fo.value:'')+(fx.value?'\nملاحظة: '+fx.value:'')):('Hi Shahbadar 👋\nI’d like to book a table'+(fn.value?' for '+fn.value:'')+'.\nGuests: '+guests+'\nDay: '+dl+'\nTime: '+ft.value+(fo.value?'\nOccasion: '+fo.value:'')+(fx.value?'\nNote: '+fx.value:''));
+ wago.href='https://wa.me/'+W+'?text='+encodeURIComponent(target);if(RM){bub.textContent=target;typed=target;return}if(!typT)typT=requestAnimationFrame(typeStep)}
+var lastT=0;function typeStep(t){typT=0;if(t-lastT<16){typT=requestAnimationFrame(typeStep);return}lastT=t;var p=0;while(p<typed.length&&p<target.length&&typed[p]===target[p])p++;if(typed.length>p)typed=typed.slice(0,Math.max(p,typed.length-6));else if(typed.length<target.length)typed=target.slice(0,typed.length+2);bub.textContent=typed;if(typed!==target)typT=requestAnimationFrame(typeStep)}
+renderDays();
+var bkOn=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!bkOn){bkOn=true;msg()}},{}).observe(bub);
+/* ---------- language switch ---------- */
+$$('[data-ar]').forEach(function(e){e.dataset.en=e.innerHTML});
+$$('[data-arph]').forEach(function(e){e.dataset.enph=e.placeholder});
+function setLang(l){AR=l==='ar';H.lang=AR?'ar':'en';H.dir=AR?'rtl':'ltr';$$('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+ $$('[data-ar]').forEach(function(e){e.innerHTML=AR?e.dataset.ar:e.dataset.en});$$('[data-arph]').forEach(function(e){e.placeholder=AR?e.dataset.arph:e.dataset.enph});
+ renderDeck();renderChips();$$('.it',tray).forEach(function(el){el.innerHTML=AR?MEZ[+el.dataset.k][5]:MEZ[+el.dataset.k][4]});upd();renderDays();if(bkOn)msg();bnote.textContent=T(MTO[bi][2],MTO[bi][3]);try{localStorage.setItem('sb-lang',l)}catch(_){}}
+$$('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+renderDeck();
+try{if(localStorage.getItem('sb-lang')==='ar')setLang('ar')}catch(_){}
+})();
+</script>
 <script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/shahbaadar-com-mqn9"}' async src="https://gc.zgo.at/count.js"></script></body>
 </html>
