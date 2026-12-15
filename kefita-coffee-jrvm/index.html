@@ -1,173 +1,635 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kefita Coffee — Ethiopian coffee house in Houston</title>
-<meta name="description" content="Houston's Ethiopian specialty coffee house at 2506 La Branch St, Midtown. Rated 4.8 on Google from 335 reviews.">
-<meta name="robots" content="noindex">
-<meta property="og:title" content="Kefita Coffee — Houston's Ethiopian coffee house">
-<meta property="og:description" content="A homepage concept for Kefita Coffee.">
-<meta property="og:image" content="img/1.webp">
+<meta name="description" content="Kefita Coffee: Ethiopian specialty coffee, coffee flights, art and community at 2506 La Branch St, Midtown Houston. Rated 4.8 on Google from 335 reviews.">
+<meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Kefita Coffee — The original language of coffee">
+<meta property="og:description" content="Ethiopian coffee house in Midtown Houston · 4.8 on Google · 335 reviews">
+<meta property="og:image" content="img/1.webp">
+<meta name="theme-color" content="#120e0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
---bg:#f7f4ee;--surface:#efeae1;--ink:#151311;--muted:#5f5850;--accent:#9a3c14;--accent-ink:#fff;--line:#ddd6ca;
---overlay:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.5));
---f:'Manrope',system-ui,sans-serif;
---t-hero:clamp(40px,7.6vw,96px);--t-h2:clamp(28px,3.8vw,48px);--t-body:clamp(15px,1.1vw,17px);
---lh-hero:1.0;--lh-body:1.6;--pad:clamp(96px,12vw,176px);--gut:clamp(24px,4.4vw,64px);
---r-s:0;--r-m:2px;--r-l:4px;--ease:cubic-bezier(.19,1,.22,1);--fast:300ms;--base:800ms;--slow:1300ms;--stagger:110ms}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--f);font-weight:400;font-size:var(--t-body);line-height:var(--lh-body);color:var(--ink);background:var(--bg)}
-a{color:inherit}img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.w{max-width:1280px;margin:0 auto;padding:0 var(--gut)}
-.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.hd{position:fixed;inset:0 0 auto;z-index:50;height:88px;display:flex;align-items:center;background:rgba(247,244,238,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:height var(--base) var(--ease),background var(--base)}
-.hd.sm{height:64px;background:rgba(247,244,238,.9);backdrop-filter:blur(18px)}
-.hd .w{display:flex;justify-content:space-between;align-items:center;width:100%}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;letter-spacing:.02em}
-.logo img{width:36px;height:36px;object-fit:contain}
-.nav{display:none;gap:30px;list-style:none;font-size:13px}
-.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}.nav b{font-weight:600;color:var(--ink);margin-right:6px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:0;border-radius:var(--r-m);cursor:pointer;transition:background var(--fast),transform var(--fast)}
-.btn:hover{background:var(--accent)}.btn:active{transform:scale(.97)}
-.btn i{font-style:normal;transition:transform var(--fast) var(--ease)}.btn:hover i{transform:translateX(4px)}
-.lnk{font-weight:600;text-decoration:none;display:inline-flex;gap:8px;align-items:center;padding:10px 0}
-.lnk i{font-style:normal;transition:transform var(--fast) var(--ease)}.lnk:hover i{transform:translateX(4px)}
-.hero{padding:150px 0 0}
-h1{font-weight:300;font-size:var(--t-hero);line-height:var(--lh-hero);letter-spacing:-.02em;max-width:14ch;margin:22px 0 26px;text-wrap:balance}
-h1 b{font-weight:600}
-.hrow{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
-.hero figure{margin-top:clamp(40px,6vw,72px);overflow:hidden;border-radius:var(--r-l);aspect-ratio:16/9}
-.hero figure img{width:100%;height:100%;object-fit:cover;animation:zoom 1.4s var(--ease) both}
-@keyframes zoom{from{transform:scale(1.08)}}
-.rise{animation:rise 1s var(--ease) both}.rise:nth-child(2){animation-delay:.09s}.rise:nth-child(3){animation-delay:.18s}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-section{padding:var(--pad) 0}
-h2{font-weight:300;font-size:var(--t-h2);line-height:1.1;letter-spacing:-.01em;margin:16px 0 20px;max-width:18ch}
-h2 b{font-weight:600}
-.sub{color:var(--muted);max-width:32em}
-.facts{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);margin-top:clamp(56px,7vw,96px)}
-.facts div{padding:24px 0;border-bottom:1px solid var(--line)}
-.facts b{display:block;font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.1}
-.facts span{font-size:13px;color:var(--muted)}
-.scroll{height:220vh;position:relative}
-.scroll .stick{position:sticky;top:0;height:100vh;display:grid;align-items:center}
-.big{font-weight:300;font-size:clamp(32px,5.4vw,72px);line-height:1.12;letter-spacing:-.015em;max-width:20ch}
-.big span{color:#cfc7ba;transition:color .5s var(--ease)}
-.big span.on{color:var(--ink)}
-.big span.acc.on{color:var(--accent)}
-.idx{list-style:none;border-top:1px solid var(--line);margin-top:48px;position:relative}
-.idx li{display:grid;grid-template-columns:48px 1fr;gap:8px 16px;padding:26px 0;border-bottom:1px solid var(--line);cursor:default}
-.idx .n{font-size:12px;color:var(--muted);padding-top:10px}
-.idx h3{font-weight:300;font-size:clamp(26px,3.2vw,44px);line-height:1.15;transition:transform var(--base) var(--ease)}
-.idx li:hover h3{transform:translateX(12px)}
-.idx p{grid-column:2;color:var(--muted);max-width:34em}
-.idx .ph{grid-column:2;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-l);margin-top:8px}
-.idx .ph img{width:100%;height:100%;object-fit:cover}
-.sample{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px dashed #bdb4a6;padding:4px 10px;display:inline-block;margin-top:10px}
-.shop{background:var(--surface)}
-.shop .w{display:grid;gap:40px;align-items:center}
-.bag{border:1px solid var(--line);padding:clamp(28px,4vw,48px);background:var(--bg);border-radius:var(--r-l)}
-.bag .price{font-weight:300;font-size:clamp(40px,5vw,64px);line-height:1;margin:18px 0}
-.visit .w{display:grid;gap:48px}
-.hours{list-style:none;border-top:1px solid var(--line)}
-.hours li{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
-footer{border-top:1px solid var(--line);padding:56px 0 110px;font-size:14px;color:var(--muted)}
-footer .w{display:grid;gap:20px}
-footer .word{font-weight:600;font-size:clamp(56px,13vw,180px);line-height:.9;letter-spacing:-.04em;color:var(--ink)}
-.credit{font-size:12px}
-.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(247,244,238,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.08)}
-.bar a{flex:1;min-height:48px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;background:#fff}
-.bar a:last-child{background:var(--ink);color:#fff}
-.rv{opacity:0;transform:translateY(24px);transition:opacity var(--slow) var(--ease),transform var(--slow) var(--ease)}
+ --bg:#120e0b;--surface:#1d1713;--ink:#f6efe4;--muted:#bfb19e;--accent:#ff6b2c;--accent-ink:#140c07;
+ --paper:#f3ead9;--paper-ink:#17110d;--paper-muted:#5d5045;--line:rgba(246,239,228,.13);
+ --overlay:linear-gradient(180deg,rgba(18,14,11,.35) 0%,rgba(18,14,11,.05) 35%,rgba(18,14,11,.82) 100%);
+ --f-head:"Anton",Impact,"Arial Narrow",sans-serif;--f-body:"Manrope",system-ui,sans-serif;
+ --hero:clamp(56px,13.5vw,176px);--h2:clamp(42px,8vw,104px);--body:clamp(16px,1.2vw,18px);
+ --pad:clamp(72px,10vw,136px);--gut:clamp(16px,4vw,40px);--max:1280px;
+ --r-s:0px;--r-m:6px;--r-l:14px;
+ --ease:cubic-bezier(.16,1,.3,1);--ease2:cubic-bezier(.2,.8,.2,1);--fast:180ms;--base:450ms;--slow:800ms;--stag:60ms;
+ --warm:radial-gradient(120% 90% at 30% 20%,#5a3420 0%,#2a1a12 55%,#140e0b 100%);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 var(--body)/1.55 var(--f-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font:800 12px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--f-head);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;margin:0;line-height:.9}
+h2{font-size:var(--h2)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 22px;min-height:52px;font:800 15px/1 var(--f-body);letter-spacing:.02em;text-decoration:none;border-radius:var(--r-m);overflow:hidden;isolation:isolate;transition:transform var(--fast) var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;transform:translateX(-101%);transition:transform var(--base) var(--ease)}
+.btn:hover::before{transform:translateX(0)}
+.btn:active{transform:scale(.97)}
+.btn .ar{display:inline-block;transition:transform var(--base) var(--ease)}
+.btn:hover .ar{transform:translateX(5px)}
+.btn-a{background:var(--accent);color:var(--accent-ink);box-shadow:6px 6px 0 rgba(255,107,44,.28)}
+.btn-a::before{background:#ffd2bd}
+.btn-g{color:var(--ink);border:1.5px solid rgba(246,239,228,.45)}
+.btn-g::before{background:var(--ink)}
+.btn-g:hover{color:var(--bg)}
+.tag{display:inline-block;font:700 11px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:99px;border:1px solid currentColor;opacity:.8}
+/* progress + header */
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+header.top{position:fixed;inset:0 0 auto 0;z-index:50;padding:12px var(--gut)}
+header.top .glass{position:absolute;inset:0;background:rgba(18,14,11,.62);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line);opacity:0;transition:opacity var(--base) var(--ease)}
+header.top.on .glass{opacity:1}
+.hin{position:relative;max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:20px;transform-origin:50% 0;transition:transform var(--base) var(--ease)}
+header.top.on .hin{transform:scale(.94)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .pill{background:var(--paper);border-radius:99px;padding:6px 12px;display:flex;align-items:center;height:42px}
+.logo img{height:28px;width:auto}
+.logo b{font:400 22px/1 var(--f-head);letter-spacing:.04em;text-transform:uppercase}
+nav.links{margin-left:auto;display:flex;gap:26px}
+nav.links a{font:700 14px/1 var(--f-body);text-decoration:none;color:var(--muted);transition:color var(--fast)}
+nav.links a:hover{color:var(--ink)}
+header .btn{padding:12px 16px;min-height:44px;font-size:14px}
+@media(max-width:860px){nav.links{display:none}header .btn{margin-left:auto}}
+/* HERO — Z1 liquid photo + E6A time-aware */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--warm)}
+.liquid{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.08);animation:heroIn 1.6s var(--ease2) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.liquid image{opacity:0;transition:opacity .9s var(--ease2)}
+.liquid image.show{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:var(--overlay);pointer-events:none}
+.ring{position:absolute;left:0;top:0;width:120px;height:120px;margin:-60px 0 0 -60px;border:1.5px solid rgba(255,255,255,.55);border-radius:50%;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s}
+.hero.hov .ring{opacity:1}
+.hero-c{position:relative;z-index:3;width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gut) clamp(96px,12vh,120px)}
+.hero h1{font-size:var(--hero);line-height:.86;max-width:11ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.02em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.08s}.hero h1 .ln:nth-child(3)>span{animation-delay:.16s}
+.hero h1 em{font-style:normal;color:var(--accent)}
+@keyframes rise{to{transform:none}}
+.fade{opacity:0;transform:translateY(24px);animation:fu .9s var(--ease) forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+.hero .sub{max-width:34ch;margin:20px 0 26px;font-size:clamp(17px,1.5vw,20px);color:#efe5d6}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{position:absolute;z-index:3;top:clamp(84px,14vh,120px);right:var(--gut);display:flex;align-items:center;gap:10px;background:rgba(18,14,11,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:99px;padding:10px 16px;font:700 14px/1 var(--f-body)}
+.chip .st{color:var(--accent)}
+.timepill{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px}
+.timepill i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,107,44,.6);animation:pulse 2.4s var(--ease2) infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,44,.55)}70%{box-shadow:0 0 0 12px rgba(255,107,44,0)}100%{box-shadow:0 0 0 0 rgba(255,107,44,0)}}
+.scrollcue{position:absolute;z-index:3;bottom:28px;right:var(--gut);font:700 11px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl}
+@media(max-width:640px){.scrollcue{display:none}.chip{font-size:13px;padding:8px 12px}}
+/* ticker + stats */
+.ticker{background:var(--accent);color:var(--accent-ink);overflow:hidden;white-space:nowrap;padding:16px 0;border-block:2px solid var(--bg)}
+.ticker .tr{display:inline-flex;animation:mq 36s linear infinite}
+.ticker span{font:400 clamp(22px,3vw,34px)/1 var(--f-head);text-transform:uppercase;padding:0 22px}
+.ticker:hover .tr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stats>div{padding:clamp(28px,4vw,48px) var(--gut);border-right:1px solid var(--line)}
+.stats>div:last-child{border-right:0}
+.stats b{display:block;font:400 clamp(48px,7vw,96px)/.9 var(--f-head);color:var(--ink)}
+.stats small{display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size:14px}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats>div:nth-child(2){border-right:0}.stats>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* Z2 photo trail */
+.trail{position:relative;height:clamp(520px,92vh,860px);overflow:hidden;background:var(--bg);cursor:crosshair;touch-action:pan-y}
+.trail .word{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:5;pointer-events:none;padding:0 var(--gut)}
+.trail .word h2{font-size:clamp(64px,17vw,250px);line-height:.82;mix-blend-mode:difference;color:#fff}
+.trail .word p{margin:22px 0 0;color:var(--muted);font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.trail .ti{position:absolute;left:0;top:0;width:clamp(150px,18vw,250px);aspect-ratio:4/5;border-radius:var(--r-l);overflow:hidden;opacity:0;will-change:transform,opacity;background:var(--warm);z-index:3;pointer-events:none}
+.trail .ti img{width:100%;height:100%;object-fit:cover}
+/* story — L1 split */
+.story{padding:var(--pad) 0}
+.story .g{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px);align-items:center}
+.story figure{margin:0;position:relative;border-radius:var(--r-l);overflow:hidden;aspect-ratio:4/5;background:var(--warm)}
+.story figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.4s var(--ease2)}
+.story figure.in img{transform:scale(1)}
+.story figure .cap{position:absolute;left:16px;bottom:16px;background:var(--accent);color:var(--accent-ink);font:400 18px/1 var(--f-head);text-transform:uppercase;padding:10px 14px;border-radius:var(--r-m)}
+.story h2{font-size:clamp(44px,6.4vw,92px);margin:16px 0 26px}
+.story p{color:var(--muted);max-width:44ch;margin:0 0 16px}
+.story p strong{color:var(--ink)}
+.story .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px;color:var(--ink)}
+@media(max-width:860px){.story .g{grid-template-columns:1fr}.story figure{aspect-ratio:5/4}}
+/* E4B this or that — L19 two-tone */
+.tot{position:relative;padding:var(--pad) 0;background:linear-gradient(180deg,var(--paper) 0 58%,var(--bg) 58% 100%);color:var(--paper-ink)}
+.tot .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.tot .head p{max-width:34ch;color:var(--paper-muted);margin:0}
+.tot .bar{display:flex;gap:6px;margin-bottom:18px}
+.tot .bar i{flex:1;height:5px;border-radius:9px;background:rgba(23,17,13,.15);overflow:hidden;position:relative}
+.tot .bar i::after{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;transition:transform var(--slow) var(--ease)}
+.tot .bar i.on::after{transform:scaleX(1)}
+.stage{position:relative;display:grid;min-height:clamp(380px,46vw,520px)}
+.round{grid-area:1/1;display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(10px,2vw,22px);align-items:stretch;opacity:0;transform:translateY(30px);pointer-events:none;transition:opacity var(--base) var(--ease),transform var(--slow) var(--ease)}
+.round.cur{opacity:1;transform:none;pointer-events:auto}
+.round.gone{opacity:0;transform:translateY(-30px)}
+.round .or{align-self:center;font:400 clamp(28px,3vw,44px)/1 var(--f-head);color:var(--paper-ink);background:var(--paper);border-radius:50%;width:clamp(56px,6vw,84px);aspect-ratio:1;display:grid;place-items:center;box-shadow:0 0 0 2px var(--paper-ink)}
+.opt{position:relative;border:0;cursor:pointer;text-align:left;border-radius:var(--r-l);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:clamp(260px,32vw,440px);font:inherit;overflow:hidden;transition:transform var(--base) var(--ease)}
+.opt:hover{transform:translateY(-6px) rotate(-.6deg)}
+.opt:active{transform:scale(.98)}
+.opt.a{background:var(--accent);color:var(--accent-ink)}
+.opt.b{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.opt .k{font:800 12px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.opt .t{font:400 clamp(38px,5vw,76px)/.88 var(--f-head);text-transform:uppercase}
+.opt .d{font-weight:600;font-size:15px;max-width:28ch;opacity:.85}
+.opt .go{position:absolute;right:22px;top:22px;width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;transition:transform var(--base) var(--ease)}
+.opt:hover .go{transform:rotate(-45deg)}
+.result{grid-area:1/1;align-self:center;background:var(--surface);color:var(--ink);border-radius:var(--r-l);padding:clamp(26px,4vw,56px);box-shadow:inset 0 0 0 1px var(--line);opacity:0;transform:scale(.96);pointer-events:none;transition:opacity var(--slow) var(--ease),transform var(--slow) var(--ease)}
+.result.cur{opacity:1;transform:none;pointer-events:auto}
+.stage.done .round{display:none}
+.result h3{font-size:clamp(36px,5vw,72px);margin:12px 0 18px}
+.result p{color:var(--muted);max-width:52ch;margin:0 0 26px}
+.result .acts{display:flex;gap:12px;flex-wrap:wrap}
+.again{background:none;border:0;color:var(--muted);font:700 14px var(--f-body);cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@media(max-width:640px){.round{grid-template-columns:1fr;grid-template-rows:1fr auto 1fr}.round .or{justify-self:center;margin:-22px 0;z-index:2}.opt{min-height:200px}.tot{background:linear-gradient(180deg,var(--paper) 0 50%,var(--bg) 50% 100%)}}
+/* S10 marquee */
+.voices{padding:var(--pad) 0 calc(var(--pad)*.6);overflow:hidden}
+.voices .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.voices .rate{font:400 clamp(64px,9vw,128px)/.85 var(--f-head);color:var(--accent)}
+.voices .rate small{display:block;font:700 14px/1.4 var(--f-body);color:var(--muted);margin-top:10px}
+.mrow{display:flex;overflow:hidden;padding:8px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mrow .tr{display:flex;gap:16px;padding-right:16px;flex-shrink:0;animation:mq 48s linear infinite}
+.mrow.rev .tr{animation-direction:reverse;animation-duration:56s}
+.mrow:hover .tr{animation-play-state:paused}
+.vc{flex-shrink:0;width:clamp(260px,30vw,380px);background:var(--surface);border-radius:var(--r-l);padding:24px;box-shadow:inset 0 0 0 1px var(--line)}
+.vc .s{color:var(--accent);letter-spacing:.15em;font-size:14px}
+.vc p{margin:10px 0 0;font:700 clamp(17px,1.4vw,20px)/1.35 var(--f-body)}
+.voices .note{max-width:var(--max);margin:22px auto 0;padding:0 var(--gut);color:var(--muted);font-size:13px}
+/* W10 stickers — L18 monument */
+.stick{padding:var(--pad) 0;background:var(--paper);color:var(--paper-ink)}
+.stick .head{text-align:center;margin-bottom:28px}
+.stick .head p{color:var(--paper-muted);margin:14px 0 0;font-weight:700}
+.board{position:relative;height:clamp(440px,62vh,600px);border-radius:28px;background:var(--bg);overflow:hidden;touch-action:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.board::before{content:"KEFITA";position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(90px,24vw,330px)/1 var(--f-head);color:rgba(246,239,228,.05);pointer-events:none}
+.sk{position:absolute;left:0;top:0;user-select:none;-webkit-user-select:none;cursor:grab;font:400 clamp(20px,2.4vw,30px)/1 var(--f-head);text-transform:uppercase;padding:16px 22px;border-radius:99px;white-space:nowrap;will-change:transform;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.sk:active{cursor:grabbing}
+.sk.c1{background:var(--accent);color:var(--accent-ink)}
+.sk.c2{background:var(--paper);color:var(--paper-ink)}
+.sk.c3{background:#2f6b4f;color:#f6efe4}
+.sk.c4{background:#f2c14e;color:#1b130d}
+.sk.c5{background:var(--ink);color:var(--bg);border-radius:14px}
+.sk.circ{border-radius:50%;width:clamp(110px,12vw,140px);height:clamp(110px,12vw,140px);display:grid;place-items:center;text-align:center;padding:10px;white-space:normal;line-height:.95}
+/* Guji — L5 full-bleed + inset card */
+.guji{position:relative;min-height:clamp(560px,90vh,820px);display:flex;align-items:center;overflow:hidden;background:var(--warm)}
+.guji .bgi{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.guji::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,11,.15),rgba(18,14,11,.55))}
+.guji .card{position:relative;z-index:2;margin-left:auto;width:min(440px,100%);background:rgba(18,14,11,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:var(--r-l);padding:clamp(26px,3vw,40px)}
+.guji .card h2{font-size:clamp(44px,5vw,72px);margin:14px 0 14px}
+.guji .card p{color:var(--muted);margin:0 0 22px}
+.spec{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-bottom:26px}
+.spec div{padding:14px 0;border-bottom:1px solid var(--line)}
+.spec small{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.spec b{font:400 26px/1.2 var(--f-head);text-transform:uppercase}
+.guji .wrap{width:100%}
+@media(max-width:640px){.guji{align-items:flex-end;padding:0 0 24px}.guji::after{background:linear-gradient(180deg,rgba(18,14,11,0) 20%,rgba(18,14,11,.7))}}
+/* order band */
+.order{background:var(--accent);color:var(--accent-ink);padding:clamp(64px,9vw,120px) 0;overflow:hidden}
+.order .g{display:flex;align-items:end;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.order h2{font-size:clamp(52px,9vw,140px);max-width:12ch}
+.order p{font-weight:700;max-width:32ch;margin:18px 0 0}
+.order .btn{background:var(--accent-ink);color:var(--ink)}
+.order .btn::before{background:#3a2416}
+/* visit — L4 bento */
+.visit{padding:var(--pad) 0}
+.visit h2{margin:14px 0 clamp(28px,4vw,48px)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(170px,auto);gap:14px}
+.tile{background:var(--surface);border-radius:var(--r-l);padding:24px;box-shadow:inset 0 0 0 1px var(--line);position:relative;overflow:hidden;transition:transform var(--base) var(--ease)}
+.tile:hover{transform:translateY(-4px)}
+.tile small{display:block;color:var(--muted);font:700 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.tile .big{font:400 clamp(28px,3vw,40px)/1 var(--f-head);text-transform:uppercase}
+.map{grid-column:span 2;grid-row:span 2;padding:0;background:#1a1410}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:54%;top:48%;width:22px;height:22px;margin:-11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px rgba(255,107,44,.25)}
+.pin::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid var(--accent);animation:ping 2.4s var(--ease2) infinite}
+@keyframes ping{0%{transform:scale(.4);opacity:1}100%{transform:scale(2);opacity:0}}
+.map .lab{position:absolute;left:calc(54% + 22px);top:calc(48% - 14px);background:var(--ink);color:var(--bg);font:800 13px/1 var(--f-body);padding:8px 10px;border-radius:6px}
+.map .btn{position:absolute;left:20px;bottom:20px}
+.hours{grid-column:span 2}
+.hours ul{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-weight:700;color:var(--muted)}
+.hours li.today{color:var(--ink)}
+.hours li.today span:first-child::after{content:" · today";color:var(--accent)}
+.open{display:inline-flex;align-items:center;gap:8px;font:800 13px/1 var(--f-body);padding:8px 12px;border-radius:99px;background:rgba(255,107,44,.14);color:var(--accent);margin-bottom:12px}
+.open i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 2.4s var(--ease2) infinite}
+.hours .fine{font-size:12px;color:var(--muted);margin:12px 0 0}
+.tile a.lk{display:inline-flex;gap:8px;margin-top:14px;font-weight:800;text-decoration:none;color:var(--accent);min-height:44px;align-items:center}
+@media(max-width:860px){.bento{grid-template-columns:1fr 1fr}.map{grid-column:span 2;min-height:320px}.hours{grid-column:span 2}}
+@media(max-width:520px){.bento{grid-template-columns:1fr}.map,.hours{grid-column:span 1}.tile.sm{grid-column:span 1}}
+/* footer */
+footer{border-top:1px solid var(--line);padding:48px 0 120px;overflow:hidden}
+footer .g{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:15px}
+footer .g a{text-decoration:none;color:var(--ink)}
+footer .mark{font:400 clamp(90px,23vw,330px)/.8 var(--f-head);text-transform:uppercase;color:var(--surface);margin:24px 0 0;letter-spacing:-.01em;white-space:nowrap}
+footer .credit{margin-top:22px;font-size:13px;color:var(--muted)}
+@media(min-width:861px){footer{padding-bottom:48px}}
+/* mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;display:none;grid-template-columns:1.4fr 1fr 1fr;gap:6px;padding:6px;border-radius:99px;background:rgba(29,23,19,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);transform:translateY(140%);transition:transform var(--slow) var(--ease)}
+.mbar.on{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:99px;font:800 14px/1 var(--f-body);text-decoration:none;color:var(--ink)}
+.mbar a.p{background:var(--accent);color:var(--accent-ink)}
+.mbar svg{width:18px;height:18px}
+@media(max-width:860px){.mbar{display:grid}}
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity var(--slow) var(--ease),transform var(--slow) var(--ease);transition-delay:calc(var(--i,0)*var(--stag))}
 .rv.in{opacity:1;transform:none}
-@media(min-width:640px){.facts{grid-template-columns:repeat(4,1fr)}.facts div{padding-right:16px}}
-@media(min-width:960px){.nav{display:flex}.idx li{grid-template-columns:80px 1fr 320px}.idx p{grid-column:2}.idx .ph{grid-column:3;grid-row:1/3;margin:0;opacity:0;transform:scale(.96);transition:opacity var(--base) var(--ease),transform var(--base) var(--ease)}.idx li:hover .ph,.idx li:focus-within .ph{opacity:1;transform:none}.shop .w{grid-template-columns:1fr 1fr}.visit .w{grid-template-columns:1fr 1fr}.bar{display:none}footer{padding-bottom:56px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.big span{color:var(--ink)}.scroll{height:auto}.scroll .stick{position:static;height:auto;padding:96px 0}html{scroll-behavior:auto}}
+.sample{display:inline-block;font:700 11px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--paper-muted);border:1px dashed currentColor;border-radius:99px;padding:6px 10px}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+ .rv,.fade{opacity:1;transform:none}.hero h1 .ln>span{transform:none}
+ .ticker .tr,.mrow .tr{animation:none}
+}
 </style>
 </head>
 <body>
-<header class="hd"><div class="w">
-<a class="logo" href="#top"><img src="img/2.webp" alt="Kefita Coffee logo" width="36" height="36">Kefita Coffee</a>
-<ul class="nav"><li><a href="#story"><b>01</b>Story</a></li><li><a href="#cups"><b>02</b>Cups</a></li><li><a href="#shop"><b>03</b>Shop</a></li><li><a href="#visit"><b>04</b>Visit</a></li></ul>
-<a class="btn" href="https://kefita-coffee.square.site">Order ahead <i>→</i></a>
-</div></header>
+<div class="prog" id="prog" aria-hidden="true"></div>
 
-<main id="top">
-<section class="hero" style="padding-bottom:0">
-<div class="w">
-<p class="lab rise">Houston's Ethiopian coffee house · Midtown</p>
-<h1 class="rise">The original <b>language</b> of coffee.</h1>
-<div class="hrow rise"><a class="btn" href="https://kefita-coffee.square.site">Order ahead <i>→</i></a><a class="lnk" href="#visit">Visit 2506 La Branch St <i>→</i></a></div>
-<figure><img src="img/1.webp" alt="Photo from Kefita Coffee, Houston" fetchpriority="high"></figure>
-<div class="facts rv">
-<div><b>4.8</b><span>on Google</span></div>
-<div><b>335</b><span>Google reviews</span></div>
-<div><b>Ethiopian</b><span>specialty coffee</span></div>
-<div><b>Midtown</b><span>2506 La Branch St</span></div>
-</div>
-</div>
+<header class="top" id="top">
+ <div class="glass"></div>
+ <div class="hin">
+  <a class="logo" href="#hero" aria-label="Kefita Coffee home"><span class="pill"><img src="img/2.webp" alt="Kefita Coffee logo" width="84" height="28" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'Kefita',style:'color:#17110d'}))"></span></a>
+  <nav class="links" aria-label="Main">
+   <a href="#story">Story</a><a href="#taste">Your Kefita</a><a href="#guji">Take it home</a><a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-a" href="https://kefita-coffee.square.site" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a>
+ </div>
+</header>
+
+<main>
+<!-- HERO: Z1 liquid photo + E6A time-aware -->
+<section class="hero" id="hero" aria-label="Kefita Coffee">
+ <svg class="liquid" id="liquid" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+   <filter id="lq" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+    <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.006 0.011" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+   </filter>
+  </defs>
+  <g id="lqg">
+   <image data-t="morning" href="img/3.webp" x="0" y="0" width="1600" height="1000" preserveAspectRatio="xMidYMid slice"/>
+   <image data-t="day" href="img/4.webp" x="0" y="0" width="1600" height="1000" preserveAspectRatio="xMidYMid slice"/>
+   <image data-t="evening" href="img/5.webp.jpg?format=2500w" x="0" y="0" width="1600" height="1000" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+ </svg>
+ <div class="ring" id="ring"></div>
+ <div class="chip fade" style="animation-delay:.5s"><span class="st">★ 4.8</span> on Google · 335 reviews</div>
+ <div class="hero-c">
+  <div class="timepill eyebrow fade" style="animation-delay:.1s"><i></i><span id="tEye">Midtown Houston · Ethiopian coffee house</span></div>
+  <h1><span class="ln"><span>The original</span></span><span class="ln"><span><em>language</em></span></span><span class="ln"><span>of coffee</span></span></h1>
+  <p class="sub fade" id="tSub" style="animation-delay:.35s">Ethiopian specialty coffee, coffee flights, art and community at 2506 La Branch St.</p>
+  <div class="acts fade" style="animation-delay:.45s">
+   <a class="btn btn-a" id="tBtn" href="https://kefita-coffee.square.site" target="_blank" rel="noopener"><span id="tBtnL">Order ahead</span> <span class="ar">→</span></a>
+   <a class="btn btn-g" id="tBtn2" href="#visit"><span id="tBtn2L">Plan your visit</span> <span class="ar">→</span></a>
+  </div>
+ </div>
+ <div class="scrollcue" aria-hidden="true">Scroll ↓</div>
 </section>
 
-<section class="scroll" id="story" aria-label="Our story">
-<div class="stick"><div class="w">
-<p class="lab">Our story</p>
-<p class="big" id="big">Ethiopia is the birthplace of coffee. We share that story through every cup — with art, culture and community.</p>
+<!-- ticker + S11 stats -->
+<div class="ticker" aria-hidden="true"><div class="tr">
+ <span>Ethiopian coffee ✺</span><span>Coffee flights ✺</span><span>Art · culture · community ✺</span><span>Guji single origin ✺</span><span>Midtown Houston ✺</span><span>Order ahead ✺</span>
+ <span>Ethiopian coffee ✺</span><span>Coffee flights ✺</span><span>Art · culture · community ✺</span><span>Guji single origin ✺</span><span>Midtown Houston ✺</span><span>Order ahead ✺</span>
 </div></div>
+<section class="stats" aria-label="Kefita in numbers">
+ <div class="rv"><b><span class="cu" data-to="4.8" data-dec="1">4.8</span></b><small>Rating on Google</small></div>
+ <div class="rv" style="--i:1"><b><span class="cu" data-to="335">335</span></b><small>Google reviews</small></div>
+ <div class="rv" style="--i:2"><b>$<span class="cu" data-to="24">24</span></b><small>Guji single origin bag</small></div>
+ <div class="rv" style="--i:3"><b>2506</b><small>La Branch St, Midtown</small></div>
 </section>
 
-<section id="cups" style="padding-top:0">
-<div class="w">
-<p class="lab rv">Every cup is special</p>
-<h2 class="rv">Crafted with care, <b>meant to be remembered.</b></h2>
-<ul class="idx">
-<li class="rv" tabindex="0"><span class="n">01</span><h3>The coffee flight</h3><p>Three coffees side by side — the way guests like to taste their way through the menu.</p><div class="ph"><img src="img/3.webp" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
-<li class="rv" tabindex="0"><span class="n">02</span><h3>Stay and work</h3><p>Bring the laptop. Guests settle in for hours to the smell of fresh coffee and good music.</p><div class="ph"><img src="img/4.jpg.jpg?format=750w" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
-<li class="rv" tabindex="0"><span class="n">03</span><h3>Beer, wine &amp; bites</h3><p>Evenings at Kefita go beyond coffee.</p><span class="sample">Sample content — your menu goes here</span><div class="ph"><img src="img/5.jpg" alt="Photo from Kefita Coffee" loading="lazy"></div></li>
-</ul>
-</div>
+<!-- Z2 photo trail (wow moment) -->
+<section class="trail" id="trail" aria-label="Photos from Kefita Coffee">
+ <div class="word"><h2>Taste<br>Ethiopia</h2><p id="trailHint">Move across the page — Kefita follows</p></div>
 </section>
 
-<section class="shop" id="shop">
-<div class="w">
-<div class="rv"><p class="lab">Take it home</p><h2>Brew Ethiopia <b>in your own kitchen.</b></h2><p class="sub">Bags from the coffee house, ready to order online.</p></div>
-<div class="bag rv"><p class="lab">Single origin</p><h3 style="font-weight:600;font-size:22px;margin-top:10px">Guji · Washed</h3><p class="price">$24</p><a class="btn" href="https://kefita-coffee.square.site">Order a bag <i>→</i></a></div>
-</div>
+<!-- Our story — made for them -->
+<section class="story" id="story">
+ <div class="wrap g">
+  <figure class="rv imgrv">
+   <img loading="lazy" src="img/6.webp" alt="A moment at Kefita Coffee, from the coffee house's own website" width="1200" height="1500">
+   <span class="cap">Midtown, Houston</span>
+  </figure>
+  <div>
+   <span class="eyebrow rv">Our story</span>
+   <h2 class="rv" style="--i:1">Born where coffee was born</h2>
+   <p class="rv" style="--i:2"><strong>Ethiopia is the birthplace of coffee.</strong> Kefita shares that story through every cup — with art, culture and community.</p>
+   <p class="rv" style="--i:3">Opened in Midtown by <strong>Ruby Amare</strong> and her mother, <strong>Addis Debebe</strong>: a coffee house that is a place for everyone.</p>
+   <div class="pills rv" style="--i:4"><span class="tag">Black- &amp; women-owned</span><span class="tag">Ethiopian specialty coffee</span><span class="tag">Art nights</span></div>
+  </div>
+ </div>
 </section>
 
-<section class="visit" id="visit" style="padding-top:clamp(72px,9vw,128px)">
-<div class="w">
-<div class="rv"><p class="lab">Visit</p><h2>2506 La Branch St, <b>Houston.</b></h2>
-<p class="sub">Black- and women-owned. A home for coffee, art and community in Midtown.</p>
-<div class="hrow" style="margin-top:24px"><a class="btn" href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z">Get directions <i>→</i></a><a class="lnk" href="mailto:kefita@wonderlikewander.com">kefita@wonderlikewander.com <i>→</i></a></div></div>
-<div class="rv"><ul class="hours"><li><span>Monday – Thursday</span><span>8 AM – 10 PM</span></li><li><span>Friday – Sunday</span><span>8 AM – 5 PM</span></li></ul><p class="lab" style="margin-top:14px">Hours as listed on Instagram</p></div>
-</div>
+<!-- E4B this or that -->
+<section class="tot" id="taste" aria-labelledby="totH">
+ <div class="wrap">
+  <div class="head">
+   <div><span class="eyebrow">Pick your Kefita</span><h2 id="totH" class="rv" style="margin-top:14px">This or that?</h2></div>
+   <p class="rv" style="--i:1">Three quick choices. We'll tell you how to spend your visit.</p>
+  </div>
+  <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="stage" id="stage">
+   <div class="round cur" data-r="0">
+    <button class="opt a" data-v="flight"><span class="k">Round 1 · to drink</span><span class="t">The coffee flight</span><span class="d">A side-by-side tasting — the way guests love to explore the menu.</span><span class="go" aria-hidden="true">→</span></button>
+    <span class="or" aria-hidden="true">or</span>
+    <button class="opt b" data-v="cup"><span class="k">Round 1 · to drink</span><span class="t">One perfect cup</span><span class="d">Ethiopian specialty coffee, made one at a time.</span><span class="go" aria-hidden="true">→</span></button>
+   </div>
+   <div class="round" data-r="1">
+    <button class="opt b" data-v="stay"><span class="k">Round 2 · the plan</span><span class="t">Stay a while</span><span class="d">Bring the laptop or a friend. The space is made for lingering.</span><span class="go" aria-hidden="true">→</span></button>
+    <span class="or" aria-hidden="true">or</span>
+    <button class="opt a" data-v="go"><span class="k">Round 2 · the plan</span><span class="t">Order ahead</span><span class="d">Order on Square and pick it up on La Branch St.</span><span class="go" aria-hidden="true">→</span></button>
+   </div>
+   <div class="round" data-r="2">
+    <button class="opt a" data-v="art"><span class="k">Round 3 · the vibe</span><span class="t">Art &amp; music</span><span class="d">Kefita is a home for art, culture and community.</span><span class="go" aria-hidden="true">→</span></button>
+    <span class="or" aria-hidden="true">or</span>
+    <button class="opt b" data-v="home"><span class="k">Round 3 · the vibe</span><span class="t">Brew at home</span><span class="d">Take a bag of Guji single origin back to your kitchen.</span><span class="go" aria-hidden="true">→</span></button>
+   </div>
+   <div class="result" id="result" aria-live="polite">
+    <span class="eyebrow">Your Kefita</span>
+    <h3 id="resT">Flight, then stay</h3>
+    <p id="resD"></p>
+    <div class="acts"><a class="btn btn-a" href="https://kefita-coffee.square.site" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a><a class="btn btn-g" href="#visit">Get directions <span class="ar">→</span></a><button class="again" id="again">Play again</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- S10 review marquee -->
+<section class="voices" aria-labelledby="vH">
+ <div class="wrap">
+  <div><span class="eyebrow">What guests keep saying</span><h2 id="vH" class="rv" style="margin-top:14px">A vibe you<br>won't want to leave</h2></div>
+  <div class="rate rv" style="--i:1">4.8<small>on Google · 335 reviews</small></div>
+ </div>
+ <div class="mrow"><div class="tr">
+  <div class="vc"><span class="s">★★★★★</span><p>Guests come back for the coffee flights.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>People describe a vibe they didn't want to leave.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>The music and the space get a mention again and again.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>A favourite for Ethiopian coffee in Houston.</p></div>
+ </div><div class="tr" aria-hidden="true">
+  <div class="vc"><span class="s">★★★★★</span><p>Guests come back for the coffee flights.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>People describe a vibe they didn't want to leave.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>The music and the space get a mention again and again.</p></div>
+  <div class="vc"><span class="s">★★★★★</span><p>A favourite for Ethiopian coffee in Houston.</p></div>
+ </div></div>
+ <div class="mrow rev" aria-hidden="true"><div class="tr">
+  <div class="vc"><span class="s">Coffee · art · community</span><p>A place for everyone in Midtown.</p></div>
+  <div class="vc"><span class="s">Every cup is special</span><p>Crafted with care, meant to be remembered.</p></div>
+  <div class="vc"><span class="s">Rated 4.8</span><p>335 Google reviews and counting.</p></div>
+ </div><div class="tr">
+  <div class="vc"><span class="s">Coffee · art · community</span><p>A place for everyone in Midtown.</p></div>
+  <div class="vc"><span class="s">Every cup is special</span><p>Crafted with care, meant to be remembered.</p></div>
+  <div class="vc"><span class="s">Rated 4.8</span><p>335 Google reviews and counting.</p></div>
+ </div></div>
+ <p class="note">Paraphrased from Google reviews — your real review quotes go here.</p>
+</section>
+
+<!-- W10 throwable stickers -->
+<section class="stick" aria-labelledby="sH">
+ <div class="wrap">
+  <div class="head"><span class="eyebrow" style="color:#b8441a">Kefita in a few words</span><h2 id="sH" class="rv" style="margin-top:14px">Grab one. Throw it.</h2><p class="rv" style="--i:1">Every sticker is true. Toss them around.</p></div>
+  <div class="board" id="board">
+   <span class="sk c1">Ethiopian coffee</span>
+   <span class="sk c2 circ">4.8 on Google</span>
+   <span class="sk c3">Coffee flights</span>
+   <span class="sk c4">Guji · Washed</span>
+   <span class="sk c5">Midtown Houston</span>
+   <span class="sk c2">Art nights</span>
+   <span class="sk c1 circ">Black- &amp; women-owned</span>
+   <span class="sk c4">Bring the laptop</span>
+   <span class="sk c3 circ">2506 La Branch</span>
+   <span class="sk c5">Original language of coffee</span>
+  </div>
+ </div>
+</section>
+
+<!-- Guji: made for them -->
+<section class="guji" id="guji" aria-labelledby="gH">
+ <img class="bgi" id="gujiImg" loading="lazy" src="img/7.jpg" alt="Inside Kefita Coffee on La Branch St" width="1600" height="1067">
+ <div class="wrap">
+  <div class="card rv">
+   <span class="eyebrow">Take it home</span>
+   <h2 id="gH">Brew Ethiopia in your kitchen</h2>
+   <p>The same beans from the bar, bagged to take home.</p>
+   <div class="spec"><div><small>Origin</small><b>Guji</b></div><div><small>Process</small><b>Washed</b></div><div><small>Type</small><b>Single origin</b></div><div><small>Price</small><b>$24</b></div></div>
+   <a class="btn btn-a" href="https://www.kefita.coffee/" target="_blank" rel="noopener">Get a bag <span class="ar">→</span></a>
+  </div>
+ </div>
+</section>
+
+<!-- Primary action block -->
+<section class="order" aria-labelledby="oH">
+ <div class="wrap g">
+  <div><h2 id="oH" class="rv">Your coffee, ready when you are</h2><p class="rv" style="--i:1">Order ahead on Square, then pick it up at 2506 La Branch St.</p></div>
+  <a class="btn rv" style="--i:2" href="https://kefita-coffee.square.site" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a>
+ </div>
+</section>
+
+<!-- Visit: S19 map & hours -->
+<section class="visit" id="visit" aria-labelledby="viH">
+ <div class="wrap">
+  <span class="eyebrow">Visit</span>
+  <h2 id="viH" class="rv">Find us in Midtown</h2>
+  <div class="bento">
+   <div class="tile map rv">
+    <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+     <rect width="600" height="420" fill="#1a1410"/>
+     <g stroke="#2c231c" stroke-width="16" fill="none"><path d="M-20 90 L640 40"/><path d="M-20 300 L640 250"/><path d="M120 -20 L180 460"/><path d="M420 -20 L470 460"/></g>
+     <g stroke="#3a2e25" stroke-width="7" fill="none"><path d="M-20 190 L640 140"/><path d="M270 -20 L330 460"/><path d="M-20 380 L640 330"/></g>
+     <path d="M330 -20 L340 460" stroke="#ff6b2c" stroke-opacity=".45" stroke-width="5" fill="none"/>
+     <text x="350" y="40" fill="#bfb19e" font-family="Manrope,sans-serif" font-size="13" font-weight="700" transform="rotate(88 350 40)">LA BRANCH ST</text>
+    </svg>
+    <span class="pin" aria-hidden="true"></span><span class="lab">Kefita</span>
+    <a class="btn btn-a" href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z" target="_blank" rel="noopener">Get directions <span class="ar">→</span></a>
+   </div>
+   <div class="tile hours rv" style="--i:1">
+    <span class="open" id="openB"><i></i><span id="openT">Hours</span></span>
+    <ul id="hrs">
+     <li data-d="1"><span>Monday</span><span>8 AM – 10 PM</span></li>
+     <li data-d="2"><span>Tuesday</span><span>8 AM – 10 PM</span></li>
+     <li data-d="3"><span>Wednesday</span><span>8 AM – 10 PM</span></li>
+     <li data-d="4"><span>Thursday</span><span>8 AM – 10 PM</span></li>
+     <li data-d="5"><span>Friday</span><span>8 AM – 5 PM</span></li>
+     <li data-d="6"><span>Saturday</span><span>8 AM – 5 PM</span></li>
+     <li data-d="0"><span>Sunday</span><span>8 AM – 5 PM</span></li>
+    </ul>
+    <p class="fine">Hours as listed on Instagram — your confirmed hours go here.</p>
+   </div>
+   <div class="tile sm rv" style="--i:2"><small>Address</small><div class="big">2506 La Branch St</div><p style="color:var(--muted);margin:8px 0 0">Houston, TX 77004</p></div>
+   <div class="tile sm rv" style="--i:3"><small>Say hello</small><div class="big">Instagram</div><a class="lk" href="https://www.instagram.com/kefita.coffee/" target="_blank" rel="noopener">@kefita.coffee →</a><br><a class="lk" style="margin-top:0" href="mailto:kefita@wonderlikewander.com">Email us →</a></div>
+  </div>
+ </div>
 </section>
 </main>
 
-<footer><div class="w">
-<div class="word">kefita</div>
-<p>2506 La Branch St, Houston, TX 77004 · <a href="https://www.instagram.com/kefita.coffee/">Instagram</a></p>
-<p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com">hadimoussawi.com</a></p>
-</div></footer>
+<footer>
+ <div class="wrap">
+  <div class="g">
+   <div>Kefita Coffee · 2506 La Branch St, Houston, TX 77004</div>
+   <div><a href="https://www.instagram.com/kefita.coffee/" target="_blank" rel="noopener">Instagram</a> · <a href="https://kefita-coffee.square.site" target="_blank" rel="noopener">Order online</a></div>
+  </div>
+  <div class="mark" aria-hidden="true">Kefita</div>
+  <p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com/" target="_blank" rel="noopener">hadimoussawi.com</a></p>
+ </div>
+</footer>
 
-<nav class="bar" aria-label="Quick actions"><a href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z">Directions</a><a href="https://kefita-coffee.square.site">Order ahead</a></nav>
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+ <a class="p" href="https://kefita-coffee.square.site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h12v5a6 6 0 0 1-12 0z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/></svg>Order ahead</a>
+ <a href="https://www.google.com/maps/place/Kefita+Coffee/@29.7433236,-95.369711,17z" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a>
+ <a href="https://www.instagram.com/kefita.coffee/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Insta</a>
+</nav>
 
 <script>
-(()=>{const d=document,h=d.querySelector('.hd'),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const b=d.getElementById('big');b.innerHTML=b.textContent.split(' ').map(w=>'<span'+(/birthplace|coffee\./.test(w)?' class="acc"':'')+'>'+w+'</span>').join(' ');
-const ws=[...b.querySelectorAll('span')],sec=d.getElementById('story');
-const up=()=>{h.classList.toggle('sm',scrollY>40);if(R)return;const r=sec.getBoundingClientRect(),p=Math.min(Math.max(-r.top/(r.height-innerHeight),0),1),n=Math.round(p*1.15*ws.length);ws.forEach((s,i)=>s.classList.toggle('on',i<n))};
-addEventListener('scroll',up,{passive:true});up();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);if(R)return;
-e.target.querySelectorAll('[data-n]').forEach(c=>{const t=+c.dataset.n,f=+(c.dataset.f||0),s=performance.now(),st=k=>{const q=Math.min((k-s)/1000,1);c.textContent=(t*q).toFixed(f);if(q<1)requestAnimationFrame(st)};requestAnimationFrame(st)})}),{threshold:.15});
-d.querySelectorAll('.rv').forEach(x=>io.observe(x));})();
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const lerp=(a,b,t)=>a+(b-a)*t;
+
+/* Houston local time */
+function hou(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'numeric',weekday:'short',hourCycle:'h23'}).formatToParts(new Date());const g=t=>(p.find(x=>x.type===t)||{}).value;return{h:+g('hour')%24,m:+g('minute'),d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'))}}
+const T=hou();
+
+/* E6A time-aware hero */
+const slot=T.h>=5&&T.h<11?'morning':T.h>=11&&T.h<17?'day':T.h>=17&&T.h<22?'evening':'late';
+const copy={
+ morning:{eye:'Good morning, Midtown',sub:'First cup of the day, the Ethiopian way. Order ahead and pick it up on La Branch St.',b1:['Order ahead','https://kefita-coffee.square.site',1],b2:['Plan your visit','#visit'],img:'morning'},
+ day:{eye:'Afternoon in Midtown',sub:'Bring the laptop, order a coffee flight, stay a while.',b1:['Order ahead','https://kefita-coffee.square.site',1],b2:['Pick your Kefita','#taste'],img:'day'},
+ evening:{eye:'Evening at Kefita',sub:'Coffee, art and community on La Branch St.',b1:['Plan your visit','#visit'],b2:['Order ahead','https://kefita-coffee.square.site',1],img:'evening'},
+ late:{eye:'Late night in Houston',sub:'Tomorrow’s first cup starts here. Order ahead and wake up to Ethiopian coffee.',b1:['Order ahead','https://kefita-coffee.square.site',1],b2:['Plan your visit','#visit'],img:'evening'}
+}[slot];
+$('#tEye').textContent=copy.eye;$('#tSub').textContent=copy.sub;
+function setB(a,l,c){a.href=c[1];$(l).textContent=c[0];if(c[2]){a.target='_blank';a.rel='noopener'}else{a.removeAttribute('target')}}
+setB($('#tBtn'),'#tBtnL',copy.b1);setB($('#tBtn2'),'#tBtn2L',copy.b2);
+const imgs=$$('#lqg image');const cur=imgs.find(i=>i.dataset.t===copy.img)||imgs[0];
+imgs.forEach(i=>{if(i!==cur)i.remove()});cur.addEventListener('error',()=>cur.remove());requestAnimationFrame(()=>cur.classList.add('show'));
+
+/* Z1 liquid ripple */
+const hero=$('#hero'),g=$('#lqg'),disp=$('#disp'),turb=$('#turb'),ring=$('#ring');
+let amp=0,tAmp=0,fx=.006,fy=.011,tfx=.006,tfy=.011,heroVis=true,raf1=0,rx=0,ry=0,trx=0,try_=0,lastMove=0,filtOn=false;
+function liquidTick(now){
+ raf1=0;
+ if(!FINE&&!RM){const ph=(now%6000)/6000;tAmp=ph<.35?Math.sin(ph/.35*Math.PI)*22:0;tfx=.006+Math.sin(now/2400)*.002;}
+ else if(now-lastMove>140)tAmp=0;
+ amp=lerp(amp,tAmp,.08);fx=lerp(fx,tfx,.06);fy=lerp(fy,tfy,.06);rx=lerp(rx,trx,.18);ry=lerp(ry,try_,.18);
+ const active=amp>.4;
+ if(active&&!filtOn){g.setAttribute('filter','url(#lq)');filtOn=true}
+ if(!active&&filtOn&&tAmp===0){g.removeAttribute('filter');filtOn=false}
+ if(filtOn){disp.setAttribute('scale',amp.toFixed(1));turb.setAttribute('baseFrequency',fx.toFixed(4)+' '+fy.toFixed(4))}
+ if(FINE)ring.style.transform=`translate3d(${rx}px,${ry}px,0) scale(${1+amp/60})`;
+ if(heroVis&&(!FINE||Math.abs(amp-tAmp)>.2||Math.abs(rx-trx)>.5||filtOn))raf1=requestAnimationFrame(liquidTick);
+}
+const kick=()=>{if(!raf1&&heroVis&&!RM)raf1=requestAnimationFrame(liquidTick)};
+if(!RM){
+ if(FINE){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;const sp=Math.hypot(x-trx,y-try_);trx=x;try_=y;tAmp=Math.min(46,12+sp*.5);tfx=.004+x/r.width*.006;tfy=.008+y/r.height*.008;lastMove=performance.now();hero.classList.add('hov');kick()},{passive:true});
+  hero.addEventListener('pointerleave',()=>{tAmp=0;hero.classList.remove('hov');kick()});}
+ else{hero.addEventListener('touchmove',()=>{tAmp=30;kick()},{passive:true})}
+ new IntersectionObserver(es=>{heroVis=es[0].isIntersecting;if(heroVis)kick()}).observe(hero);
+}
+
+/* header, progress, mobile bar */
+const top=$('#top'),prog=$('#prog'),mbar=$('#mbar');let sTick=false;
+function onScroll(){if(sTick)return;sTick=true;requestAnimationFrame(()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;top.classList.toggle('on',y>40);prog.style.transform=`scaleX(${h>0?y/h:0})`;mbar.classList.toggle('on',y>innerHeight*.5);sTick=false})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* reveals + count-up */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.to,dec=+(el.dataset.dec||0);if(RM){return}const t0=performance.now(),D=1400;(function f(n){const p=Math.min(1,(n-t0)/D),v=to*(1-Math.pow(1-p,4));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('.cu').forEach(el=>cio.observe(el));
+
+/* Z2 photo trail */
+const trail=$('#trail');
+const TP=['img/8.jpg',
+'img/9.jpg',
+'img/10.jpg',
+'img/11.jpg',
+'img/12.jpg',
+'img/13.jpg'];
+const pool=[];for(let i=0;i<10;i++){const d=document.createElement('div');d.className='ti';const im=new Image();im.alt='';im.decoding='async';im.loading='lazy';im.src=TP[i%TP.length];d.appendChild(im);trail.appendChild(d);pool.push({el:d,t0:-1e9,x:0,y:0,r:0,dx:0})}
+let pi=0,lx=-999,ly=-999,trVis=false,raf2=0,tw=0,th=0,iw=200,ih=250,autoT=0;
+function measure(){const r=trail.getBoundingClientRect();tw=r.width;th=r.height;const s=pool[0].el.getBoundingClientRect();iw=s.width||200;ih=s.height||250}
+addEventListener('resize',measure,{passive:true});
+function spawn(x,y,dx){const p=pool[pi++%pool.length];p.t0=performance.now();p.x=x-iw/2;p.y=y-ih/2;p.r=(Math.random()-.5)*14;p.dx=dx;startTrail()}
+function trailTick(now){
+ raf2=0;let alive=false;
+ if(!FINE&&!RM&&trVis){const t=now/1000;const x=tw/2+Math.sin(t*.9)*tw*.36,y=th/2+Math.sin(t*1.7)*th*.26;if(now-autoT>420){autoT=now;spawn(x,y,Math.cos(t*.9))}}
+ for(const p of pool){const a=(now-p.t0)/1400;if(a>=1){if(p.el.style.opacity!=='0')p.el.style.opacity='0';continue}alive=true;
+  const pop=a<.18?1-Math.pow(1-a/.18,3):1;const fall=a>.45?Math.pow((a-.45)/.55,2):0;
+  const s=.55+.45*pop-fall*.25;p.el.style.opacity=(a>.45?1-fall:pop).toFixed(3);
+  p.el.style.transform=`translate3d(${p.x+p.dx*fall*40}px,${p.y+fall*140}px,0) rotate(${p.r+fall*p.r}deg) scale(${s})`}
+ if(trVis&&(alive||!FINE))raf2=requestAnimationFrame(trailTick);
+}
+function startTrail(){if(!raf2&&trVis)raf2=requestAnimationFrame(trailTick)}
+if(RM){pool.slice(0,5).forEach((p,i)=>{p.el.style.opacity='1';p.el.style.transform=`translate3d(${(i+.5)*(trail.clientWidth/5)-80}px,${i%2?60:trail.clientHeight-300}px,0) rotate(${i%2?4:-4}deg)`});$('#trailHint').textContent='Photos from Kefita'}
+else{
+ new IntersectionObserver(es=>{trVis=es[0].isIntersecting;if(trVis){measure();startTrail()}}).observe(trail);
+ if(FINE){trail.addEventListener('pointermove',e=>{const r=trail.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;if(Math.hypot(x-lx,y-ly)>90){spawn(x,y,Math.sign(x-lx));lx=x;ly=y}},{passive:true})}
+ else{$('#trailHint').textContent='Photos from Kefita, on the move';trail.addEventListener('touchmove',e=>{const r=trail.getBoundingClientRect(),t=e.touches[0];const x=t.clientX-r.left,y=t.clientY-r.top;if(Math.hypot(x-lx,y-ly)>70){spawn(x,y,Math.sign(x-lx));lx=x;ly=y;autoT=performance.now()}},{passive:true})}
+}
+
+/* E4B this or that */
+const rounds=$$('.round'),bars=$$('.tot .bar i'),res=$('#result');let picks=[];
+const label={flight:'a coffee flight',cup:'one perfect cup of Ethiopian coffee',stay:'a long stay with the laptop or a friend',go:'an order ahead on Square',art:'an evening of art and community',home:'a bag of Guji to brew at home'};
+const title={flight:'The explorer',cup:'The purist'};
+$('#stage').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const r=+b.closest('.round').dataset.r;picks[r]=b.dataset.v;bars[r].classList.add('on');
+ rounds[r].classList.remove('cur');rounds[r].classList.add('gone');
+ if(r<2){rounds[r+1].classList.add('cur');const nb=rounds[r+1].querySelector('.opt');nb&&nb.focus({preventScroll:true})}
+ else{$('#resT').textContent=title[picks[0]];$('#resD').textContent=`Start with ${label[picks[0]]}, plan for ${label[picks[1]]}, and finish with ${label[picks[2]]}. That's your Kefita.`;res.classList.add('cur');$('#stage').classList.add('done');$('#again').focus({preventScroll:true})}
+});
+$('#again').addEventListener('click',()=>{picks=[];$('#stage').classList.remove('done');bars.forEach(b=>b.classList.remove('on'));res.classList.remove('cur');rounds.forEach((r,i)=>{r.classList.remove('gone');r.classList.toggle('cur',i===0)})});
+
+/* W10 throwable stickers */
+const board=$('#board'),sks=$$('.sk',board);let bw=0,bh=0,bVis=false,raf3=0,drag=null,settled=0;
+const B=sks.map(el=>({el,x:0,y:0,vx:0,vy:0,r:0,vr:0,w:0,h:0}));
+function bmeasure(){bw=board.clientWidth;bh=board.clientHeight;B.forEach(b=>{b.w=b.el.offsetWidth;b.h=b.el.offsetHeight})}
+function flow(){bmeasure();const gap=bw<600?10:18;let x=gap,y=gap*2,rowH=0;const rows=[[]];B.forEach(b=>{if(x+b.w>bw-gap&&x>gap){x=gap;y+=rowH+gap;rowH=0;rows.push([])}b.x=x;b.y=y;x+=b.w+gap;rowH=Math.max(rowH,b.h);rows[rows.length-1].push(b)});const total=y+rowH,off=Math.max(0,(bh-total)/2-gap);rows.forEach(r=>{const used=r.reduce((a,b)=>a+b.w+gap,gap),sh=(bw-used)/2;r.forEach(b=>{b.x+=sh;b.y+=off})});B.forEach((b,i)=>{b.r=(i%2?1:-1)*(3+i%4*2);draw(b)})}
+function place(){flow();const k=bw<600?3:7;B.forEach(b=>{b.vx=(Math.random()-.5)*k;b.vy=(Math.random()-.5)*k;b.vr=(Math.random()-.5)*1.5})}
+function draw(b){b.el.style.transform=`translate3d(${b.x}px,${b.y}px,0) rotate(${b.r}deg)`}
+function phys(){
+ raf3=0;let moving=false;
+ for(const b of B){if(drag&&drag.b===b){draw(b);continue}
+  b.vx*=.975;b.vy*=.975;b.vr*=.95;b.x+=b.vx;b.y+=b.vy;b.r+=b.vr;
+  if(b.x<0){b.x=0;b.vx*=-.72;b.vr=-b.vr}if(b.x+b.w>bw){b.x=bw-b.w;b.vx*=-.72;b.vr=-b.vr}
+  if(b.y<0){b.y=0;b.vy*=-.72}if(b.y+b.h>bh){b.y=bh-b.h;b.vy*=-.72}
+  if(Math.abs(b.vx)>.05||Math.abs(b.vy)>.05||Math.abs(b.vr)>.05)moving=true;draw(b)}
+ if(drag)moving=true;
+ if(bVis&&moving)raf3=requestAnimationFrame(phys);
+}
+const kick3=()=>{if(!raf3&&bVis)raf3=requestAnimationFrame(phys)};
+if(RM){flow()}
+else{
+ let placed=false;
+ new IntersectionObserver(es=>{bVis=es[0].isIntersecting;if(bVis){if(!placed){place();placed=true}kick3()}}).observe(board);
+ addEventListener('resize',()=>{if(placed){flow();kick3()}},{passive:true});
+ board.addEventListener('pointerdown',e=>{const el=e.target.closest('.sk');if(!el)return;const b=B.find(x=>x.el===el);const r=board.getBoundingClientRect();el.setPointerCapture(e.pointerId);drag={b,ox:e.clientX-r.left-b.x,oy:e.clientY-r.top-b.y,lx:e.clientX,ly:e.clientY,lt:performance.now(),vx:0,vy:0,r};el.style.zIndex=++settled+10;kick3()});
+ board.addEventListener('pointermove',e=>{if(!drag)return;const n=performance.now(),dt=Math.max(8,n-drag.lt);const b=drag.b;drag.vx=lerp(drag.vx,(e.clientX-drag.lx)/dt*16,.5);drag.vy=lerp(drag.vy,(e.clientY-drag.ly)/dt*16,.5);drag.lx=e.clientX;drag.ly=e.clientY;drag.lt=n;b.x=Math.max(0,Math.min(bw-b.w,e.clientX-drag.r.left-drag.ox));b.y=Math.max(0,Math.min(bh-b.h,e.clientY-drag.r.top-drag.oy));b.r=lerp(b.r,drag.vx*.8,.2)},{passive:true});
+ const up=()=>{if(!drag)return;const b=drag.b;b.vx=Math.max(-40,Math.min(40,drag.vx));b.vy=Math.max(-40,Math.min(40,drag.vy));b.vr=b.vx*.4;drag=null;kick3()};
+ board.addEventListener('pointerup',up);board.addEventListener('pointercancel',up);
+}
+
+/* Guji parallax */
+const gimg=$('#gujiImg'),guji=$('#guji');let gVis=false,gT=false;
+if(!RM){new IntersectionObserver(es=>{gVis=es[0].isIntersecting}).observe(guji);
+ addEventListener('scroll',()=>{if(!gVis||gT)return;gT=true;requestAnimationFrame(()=>{const r=guji.getBoundingClientRect();const p=(r.top+r.height/2-innerHeight/2)/innerHeight;gimg.style.transform=`translate3d(0,${(p*-6).toFixed(2)}%,0)`;gT=false})},{passive:true})}
+
+/* story image reveal */
+const fio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');fio.unobserve(e.target)}}),{threshold:.25});$$('.imgrv').forEach(f=>fio.observe(f));
+
+/* hours: today + open now (Houston time) */
+const H={0:[8,17],1:[8,22],2:[8,22],3:[8,22],4:[8,22],5:[8,17],6:[8,17]};
+const li=$(`#hrs li[data-d="${T.d}"]`);li&&li.classList.add('today');
+const [o,c]=H[T.d]||[0,0],now=T.h+T.m/60;const fmt=h=>h===12?'12 PM':h>12?(h-12)+' PM':h+' AM';
+$('#openT').textContent=now>=o&&now<c?`Open now · until ${fmt(c)}`:now<o?`Opens today at ${fmt(o)}`:'Closed now · opens 8 AM';
+})();
 </script>
 <script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/kefita-coffee-jrvm"}' async src="https://gc.zgo.at/count.js"></script></body>
 </html>
