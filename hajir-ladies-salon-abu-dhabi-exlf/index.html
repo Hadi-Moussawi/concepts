@@ -1,82 +1,744 @@
-<!DOCTYPE html>
-<html lang="en">
-<head><meta name="robots" content="noindex, nofollow">
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hajir Ladies Salon · Abu Dhabi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hajir Ladies Salon — Ladies salon in Abu Dhabi</title>
+<meta name="description" content="Hajir Ladies Salon: hair, threading, nails, Moroccan bath and bridal across three Abu Dhabi branches — Khalifa City A, Al Shamkhah and Al Zahiyah. Rated 4.5 from 441 reviews.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hajir Ladies Salon — Abu Dhabi">
+<meta property="og:description" content="Three branches. 30+ years. Precise hands. Hair, threading, nails, Moroccan bath and bridal.">
+<meta name="theme-color" content="#140b10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--plum:#4a1f3d;--plum2:#6b2d57;--rose:#e8c4c8;--blush:#f7ece9;--cream:#fdf9f6;--gold:#b8925a;--ink:#2a1a24;--muted:#7a6670}
+:root{
+--bg:#140b10;--surface:#1d1017;--surface2:#27151e;--ink:#f2e9df;--muted:#bcaaad;--accent:#c9a86a;--accent-2:#e7cf9c;--accent-ink:#140b10;
+--line:rgba(201,168,106,.24);--velvet:#5a1736;--velvet-d:#2c0918;
+--overlay:linear-gradient(180deg,rgba(20,11,16,0) 30%,rgba(20,11,16,.6));
+--f-head:'Bodoni Moda','IBM Plex Sans Arabic',Georgia,serif;--f-body:'IBM Plex Sans Arabic',system-ui,sans-serif;
+--fs-word:clamp(96px,19vw,270px);--fs-hero:clamp(24px,1rem + 2.2vw,44px);--fs-h2:clamp(32px,1.4rem + 2.8vw,60px);--fs-body:clamp(16px,.95rem + .2vw,18px);--fs-eye:11px;
+--lh-hero:.95;--lh-body:1.7;--pad:clamp(96px,6rem + 5vw,176px);--gut:clamp(24px,4vw,64px);--max:1280px;
+--r-s:0;--r-m:0;--r-l:2px;
+--ease:cubic-bezier(.65,0,.35,1);--ease-out:cubic-bezier(.2,.8,.2,1);--t-fast:400ms;--t-base:1000ms;--t-slow:1600ms;--stagger:140ms
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Tajawal',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:300 var(--fs-body)/var(--lh-body) var(--f-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html[lang=ar]{--f-head:'IBM Plex Sans Arabic',serif}
+html[lang=ar] *{letter-spacing:0!important}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
-header{position:sticky;top:0;z-index:5;background:rgba(253,249,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eadcd6}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
-.logo{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--plum);letter-spacing:.5px}
-.logo small{display:block;font-family:'Tajawal';font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-top:-4px}
-nav ul{display:flex;gap:34px;list-style:none;font-size:15px}
-nav a:hover{color:var(--plum2)}
-.btn{display:inline-block;padding:14px 28px;border-radius:40px;font-weight:700;font-size:15px;transition:.2s}
-.btn-p{background:var(--plum);color:#fff}.btn-p:hover{background:var(--plum2)}
-.btn-o{border:1.5px solid var(--plum);color:var(--plum)}.btn-o:hover{background:var(--plum);color:#fff}
-.hero{background:radial-gradient(1200px 500px at 85% 10%,var(--rose),transparent 60%),linear-gradient(160deg,var(--blush),var(--cream));padding:110px 0 120px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
-.eyebrow{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:72px;line-height:1.02;color:var(--plum);margin:18px 0 22px;font-weight:600}
-.hero p{font-size:19px;color:var(--muted);max-width:520px}
-.ar{font-size:22px;color:var(--plum2);margin-top:14px;direction:rtl;text-align:left;font-weight:500}
-.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
-.badge{margin-top:34px;display:flex;align-items:center;gap:12px;font-size:15px;color:var(--ink)}
-.stars{color:var(--gold);letter-spacing:2px}
-.card{background:var(--plum);color:#fff;border-radius:28px;padding:44px 40px;box-shadow:0 30px 70px -30px rgba(74,31,61,.55);position:relative}
-.card:before{content:'';position:absolute;inset:14px;border:1px solid rgba(232,196,200,.35);border-radius:20px;pointer-events:none}
-.card h3{font-family:'Cormorant Garamond',serif;font-size:30px;margin-bottom:18px}
-.card li{list-style:none;display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:16px}
-.card li span{color:var(--rose)}
-section{padding:100px 0}
-.sec-h{text-align:center;max-width:640px;margin:0 auto 60px}
-.sec-h h2{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--plum);font-weight:600;margin:10px 0 14px}
-.sec-h p{color:var(--muted);font-size:17px}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.about h2{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--plum);line-height:1.1;margin:10px 0 20px;font-weight:600}
-.about p{color:var(--muted);font-size:17px;margin-bottom:14px}
-.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.stat{background:#fff;border:1px solid #eadcd6;border-radius:20px;padding:30px}
-.stat b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--plum);display:block;line-height:1}
-.stat span{color:var(--muted);font-size:14px}
-.hl{background:var(--blush)}
-.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.hl-item{background:#fff;border-radius:22px;padding:40px 34px;border:1px solid #eadcd6;transition:.25s}
-.hl-item:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(74,31,61,.35)}
-.ico{width:54px;height:54px;border-radius:50%;background:var(--rose);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--plum);font-weight:700;margin-bottom:22px}
-.hl-item h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--plum);margin-bottom:10px}
-.hl-item p{color:var(--muted);font-size:16px}
-.menu-box{background:var(--plum);color:#fff;border-radius:28px;padding:60px;text-align:center}
-.menu-box h2{font-family:'Cormorant Garamond',serif;font-size:44px;margin-bottom:12px}
-.menu-box p{color:var(--rose);font-size:17px;margin-bottom:28px}
-.menu-box .btn{background:#fff;color:var(--plum)}
-.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.br{background:#fff;border:1px solid #eadcd6;border-radius:22px;padding:34px}
-.br h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--plum);margin-bottom:6px}
-.br p{color:var(--muted);font-size:15px;margin-bottom:18px}
-.br .row{display:flex;gap:10px;flex-wrap:wrap}
-.br .btn{padding:10px 18px;font-size:14px}
-footer{background:var(--ink);color:#cbb9c1;padding:50px 0 34px;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer .logo{color:#fff}
-.credit{border-top:1px solid #3d2a35;margin-top:30px;padding-top:20px;text-align:center;font-size:12px;color:#8f7a85}
-@media(max-width:900px){.hero .wrap,.about .wrap{grid-template-columns:1fr}.hero h1{font-size:50px}.hl-grid,.branches{grid-template-columns:1fr}nav ul{display:none}section{padding:70px 0}.menu-box{padding:40px 24px}}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+.eye{font-size:var(--fs-eye);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500}
+html[lang=ar] .eye{font-size:14px}
+h2{font:400 var(--fs-h2)/1.05 var(--f-head);letter-spacing:-.01em;margin-top:18px}
+h2 em{font-style:italic;color:var(--accent-2)}
+html[lang=ar] h2{font-weight:300;line-height:1.3}
+.lead{color:var(--muted);max-width:560px;margin-top:22px}
+.tag{display:inline-block;margin-top:22px;font-size:12px;letter-spacing:.08em;border:1px dashed var(--line);color:var(--muted);padding:6px 12px;border-radius:999px}
+section{position:relative;padding-block:var(--pad)}
+.hair{height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);transform-origin:center}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 28px;border:1px solid var(--accent);color:var(--ink);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;overflow:hidden;isolation:isolate;border-radius:var(--r-l);transition:color var(--t-fast) var(--ease-out),transform 200ms var(--ease-out)}
+html[lang=ar] .btn{font-size:15px}
+.btn::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 600ms var(--ease);z-index:-1}
+html[dir=rtl] .btn::before{transform-origin:right}
+.btn:hover{color:var(--accent-ink)}.btn:hover::before{transform:scaleX(1)}
+.btn:active{transform:scale(.97)}
+.btn .ar-w{display:inline-block;transition:transform 300ms var(--ease-out)}
+.btn:hover .ar-w{transform:translateX(4px)}
+html[dir=rtl] .btn .ar-w{transform:scaleX(-1)}html[dir=rtl] .btn:hover .ar-w{transform:scaleX(-1) translateX(4px)}
+.btn.solid{color:var(--accent-ink)}.btn.solid::before{transform:scaleX(1)}.btn.solid:hover{color:var(--ink)}.btn.solid:hover::before{transform:scaleX(0)}
+.link{display:inline-flex;gap:10px;align-items:center;color:var(--accent-2);font-size:15px;border-bottom:1px solid var(--line);padding-bottom:4px}
+/* progress */
+#prog{position:fixed;inset:0 0 auto 0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:60}
+html[dir=rtl] #prog{transform-origin:right}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50}
+header .bgl{position:absolute;inset:0;background:rgba(20,11,16,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);opacity:0;transition:opacity 500ms var(--ease-out)}
+header.on .bgl{opacity:1}
+.nav{position:relative;display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{font:400 26px/1 var(--f-head);letter-spacing:.02em}
+.logo small{display:block;font:500 9px/1 var(--f-body);letter-spacing:.34em;color:var(--accent);margin-top:6px;text-transform:uppercase}
+html[lang=ar] .logo small{font-size:11px}
+.nav ul{display:none;list-style:none;gap:34px;font-size:14px;color:var(--muted)}
+.nav ul a{transition:color 300ms}.nav ul a:hover{color:var(--ink)}
+.nav .r{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;font-size:13px;overflow:hidden}
+.lang button{padding:7px 12px;color:var(--muted);min-height:36px}
+.lang button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:11px}
+@media(max-width:639px){.nav .btn{display:none}}
+@media(min-width:960px){.nav ul{display:flex}}
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:120px var(--gut) 110px;background:radial-gradient(60% 50% at 50% 42%,rgba(201,168,106,.16),transparent 70%),radial-gradient(90% 70% at 50% 100%,#3a1026,transparent 70%),var(--bg)}
+.hero .stage{position:relative;z-index:2;max-width:980px}
+.hero .eye{opacity:0;transform:translateY(18px)}
+.word{font:400 var(--fs-word)/var(--lh-hero) var(--f-head);letter-spacing:-.03em;margin:22px 0 8px;display:flex;justify-content:center;position:relative}
+html[lang=ar] .word{font-weight:300;line-height:1.25;font-size:clamp(84px,16vw,220px)}
+.word .l{display:inline-block;padding-bottom:.14em;margin-bottom:-.14em;background:linear-gradient(180deg,#f6e7c4 0%,#c9a86a 52%,#8d6a35 100%);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;transform:translateY(55%)}
+.word .shine{position:absolute;inset:0;pointer-events:none;overflow:hidden;mix-blend-mode:soft-light}
+.word .shine::after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent);transform:translateX(0) skewX(-18deg)}
+.go .word .shine::after{animation:shine 2.4s var(--ease) 3.1s 1 forwards}
+@keyframes shine{to{transform:translateX(560%) skewX(-18deg)}}
+.hero .hair{width:min(320px,60vw);margin:22px auto;transform:scaleX(0)}
+.hero h1{font:400 var(--fs-hero)/1.15 var(--f-head);font-style:italic;opacity:0;transform:translateY(24px)}
+html[lang=ar] .hero h1{font-style:normal;font-weight:300}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px;opacity:0;transform:translateY(24px)}
+.chip{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;opacity:0}
+.chip b{color:var(--accent);font-weight:500}
+.go .hero .eye,.go .hero h1,.go .hero .cta,.go .chip{opacity:1;transform:none;transition:opacity 1200ms var(--ease-out),transform 1200ms var(--ease-out)}
+.go .hero .eye{transition-delay:1.5s}.go .hero h1{transition-delay:2.5s}.go .hero .cta{transition-delay:2.8s}.go .chip{transition-delay:3.1s}
+.go .hero .hair{transform:scaleX(1);transition:transform 1400ms var(--ease) 2.2s}
+.go .word .l{opacity:1;transform:none;transition:opacity 900ms var(--ease-out),transform 1100ms var(--ease-out);transition-delay:calc(1.2s + var(--i)*var(--stagger))}
+.cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;font-size:10px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;display:grid;justify-items:center;gap:10px}
+.cue i{display:block;width:1px;height:46px;background:var(--line);overflow:hidden;position:relative}
+.cue i::after{content:"";position:absolute;inset:0;background:var(--accent);transform:translateY(-100%);animation:cue 2.6s var(--ease) infinite}
+@keyframes cue{60%,100%{transform:translateY(100%)}}
+/* curtains */
+.curtain{position:absolute;top:0;bottom:0;width:51%;z-index:3;pointer-events:none;will-change:transform;transition:transform 2200ms var(--ease) .35s}
+.curtain.l{left:0;transform-origin:left}.curtain.r{right:0;transform-origin:right}
+.curtain::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--velvet-d) 0,var(--velvet) 2.2%,#6e1f43 3.4%,var(--velvet) 4.6%,var(--velvet-d) 7%)}
+.curtain::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 70%,rgba(0,0,0,.55)),linear-gradient(90deg,rgba(0,0,0,.25),transparent 40%,rgba(0,0,0,.35))}
+.curtain.r::after{transform:scaleX(-1)}
+.curtain .fr{position:absolute;bottom:0;top:auto;width:2px;height:100%;background:linear-gradient(180deg,transparent,var(--accent) 50%,transparent);opacity:.55}
+.curtain.l .fr{right:0}.curtain.r .fr{left:0}
+.go .curtain.l{transform:translateX(-93%)}.go .curtain.r{transform:translateX(93%)}
+.valance{position:absolute;top:0;left:0;right:0;height:64px;z-index:4;background:radial-gradient(40px 26px at 40px 0,var(--velvet) 98%,transparent) repeat-x,linear-gradient(var(--velvet-d),var(--velvet));background-size:80px 64px,100% 20px;background-repeat:repeat-x,no-repeat;transform:translateY(0);transition:transform 1600ms var(--ease) 1.6s;pointer-events:none}
+.valance::after{content:"";position:absolute;left:0;right:0;top:20px;height:1px;background:var(--accent);opacity:.5}
+.go .valance{transform:translateY(-44px)}
+@media(max-width:639px){.go .curtain.l{transform:translateX(-95%)}.go .curtain.r{transform:translateX(95%)}}
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity 1100ms var(--ease-out),transform 1100ms var(--ease-out);transition-delay:calc(var(--d,0)*var(--stagger))}
+.rv.in{opacity:1;transform:none}
+/* proof */
+.proof{padding-block:clamp(64px,8vw,112px);border-block:1px solid var(--line);background:var(--surface)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 24px}
+.stat:nth-child(even){transform:translateY(24px)}
+.stat.rv.in:nth-child(even){transform:translateY(24px)}
+.stat .rn{font:italic 400 14px/1 var(--f-head);color:var(--accent)}
+.stat .n{font:400 clamp(48px,3rem + 3vw,96px)/1 var(--f-head);margin-top:10px;letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.stat p{color:var(--muted);font-size:14px;margin-top:8px;border-top:1px solid var(--line);padding-top:10px;max-width:220px}
+@media(min-width:960px){.stats{grid-template-columns:repeat(4,1fr)}.stat:nth-child(even),.stat.rv.in:nth-child(even){transform:translateY(40px)}}
+/* thread wow */
+.thread .grid{display:grid;gap:48px;align-items:center}
+@media(min-width:960px){.thread .grid{grid-template-columns:7fr 5fr;gap:64px}}
+.thread .art{position:relative;aspect-ratio:7/5;border:1px solid var(--line);background:radial-gradient(70% 60% at 50% 45%,#2a131f,var(--bg));overflow:hidden}
+.thread svg{position:absolute;inset:0;width:100%;height:100%}
+.thread .pct{position:absolute;inset:auto 18px 16px auto;font:italic 400 15px/1 var(--f-head);color:var(--accent)}
+html[dir=rtl] .thread .pct{inset:auto auto 16px 18px}
+.thread .cap{position:absolute;inset:16px auto auto 18px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+html[dir=rtl] .thread .cap{inset:16px 18px auto auto}
+.thread blockquote{margin-top:30px;padding-inline-start:20px;border-inline-start:1px solid var(--accent);font:italic 400 clamp(20px,1rem + .8vw,26px)/1.4 var(--f-head);color:var(--ink)}
+html[lang=ar] .thread blockquote{font-style:normal;font-weight:300}
+/* treatments index */
+.idx{list-style:none;margin-top:56px;border-top:1px solid var(--line)}
+.idx li{border-bottom:1px solid var(--line)}
+.idx a{display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:16px;padding:26px 4px;position:relative;isolation:isolate}
+.idx a::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(201,168,106,.10),transparent);opacity:0;transition:opacity 500ms var(--ease-out);z-index:-1}
+.idx a:hover::before,.idx a:focus-visible::before{opacity:1}
+.idx .no{font:italic 400 18px/1 var(--f-head);color:var(--accent)}
+.idx h3{font:400 clamp(28px,1.2rem + 2.4vw,54px)/1.05 var(--f-head);transition:transform 600ms var(--ease-out)}
+html[lang=ar] .idx h3{font-weight:300;line-height:1.35}
+.idx a:hover h3{transform:translateX(14px)}
+html[dir=rtl] .idx a:hover h3{transform:translateX(-14px)}
+.idx p{color:var(--muted);font-size:15px;margin-top:6px}
+.idx .go2{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:none}
+@media(min-width:640px){.idx .go2{display:block}.idx a{grid-template-columns:90px 1fr auto}}
+/* builder */
+.build{background:var(--surface);border-block:1px solid var(--line)}
+.bgrid{display:grid;gap:40px;margin-top:56px}
+@media(min-width:960px){.bgrid{grid-template-columns:7fr 5fr;gap:72px;align-items:start}.total{position:sticky;top:110px}}
+.opt{border-top:1px solid var(--line);padding:26px 0}
+.opt label.t,.opt .t{display:flex;justify-content:space-between;gap:16px;font:400 22px/1.2 var(--f-head)}
+html[lang=ar] .opt .t{font-weight:400;font-family:var(--f-body)}
+.opt .t span{font:400 14px/1.2 var(--f-body);color:var(--accent);white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;margin-top:18px}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--accent) var(--p,50%),var(--line) var(--p,50%))}
+input[type=range]::-moz-range-track{height:2px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:2px;background:var(--accent)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);margin-top:-10px;box-shadow:0 0 0 6px rgba(201,168,106,.12)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--accent)}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:16px 0;border-bottom:1px solid rgba(201,168,106,.12);text-align:start}
+.sw .nm{font-size:16px}.sw .pr{font-size:13px;color:var(--muted);margin-inline-start:auto}
+.sw .k{flex:none;width:46px;height:26px;border:1px solid var(--line);border-radius:999px;position:relative}
+.sw .k::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--muted);transition:transform 400ms var(--ease),background 400ms}
+.sw[aria-pressed=true] .k{border-color:var(--accent)}
+.sw[aria-pressed=true] .k::after{transform:translateX(20px);background:var(--accent)}
+html[dir=rtl] .sw .k::after{left:auto;right:3px}html[dir=rtl] .sw[aria-pressed=true] .k::after{transform:translateX(-20px)}
+.total{border:1px solid var(--line);padding:36px 32px;background:linear-gradient(160deg,#2b1621,var(--bg));position:relative}
+.total::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,168,106,.14);pointer-events:none}
+.total .sum{font:400 clamp(56px,3rem + 2vw,84px)/1 var(--f-head);margin:12px 0 6px;font-variant-numeric:tabular-nums lining-nums}
+.total .sum small{font-size:.32em;color:var(--accent);letter-spacing:.2em;margin-inline-end:8px;vertical-align:.9em}
+.total ul{list-style:none;margin:18px 0 26px;font-size:14px;color:var(--muted)}
+.total li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dotted rgba(201,168,106,.2)}
+.total .dur{font-size:14px;color:var(--muted)}
+/* bath poster */
+.bath .frame{position:relative;border:1px solid var(--accent);padding:clamp(14px,2vw,22px)}
+.bath .in2{border:1px solid var(--line);padding:clamp(40px,6vw,96px) clamp(24px,5vw,80px);display:grid;gap:40px;align-items:center;background:radial-gradient(80% 80% at 80% 50%,rgba(90,23,54,.45),transparent 70%)}
+@media(min-width:960px){.bath .in2{grid-template-columns:1fr 1fr}}
+.bath .star{width:min(380px,80%);justify-self:center;aspect-ratio:1}
+.bath .star svg{width:100%;height:100%;overflow:visible}
+.bath .star path,.bath .star circle{fill:none;stroke:var(--accent);stroke-width:.6;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 3s var(--ease)}
+.bath .star.in path,.bath .star.in circle{stroke-dashoffset:0}
+.bath .star .spin{transform-origin:50% 50%;animation:spin 90s linear infinite;animation-play-state:paused}
+.bath .star.run .spin{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bath .ar-t{font:300 clamp(28px,1.4rem + 1.6vw,44px)/1.4 var(--f-body);color:var(--accent-2);margin-top:8px}
+/* branches */
+.tabs{display:flex;gap:0;margin-top:48px;border-bottom:1px solid var(--line);position:relative;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{padding:16px clamp(12px,2vw,22px);white-space:nowrap;font:400 clamp(17px,1rem + .6vw,24px)/1 var(--f-head);color:var(--muted);transition:color 400ms}
+html[lang=ar] .tabs button{font-family:var(--f-body)}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs .ul{position:absolute;bottom:-1px;left:0;height:2px;width:100px;background:var(--accent);transform-origin:left;transition:transform 700ms var(--ease)}
+.bwrap{display:grid;gap:36px;margin-top:40px}
+@media(min-width:960px){.bwrap{grid-template-columns:5fr 7fr;gap:56px;align-items:center}}
+.bp{display:grid}
+.bp>div{grid-area:1/1;opacity:0;transform:translateY(16px);transition:opacity 700ms var(--ease-out),transform 700ms var(--ease-out);pointer-events:none}
+.bp>div.on{opacity:1;transform:none;pointer-events:auto}
+.bp h3{font:400 clamp(30px,1.4rem + 1.6vw,44px)/1.1 var(--f-head)}
+html[lang=ar] .bp h3{font-family:var(--f-body);font-weight:300}
+.bp p{color:var(--muted);margin-top:12px}
+.bp .ph{font-size:20px;margin-top:20px;display:block;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .bp .ph{text-align:right}
+.bp .acts{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;align-items:center}
+.map{position:relative;aspect-ratio:7/5;border:1px solid var(--line);background:radial-gradient(60% 70% at 30% 40%,#2a1420,var(--bg));overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--muted);transition:background 500ms,transform 600ms var(--ease)}
+.pin::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px solid var(--accent);opacity:0;transform:scale(.4)}
+.pin.on{background:var(--accent);transform:scale(1.25)}
+.pin.on::after{animation:pulse 2.2s var(--ease-out) infinite}
+@keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+.pin span{position:absolute;left:22px;top:-3px;white-space:nowrap;font-size:12px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.pin.on span{color:var(--ink)}
+.pin.lft span{left:auto;right:22px}
+.map .note{position:absolute;bottom:12px;inset-inline-end:14px;font-size:10px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+/* gifts */
+.gifts{background:linear-gradient(180deg,var(--bg) 0 46%,var(--surface2) 46% 100%)}
+.ggrid{display:grid;gap:32px;margin-top:56px}
+@media(min-width:960px){.ggrid{grid-template-columns:7fr 5fr;gap:40px;align-items:start}}
+.card2{background:var(--surface);border:1px solid var(--line);padding:clamp(24px,3vw,40px);position:relative}
+.card2 h3{font:400 28px/1.15 var(--f-head)}
+html[lang=ar] .card2 h3{font-family:var(--f-body);font-weight:400}
+.card2 .sub{color:var(--muted);font-size:15px;margin-top:6px}
+.env{position:relative;width:min(440px,100%);aspect-ratio:16/10;margin:min(38%,170px) auto 8px;perspective:900px}
+.env .back,.env .front{position:absolute;inset:0;border-radius:var(--r-l)}
+.env .back{background:#3a1427}
+.env .letter{position:absolute;left:6%;right:6%;top:6%;height:88%;background:#f4ece0;color:#2b1a22;padding:16px 20px;border-radius:2px;transform:translateY(0);transition:transform 1300ms var(--ease) .35s;z-index:2;overflow:hidden}
+.env.open .letter{transform:translateY(-54%)}
+.letter .lt{font:italic 400 15px/1.2 var(--f-head);color:#7d5f2c}
+.letter .to{font:400 24px/1.15 var(--f-head);margin-top:6px;word-break:break-word}
+.letter .msg{font-size:13px;line-height:1.45;margin-top:6px;color:#4b3640;word-break:break-word;max-height:2.9em;overflow:hidden}
+.letter .amt{display:block;font:400 13px/1 var(--f-body);letter-spacing:.18em;color:#7d5f2c;margin-bottom:8px}
+html[lang=ar] .letter .lt,html[lang=ar] .letter .to{font-family:var(--f-body);font-style:normal}
+.env .front{z-index:3;background:linear-gradient(180deg,#5a213f,#43142c);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);pointer-events:none}
+.env .front::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.06),transparent 40%)}
+.env .flap{position:absolute;left:0;right:0;top:0;height:58%;z-index:4;transform-origin:top;transition:transform 900ms var(--ease);background:linear-gradient(180deg,#61244a,#4a1932);clip-path:polygon(0 0,100% 0,50% 100%)}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.seal{position:absolute;left:50%;top:58%;width:64px;height:64px;margin:-32px 0 0 -32px;z-index:5;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d9b878,#a4823f 60%,#7a5c26);display:grid;place-items:center;font:italic 400 26px/1 var(--f-head);color:#4a1932;box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform 700ms var(--ease),opacity 500ms}
+.seal:hover{transform:scale(1.06)}
+.env.open .seal{transform:scale(.4) translateY(-40px);opacity:0;pointer-events:none}
+.fields{display:grid;gap:14px;margin-top:26px}
+.fields input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;font-size:16px;padding:12px 2px}
+.fields input::placeholder{color:#8f7d82}
+.amts{display:flex;gap:10px;flex-wrap:wrap}
+.amts button,.chips button{border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px;color:var(--muted);transition:color 300ms,border-color 300ms,background 300ms;min-height:44px}
+.amts button[aria-pressed=true],.chips button[aria-pressed=true]{border-color:var(--accent);color:var(--ink);background:rgba(201,168,106,.12)}
+.loy{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px;position:relative}
+.loy i{aspect-ratio:1;border-radius:50%;border:1px dashed var(--line);display:grid;place-items:center;position:relative}
+.loy i::after{content:"H";font:italic 400 22px/1 var(--f-head);color:var(--accent-ink);position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e7cf9c,#b38f4f);display:grid;place-items:center;transform:scale(0) rotate(-30deg);opacity:0;transition:transform 700ms var(--ease),opacity 400ms}
+.loy i.s::after{transform:none;opacity:1}
+.loy i:last-child{border-style:solid;border-color:var(--accent)}
+.lcard{cursor:pointer;width:100%;text-align:start;display:block}
+.lcard .cnt{font-size:14px;color:var(--muted);margin-top:18px}
+.conf{position:absolute;left:50%;top:50%;width:8px;height:12px;pointer-events:none;opacity:0}
+/* faq chat */
+.fgrid{display:grid;gap:44px;align-items:center}
+@media(min-width:960px){.fgrid{grid-template-columns:5fr 7fr;gap:72px}}
+.phone{border:1px solid var(--line);border-radius:28px;padding:18px;background:var(--surface);max-width:460px;width:100%;justify-self:center}
+.phone .top{display:flex;align-items:center;gap:12px;padding:6px 8px 14px;border-bottom:1px solid var(--line)}
+.phone .av{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:italic 400 20px/1 var(--f-head)}
+.phone .top b{font-weight:500;font-size:15px;display:block}.phone .top small{color:var(--muted);font-size:12px}
+.msgs{height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:16px 4px;scroll-behavior:smooth}
+.b{max-width:82%;padding:10px 14px;font-size:15px;line-height:1.5;border-radius:16px;animation:pop 500ms var(--ease-out)}
+.b.me{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-end-end-radius:4px}
+.b.them{align-self:flex-start;background:var(--surface2);border-end-start-radius:4px}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.dots span{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--muted);margin:0 2px;animation:dot 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;border-top:1px solid var(--line)}
+/* concierge */
+.conc{text-align:center;background:radial-gradient(60% 60% at 50% 0%,rgba(90,23,54,.55),transparent 70%),var(--bg);border-top:1px solid var(--line)}
+.conc .lead{margin-inline:auto}
+.steps{max-width:720px;margin:56px auto 0;display:grid}
+.step{grid-area:1/1;opacity:0;transform:translateY(24px);pointer-events:none;transition:opacity 800ms var(--ease-out),transform 800ms var(--ease-out)}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.step .q{font:italic 400 clamp(24px,1rem + 1.6vw,36px)/1.2 var(--f-head)}
+html[lang=ar] .step .q{font-style:normal;font-family:var(--f-body);font-weight:300}
+.step .chips{justify-content:center;border:0;margin-top:26px}
+.step .chips button{font-size:15px;padding:12px 20px}
+.sumline{color:var(--muted);margin-top:18px}
+.dotsnav{display:flex;justify-content:center;gap:10px;margin-top:40px}
+.dotsnav i{width:28px;height:2px;background:var(--line);overflow:hidden;position:relative}
+.dotsnav i::after{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 700ms var(--ease)}
+.dotsnav i.on::after{transform:scaleX(1)}
+.step .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px}
+.restart{margin-top:22px;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:4px}
+/* footer */
+footer{border-top:1px solid var(--line);padding:72px 0 120px;overflow:hidden}
+.fcols{display:grid;gap:32px;font-size:15px;color:var(--muted)}
+@media(min-width:640px){.fcols{grid-template-columns:repeat(3,1fr)}}
+.fcols h4{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:12px}
+.fcols a:hover{color:var(--ink)}
+.fcols .ltr{direction:ltr;unicode-bidi:isolate}
+.big{padding-bottom:.1em;font:400 clamp(90px,24vw,360px)/.8 var(--f-head);letter-spacing:-.04em;text-align:center;margin-top:64px;background:linear-gradient(180deg,rgba(201,168,106,.55),rgba(201,168,106,0) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[lang=ar] .big{font-weight:300;line-height:1.1}
+.credit{text-align:center;font-size:13px;color:var(--muted);margin-top:28px}
+.credit a{border-bottom:1px solid var(--line)}
+/* mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;border-radius:999px;background:rgba(29,16,23,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);transform:translateY(140%);transition:transform 700ms var(--ease)}
+.mbar.on{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;font-size:14px}
+.mbar a:last-child{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.mbar svg{width:18px;height:18px}
+@media(min-width:960px){.mbar{display:none}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;z-index:70;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-size:14px;transition:opacity 400ms,transform 400ms var(--ease-out);pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.rv,.hero .eye,.hero h1,.hero .cta,.chip,.word .l{opacity:1!important;transform:none!important}
+.hero .hair{transform:none}
+.curtain.l{transform:translateX(-93%)!important}.curtain.r{transform:translateX(93%)!important}.valance{transform:translateY(-44px)}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a href="#" class="logo">Hajir<small>Ladies Salon · صالون هاجر</small></a><nav><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#menu">Price list</a></li><li><a href="#visit">Branches</a></li></ul></nav><a class="btn btn-p" href="https://wa.me/971506120817">Book on WhatsApp</a></div></header>
-<section class="hero"><div class="wrap"><div><div class="eyebrow">Abu Dhabi · Three branches</div><h1>Beauty you can trust, close to home.</h1><p>Hair, threading, nails, Moroccan bath and bridal — at three Hajir branches across Abu Dhabi.</p><p class="ar">جمالك بين أيدٍ أمينة، في ثلاثة فروع في أبوظبي</p><div class="cta"><a class="btn btn-p" href="https://wa.me/971506120817">Book an appointment</a><a class="btn btn-o" href="#visit">Find your branch</a></div><div class="badge"><span class="stars">★★★★★</span> Rated 4.5 on Google from 441 reviews</div></div><div class="card"><h3>Our branches</h3><ul><li>Khalifa City A <span>Sector 32</span></li><li>Al Shamkhah <span>Branch</span></li><li>Al Zahiyah <span>Branch</span></li></ul><p style="margin-top:22px;color:var(--rose);font-size:15px">One number to book any branch: +971 50 612 0817</p></div></div></section>
-<section class="about" id="about"><div class="wrap"><div><div class="eyebrow">About Hajir</div><h2>A neighbourhood salon Abu Dhabi has relied on for years.</h2><p>Hajir Ladies Salon looks after women across Abu Dhabi from three branches — Khalifa City A, Al Shamkhah and Al Zahiyah.</p><p>Clients come back for careful threading, relaxing Moroccan bath rituals and a team that takes its time.</p></div><div class="stat-grid"><div class="stat"><b>3</b><span>Branches in Abu Dhabi</span></div><div class="stat"><b>441</b><span>Google reviews</span></div><div class="stat"><b>4.5</b><span>Average Google rating</span></div><div class="stat"><b>1</b><span>WhatsApp number to book</span></div></div></div></section>
-<section class="hl" id="services"><div class="wrap"><div class="sec-h"><div class="eyebrow">What we do best</div><h2>Made for your routine — and your big day</h2></div><div class="hl-grid"><div class="hl-item"><div class="ico">I</div><h3>Threading &amp; brows</h3><p>Precise, quick and gentle — the service our clients mention most.</p></div><div class="hl-item"><div class="ico">II</div><h3>Moroccan bath</h3><p>A traditional ritual to unwind, cleanse and leave your skin glowing.</p></div><div class="hl-item"><div class="ico">III</div><h3>Hair, nails &amp; bridal</h3><p>Everyday care and complete bridal preparation under one roof.</p></div></div></div></section>
-<section id="menu"><div class="wrap"><div class="menu-box"><h2>Our price list</h2><p>The full service menu and prices for all three branches live here — clear, up to date, in English and Arabic.</p><a class="btn" href="https://wa.me/971506120817">Ask about today's offers</a></div></div></section>
-<section id="visit" style="padding-top:0"><div class="wrap"><div class="sec-h"><div class="eyebrow">Visit us</div><h2>Choose your branch</h2><p>Call the branch directly or book any of them on WhatsApp.</p></div><div class="branches"><div class="br"><h3>Khalifa City A</h3><p>Sector 32, Khalifa City A, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+97125562612">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div><div class="br"><h3>Al Shamkhah</h3><p>Al Shamkhah, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+97125651070">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div><div class="br"><h3>Al Zahiyah</h3><p>Al Zahiyah, Abu Dhabi</p><div class="row"><a class="btn btn-p" href="tel:+971506120817">Call</a><a class="btn btn-o" href="https://wa.me/971506120817">WhatsApp</a></div></div></div></div></section>
-<footer><div class="wrap"><a class="logo" href="#">Hajir</a><span>+971 50 612 0817 · hlsabudhabi@gmail.com</span></div><div class="wrap credit">Homepage concept by Hadi Moussawi · hadimoussawi.com</div></footer>
+<div id="prog" aria-hidden="true"></div>
+<header id="hd">
+<div class="bgl"></div>
+<div class="wrap nav">
+<a href="#top" class="logo" aria-label="Hajir Ladies Salon"><span data-t="logo">Hajir</span><small data-t="logoS">Ladies Salon</small></a>
+<ul>
+<li><a href="#treatments" data-t="n1">Treatments</a></li>
+<li><a href="#build" data-t="n2">Prices</a></li>
+<li><a href="#branches" data-t="n3">Branches</a></li>
+<li><a href="#gifts" data-t="n4">Gifts</a></li>
+</ul>
+<div class="r">
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button></div>
+<a class="btn solid" href="#concierge"><span data-t="book">Book now</span></a>
+</div>
+</div>
+</header>
+
+<main id="top">
+<!-- X1 curtain reveal hero -->
+<section class="hero" id="hero" aria-label="Hajir Ladies Salon">
+<div class="curtain l" aria-hidden="true"><i class="fr"></i></div>
+<div class="curtain r" aria-hidden="true"><i class="fr"></i></div>
+<div class="valance" aria-hidden="true"></div>
+<div class="stage">
+<p class="eye" data-t="hEye">Ladies salon · Abu Dhabi</p>
+<div class="word" id="word" aria-hidden="true"><span class="shine"></span></div>
+<div class="hair"></div>
+<h1 data-t="hH1">Three branches. 30+ years. Precise hands.</h1>
+<div class="cta">
+<a class="btn solid" href="#concierge"><span data-t="book">Book now</span><span class="ar-w">→</span></a>
+<a class="btn" href="https://wa.me/971506120817" target="_blank" rel="noopener"><span data-t="wa">Chat on WhatsApp</span></a>
+</div>
+<p class="chip"><b>★ 4.5</b><span data-t="rate">441 reviews</span></p>
+</div>
+<div class="cue" aria-hidden="true"><span data-t="scroll">Scroll</span><i></i></div>
+</section>
+
+<!-- S11 stats band / L2 offset grid -->
+<section class="proof" aria-label="Hajir in numbers">
+<div class="wrap stats">
+<div class="stat rv" style="--d:0"><span class="rn">I</span><div class="n" data-c="4.5" data-dec="1">4.5</div><p data-t="s1">average rating from our clients</p></div>
+<div class="stat rv" style="--d:1"><span class="rn">II</span><div class="n" data-c="441">441</div><p data-t="s2">reviews and counting</p></div>
+<div class="stat rv" style="--d:2"><span class="rn">III</span><div class="n" data-c="3">3</div><p data-t="s3">branches across Abu Dhabi</p></div>
+<div class="stat rv" style="--d:3"><span class="rn">IV</span><div class="n" data-c="30" data-suf="+">30+</div><p data-t="s4">years caring for Abu Dhabi's women</p></div>
+</div>
+</section>
+
+<!-- Wow: the gold thread (made for them: threading praise) / L1 -->
+<section class="thread" id="thread" aria-labelledby="thH">
+<div class="wrap grid">
+<div class="art rv" aria-hidden="true">
+<span class="cap" data-t="thCap">Scroll to draw the line</span>
+<svg viewBox="0 0 700 500" preserveAspectRatio="xMidYMid meet">
+<defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#8d6a35"/><stop offset=".5" stop-color="#f1dcaa"/><stop offset="1" stop-color="#c9a86a"/></linearGradient></defs>
+<path d="M120 300 C 200 210, 300 175, 390 182 S 545 225, 590 262" fill="none" stroke="rgba(201,168,106,.14)" stroke-width="16" stroke-linecap="round"/>
+<path id="tp" d="M-20 420 C 80 430, 120 360, 120 300 C 200 210, 300 175, 390 182 S 545 225, 590 262 C 640 300, 600 360, 540 340 C 480 320, 520 250, 600 230 C 660 214, 700 240, 730 260" fill="none" stroke="url(#gg)" stroke-width="2.2" stroke-linecap="round"/>
+<circle id="tn" r="5" fill="#f1dcaa"/>
+<text x="350" y="300" text-anchor="middle" font-family="Bodoni Moda,serif" font-style="italic" font-size="20" fill="rgba(242,233,223,.55)" id="tTxt" opacity="0">one line, drawn by hand</text>
+</svg>
+<span class="pct" id="tPct">0%</span>
+</div>
+<div class="rv" style="--d:1">
+<p class="eye" data-t="thEye">I · The thread</p>
+<h2 id="thH" data-t="thH">Precision you can <em>see.</em></h2>
+<p class="lead" data-t="thP">Our reviews keep naming the team for their threading: clean lines, careful hands, no rush.</p>
+<blockquote data-t="thQ">Brows are the frame of the face. We treat them that way.</blockquote>
+<p style="margin-top:30px"><a class="link" href="#concierge"><span data-t="thBtn">Book threading</span> <span aria-hidden="true">→</span></a></p>
+</div>
+</div>
+</section>
+
+<!-- Treatments / L8 numbered index -->
+<section id="treatments" aria-labelledby="trH" style="border-top:1px solid var(--line)">
+<div class="wrap">
+<p class="eye rv" data-t="trEye">II · Our treatments</p>
+<h2 class="rv" id="trH" data-t="trH">Everything you need, <em>under one roof.</em></h2>
+<ul class="idx">
+<li class="rv"><a href="#build"><span class="no">01</span><div><h3 data-t="t1">Hair</h3><p data-t="t1p">Care, colour and styling for every occasion.</p></div><span class="go2" data-t="see">See prices</span></a></li>
+<li class="rv" style="--d:1"><a href="#thread"><span class="no">02</span><div><h3 data-t="t2">Threading</h3><p data-t="t2p">The precise work our reviews talk about.</p></div><span class="go2" data-t="see">See prices</span></a></li>
+<li class="rv" style="--d:2"><a href="#build"><span class="no">03</span><div><h3 data-t="t3">Nails</h3><p data-t="t3p">Manicures, pedicures and nail care.</p></div><span class="go2" data-t="see">See prices</span></a></li>
+<li class="rv" style="--d:3"><a href="#bath"><span class="no">04</span><div><h3 data-t="t4">Moroccan bath</h3><p data-t="t4p">Warmth, scrub and a slower afternoon.</p></div><span class="go2" data-t="see">See prices</span></a></li>
+<li class="rv" style="--d:4"><a href="#concierge"><span class="no">05</span><div><h3 data-t="t5">Bridal</h3><p data-t="t5p">Your wedding look, planned with you.</p></div><span class="go2" data-t="plan">Plan it</span></a></li>
+</ul>
+</div>
+</section>
+
+<!-- E2B build your package / L11 sticky side panel (fixes the "prices unclear" reviews) -->
+<section class="build" id="build" aria-labelledby="bH">
+<div class="wrap">
+<p class="eye rv" data-t="bEye">III · Build your visit</p>
+<h2 class="rv" id="bH" data-t="bH">Clear prices, <em>before you arrive.</em></h2>
+<p class="lead rv" data-t="bP">Pick your treatments and see the total at once — the same price list at all three branches.</p>
+<span class="tag rv" data-t="sample">Sample prices — your real price list goes here</span>
+<div class="bgrid">
+<div class="rv">
+<div class="opt">
+<div class="t"><span data-t="o1" style="font:inherit;color:inherit">Moroccan bath</span><span id="durL">60 min</span></div>
+<input type="range" id="dur" min="0" max="3" step="1" value="1" aria-label="Moroccan bath duration">
+<div class="ticks"><span data-t="none">None</span><span>45</span><span>60</span><span>90</span></div>
+</div>
+<div class="opt" id="adds">
+<div class="t"><span data-t="o2" style="font:inherit;color:inherit">Add to your visit</span><span></span></div>
+<button type="button" class="sw" aria-pressed="true" data-k="thr" data-p="35" data-m="15"><span class="nm" data-t="a1">Eyebrow threading</span><span class="pr">AED 35</span><span class="k"></span></button>
+<button type="button" class="sw" aria-pressed="false" data-k="blow" data-p="80" data-m="40"><span class="nm" data-t="a2">Blow-dry</span><span class="pr">AED 80</span><span class="k"></span></button>
+<button type="button" class="sw" aria-pressed="false" data-k="mani" data-p="60" data-m="40"><span class="nm" data-t="a3">Manicure</span><span class="pr">AED 60</span><span class="k"></span></button>
+<button type="button" class="sw" aria-pressed="false" data-k="pedi" data-p="80" data-m="50"><span class="nm" data-t="a4">Pedicure</span><span class="pr">AED 80</span><span class="k"></span></button>
+</div>
+</div>
+<aside class="total rv" style="--d:1" aria-live="polite">
+<p class="eye" data-t="yv">Your visit</p>
+<div class="sum"><small>AED</small><span id="sum">235</span></div>
+<p class="dur" id="dTot">≈ 1 h 15 min</p>
+<ul id="lines"></ul>
+<a class="btn solid" id="bBook" href="https://wa.me/971506120817" target="_blank" rel="noopener" style="width:100%;justify-content:center"><span data-t="bBtn">Book this visit</span><span class="ar-w">→</span></a>
+</aside>
+</div>
+</div>
+</section>
+
+<!-- Moroccan bath / L16 framed poster (made for them: their speciality) -->
+<section class="bath" id="bath" aria-labelledby="mbH">
+<div class="wrap">
+<div class="frame rv"><div class="in2">
+<div>
+<p class="eye" data-t="mbEye">IV · The Moroccan bath</p>
+<h2 id="mbH" data-t="mbH">An afternoon that is <em>only yours.</em></h2>
+<p class="ar-t" lang="ar" dir="rtl" data-t="mbAr">الحمّام المغربي</p>
+<p class="lead" data-t="mbP">Step out of the city heat into warmth and steam. Scrubbed, rinsed, rested — and leaving lighter than you came.</p>
+<p style="margin-top:30px"><a class="btn" href="https://wa.me/971506120817?text=Hello%20Hajir%2C%20could%20you%20send%20me%20the%20Moroccan%20bath%20menu%3F" target="_blank" rel="noopener"><span data-t="mbBtn">Ask for the bath menu</span><span class="ar-w">→</span></a></p>
+</div>
+<div class="star" id="star" aria-hidden="true">
+<svg viewBox="0 0 200 200"><g class="spin">
+<path d="M100 10 L121 49 L164 36 L151 79 L190 100 L151 121 L164 164 L121 151 L100 190 L79 151 L36 164 L49 121 L10 100 L49 79 L36 36 L79 49 Z" style="--len:900"/>
+<path d="M100 40 L115 64 L142 58 L136 85 L160 100 L136 115 L142 142 L115 136 L100 160 L85 136 L58 142 L64 115 L40 100 L64 85 L58 58 L85 64 Z" style="--len:640"/>
+<path d="M100 10 L100 190 M10 100 L190 100 M36 36 L164 164 M164 36 L36 164" style="--len:1000;opacity:.4"/>
+</g>
+<circle cx="100" cy="100" r="24" style="--len:160"/><circle cx="100" cy="100" r="96" style="--len:610;opacity:.5"/>
+</svg>
+</div>
+</div></div>
+</div>
+</section>
+
+<!-- Branches / L20 tabs (made for them: three branches, one place) -->
+<section id="branches" aria-labelledby="brH" style="background:var(--surface);border-block:1px solid var(--line)">
+<div class="wrap">
+<p class="eye rv" data-t="brEye">V · Three branches</p>
+<h2 class="rv" id="brH" data-t="brH">Close to home, <em>wherever home is.</em></h2>
+<div class="tabs rv" role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-b="0" data-t="b1">Khalifa City A</button>
+<button role="tab" aria-selected="false" data-b="1" data-t="b2">Al Shamkhah</button>
+<button role="tab" aria-selected="false" data-b="2" data-t="b3">Al Zahiyah</button>
+<i class="ul"></i>
+</div>
+<div class="bwrap">
+<div class="bp" id="bp">
+<div class="on" role="tabpanel">
+<h3 data-t="b1">Khalifa City A</h3>
+<p data-t="b1a">Sector 32, Khalifa City A, Abu Dhabi</p>
+<a class="ph" href="tel:+97125562612">+971 2 556 2612</a>
+<div class="acts"><a class="btn" href="tel:+97125562612"><span data-t="call">Call this branch</span></a><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Hajir+Ladies+Salon+Khalifa+City+A+Abu+Dhabi" target="_blank" rel="noopener"><span data-t="dir">Get directions</span> →</a></div>
+</div>
+<div role="tabpanel">
+<h3 data-t="b2">Al Shamkhah</h3>
+<p data-t="b2a">Al Shamkhah, Abu Dhabi — book online on Fresha</p>
+<a class="ph" href="tel:+97125651070">+971 2 565 1070</a>
+<div class="acts"><a class="btn" href="https://www.fresha.com/a/hajir-ladies-salon-shamkha-branch-abu-dhabi-hajar-ladies-saloon-shraa-21-mvohcz0c" target="_blank" rel="noopener"><span data-t="fresha">Book on Fresha</span></a><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Hajir+Ladies+Salon+Shamkha+Abu+Dhabi" target="_blank" rel="noopener"><span data-t="dir">Get directions</span> →</a></div>
+</div>
+<div role="tabpanel">
+<h3 data-t="b3">Al Zahiyah</h3>
+<p data-t="b3a">Al Zahiyah, Abu Dhabi — call or message us</p>
+<a class="ph" href="tel:+971506120817">+971 50 612 0817</a>
+<div class="acts"><a class="btn" href="https://wa.me/971506120817" target="_blank" rel="noopener"><span data-t="wa">Chat on WhatsApp</span></a><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Hajir+Ladies+Salon+Al+Zahiyah+Abu+Dhabi" target="_blank" rel="noopener"><span data-t="dir">Get directions</span> →</a></div>
+</div>
+</div>
+<div class="map rv" aria-hidden="true">
+<svg viewBox="0 0 700 500" preserveAspectRatio="none">
+<path d="M0 120 C 80 150, 120 110, 190 150 C 240 178, 230 230, 300 240 C 380 252, 420 300, 520 290 C 600 282, 640 320, 700 330" fill="none" stroke="rgba(201,168,106,.35)" stroke-width="1.2"/>
+<path d="M60 170 C 110 150, 170 170, 190 205 C 205 235, 150 260, 100 250 C 60 240, 30 200, 60 170 Z" fill="rgba(201,168,106,.06)" stroke="rgba(201,168,106,.3)"/>
+<path d="M150 210 C 260 300, 330 360, 420 330 S 560 220, 620 200" fill="none" stroke="rgba(242,233,223,.12)" stroke-width="6" stroke-linecap="round"/>
+<path d="M150 210 C 260 300, 330 360, 420 330 S 560 220, 620 200" fill="none" stroke="rgba(242,233,223,.18)" stroke-dasharray="2 10"/>
+</svg>
+<i class="pin on" style="left:58%;top:66%"><span data-t="b1">Khalifa City A</span></i>
+<i class="pin lft" style="left:84%;top:38%"><span data-t="b2">Al Shamkhah</span></i>
+<i class="pin" style="left:18%;top:42%"><span data-t="b3">Al Zahiyah</span></i>
+<span class="note" data-t="mapN">Illustration · not to scale</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- E3B gift voucher envelope + E15B loyalty card / L19 two-tone band -->
+<section class="gifts" id="gifts" aria-labelledby="gH">
+<div class="wrap">
+<p class="eye rv" data-t="gEye">VI · Little luxuries</p>
+<h2 class="rv" id="gH" data-t="gH">Give an afternoon. <em>Earn the next one.</em></h2>
+<span class="tag rv" data-t="sugg">Suggested — if you offer gift vouchers and a loyalty card</span>
+<div class="ggrid">
+<div class="card2 rv">
+<h3 data-t="vH">A gift, sealed in gold</h3>
+<p class="sub" data-t="vP">Type a name and a note. Tap the seal to open.</p>
+<div class="env" id="env">
+<div class="back"></div>
+<div class="letter"><span class="amt" id="vAmt">AED 300</span><p class="lt" data-t="vFor">A Hajir afternoon for</p><p class="to" id="vTo">Mariam</p><p class="msg" id="vMsg">Happy birthday — this one's for you.</p></div>
+<div class="front"></div>
+<div class="flap"></div>
+<button type="button" class="seal" id="seal" aria-label="Open the envelope">H</button>
+</div>
+<div class="fields">
+<input id="iTo" maxlength="22" placeholder="Her name" data-tp="phTo" aria-label="Name">
+<input id="iMsg" maxlength="70" placeholder="Your message" data-tp="phMsg" aria-label="Message">
+<div class="amts" id="amts"><button type="button" aria-pressed="false">AED 200</button><button type="button" aria-pressed="true">AED 300</button><button type="button" aria-pressed="false">AED 500</button></div>
+<button type="button" class="btn solid" id="vSend" style="justify-content:center"><span data-t="vBtn">Send this voucher</span></button>
+</div>
+</div>
+<div class="card2 rv" style="--d:1">
+<button type="button" class="lcard" id="lcard" aria-label="Add a stamp">
+<h3 data-t="lH">The Hajir card</h3>
+<p class="sub" data-t="lP">Every visit earns a stamp. Tap the card to try it.</p>
+<div class="loy" id="loy"><i class="s"></i><i class="s"></i><i class="s"></i><i></i><i></i><i></i><i></i><i></i></div>
+<p class="cnt" id="lCnt">3 / 8</p>
+</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- E13B FAQ as a chat (tap) / L1 split -->
+<section id="faq" aria-labelledby="fH">
+<div class="wrap fgrid">
+<div class="rv">
+<p class="eye" data-t="fEye">VII · Quick answers</p>
+<h2 id="fH" data-t="fH">Ask us <em>anything.</em></h2>
+<p class="lead" data-t="fP">Tap a question. The answers are the ones we give every day on WhatsApp.</p>
+</div>
+<div class="phone rv" style="--d:1">
+<div class="top"><span class="av">H</span><div><b>Hajir Ladies Salon</b><small data-t="online">Usually replies quickly</small></div></div>
+<div class="msgs" id="msgs" aria-live="polite"></div>
+<div class="chips" id="fchips"></div>
+</div>
+</div>
+</section>
+
+<!-- X10 concierge booking / L18 centred monument -->
+<section class="conc" id="concierge" aria-labelledby="cH">
+<div class="wrap">
+<p class="eye rv" data-t="cEye">VIII · Your concierge</p>
+<h2 class="rv" id="cH" data-t="cH">Let's plan <em>your visit.</em></h2>
+<p class="lead rv" data-t="cP">Three quick questions, then we'll open WhatsApp with your request written out.</p>
+<div class="steps" id="steps">
+<div class="step on" data-s="0"><p class="q" data-t="q1">What brings you in?</p><div class="chips" data-key="occ"></div></div>
+<div class="step" data-s="1"><p class="q" data-t="q2">Which branch suits you?</p><div class="chips" data-key="br"></div></div>
+<div class="step" data-s="2"><p class="q" data-t="q3">When would you like to come?</p><div class="chips" data-key="when"></div></div>
+<div class="step" data-s="3"><p class="q" data-t="q4">Lovely — here's your request.</p><p class="sumline" id="sumline"></p>
+<div class="acts"><a class="btn solid" id="cWa" href="https://wa.me/971506120817" target="_blank" rel="noopener"><span data-t="cSend">Send on WhatsApp</span><span class="ar-w">→</span></a><a class="btn" href="https://www.fresha.com/a/hajir-ladies-salon-shamkha-branch-abu-dhabi-hajar-ladies-saloon-shraa-21-mvohcz0c" target="_blank" rel="noopener"><span data-t="fresha">Book on Fresha</span></a></div>
+<button type="button" class="restart" id="restart" data-t="restart">Start again</button></div>
+</div>
+<div class="dotsnav" id="dn" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fcols">
+<div><h4 data-t="n3">Branches</h4><p data-t="b1a">Sector 32, Khalifa City A, Abu Dhabi</p><p data-t="b2">Al Shamkhah</p><p data-t="b3">Al Zahiyah</p></div>
+<div><h4 data-t="fC">Contact</h4><p class="ltr"><a href="https://wa.me/971506120817">+971 50 612 0817</a></p><p class="ltr"><a href="tel:+97125562612">+971 2 556 2612</a> · <a href="tel:+97125651070">+971 2 565 1070</a></p><p><a href="mailto:hlsabudhabi@gmail.com">hlsabudhabi@gmail.com</a></p></div>
+<div><h4 data-t="fF">Follow</h4><p><a href="https://www.facebook.com/hlsbeautyy/" target="_blank" rel="noopener">Facebook</a></p><p><a href="https://www.fresha.com/a/hajir-ladies-salon-shamkha-branch-abu-dhabi-hajar-ladies-saloon-shraa-21-mvohcz0c" target="_blank" rel="noopener">Fresha</a></p></div>
+</div>
+<div class="big" aria-hidden="true" data-t="logo">Hajir</div>
+<p class="credit"><a href="https://hadimoussawi.com/" target="_blank" rel="noopener">Homepage concept by Hadi Moussawi · hadimoussawi.com</a></p>
+</div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+<a href="https://wa.me/971506120817" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><span data-t="mWa">WhatsApp</span></a>
+<a href="tel:+971506120817"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-t="mCall">Call</span></a>
+<a href="#concierge"><span data-t="mBook">Book</span></a>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(()=>{
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA='https://wa.me/971506120817';
+const AR={logo:'هاجر',logoS:'صالون سيدات',n1:'الخدمات',n2:'الأسعار',n3:'الفروع',n4:'الهدايا',book:'احجزي الآن',
+hEye:'صالون سيدات · أبوظبي',hH1:'ثلاثة فروع. أكثر من 30 عاماً. أيادٍ دقيقة.',wa:'تواصلي عبر واتساب',rate:'441 مراجعة',scroll:'مرّري',
+s1:'متوسط تقييم عميلاتنا',s2:'مراجعة وما زال العدد يزداد',s3:'فروع في أبوظبي',s4:'عاماً في خدمة سيدات أبوظبي',
+thCap:'مرّري لرسم الخط',thEye:'I · الخيط',thH:'دقّة <em>تراها العين.</em>',thP:'تذكر مراجعات عميلاتنا فريقنا بالاسم لدقّته في تحديد الحواجب: خطوط نظيفة، وأيادٍ حريصة، ودون استعجال.',thQ:'الحاجبان إطار الوجه، ونحن نعاملهما على هذا الأساس.',thBtn:'احجزي تحديد الحواجب',
+trEye:'II · خدماتنا',trH:'كل ما تحتاجينه <em>تحت سقف واحد.</em>',t1:'الشعر',t1p:'عناية وصبغة وتصفيف لكل مناسبة.',t2:'تحديد الحواجب بالخيط',t2p:'العمل الدقيق الذي تتحدث عنه المراجعات.',t3:'الأظافر',t3p:'مانيكير وباديكير وعناية بالأظافر.',t4:'الحمّام المغربي',t4p:'دفء وتقشير وظهيرة أهدأ.',t5:'العرائس',t5p:'إطلالة زفافك، نخطّطها معكِ.',see:'الأسعار',plan:'خطّطي',
+bEye:'III · صمّمي زيارتك',bH:'أسعار واضحة <em>قبل وصولك.</em>',bP:'اختاري خدماتك وشاهدي المجموع فوراً — قائمة الأسعار نفسها في الفروع الثلاثة.',sample:'أسعار تجريبية — قائمة أسعاركم الحقيقية هنا',
+o1:'الحمّام المغربي',none:'بدون',o2:'أضيفي إلى زيارتك',a1:'تحديد الحواجب بالخيط',a2:'سشوار',a3:'مانيكير',a4:'باديكير',yv:'زيارتك',bBtn:'احجزي هذه الزيارة',
+mbEye:'IV · الحمّام المغربي',mbH:'ظهيرة <em>لكِ وحدك.</em>',mbAr:'Moroccan bath',mbP:'ابتعدي عن حرّ المدينة إلى الدفء والبخار. تقشير وشطف واسترخاء، لتخرجي أخفّ مما دخلتِ.',mbBtn:'اطلبي قائمة الحمّام',
+brEye:'V · ثلاثة فروع',brH:'قريبون منكِ <em>أينما كنتِ.</em>',b1:'مدينة خليفة أ',b2:'الشامخة',b3:'الزاهية',b1a:'القطاع 32، مدينة خليفة أ، أبوظبي',b2a:'الشامخة، أبوظبي — احجزي عبر Fresha',b3a:'الزاهية، أبوظبي — اتصلي بنا أو راسلينا',call:'اتصلي بالفرع',dir:'الاتجاهات',fresha:'احجزي عبر Fresha',mapN:'رسم توضيحي · ليس بمقياس',
+gEye:'VI · لمسات صغيرة',gH:'أهدي ظهيرة. <em>واكسبي التالية.</em>',sugg:'اقتراح — إن كنتم تقدّمون قسائم هدايا وبطاقة ولاء',vH:'هدية مختومة بالذهب',vP:'اكتبي الاسم ورسالة، ثم اضغطي على الختم لفتحها.',vFor:'ظهيرة في هاجر لـ',phTo:'اسمها',phMsg:'رسالتك',vBtn:'أرسلي القسيمة',lH:'بطاقة هاجر',lP:'كل زيارة تمنحك ختماً. اضغطي على البطاقة لتجربيها.',
+fEye:'VII · إجابات سريعة',fH:'اسأليننا <em>أي شيء.</em>',fP:'اضغطي على سؤال. هذه الإجابات التي نقدّمها كل يوم على واتساب.',online:'يردّ عادةً بسرعة',
+cEye:'VIII · خدمة الحجز',cH:'لنخطّط <em>زيارتك.</em>',cP:'ثلاثة أسئلة سريعة، ثم نفتح واتساب وطلبك مكتوب.',q1:'ما سبب زيارتك؟',q2:'أي فرع يناسبك؟',q3:'متى تودّين الحضور؟',q4:'رائع — هذا طلبك.',cSend:'أرسلي عبر واتساب',restart:'ابدئي من جديد',
+fC:'تواصل',fF:'تابعينا',mWa:'واتساب',mCall:'اتصال',mBook:'احجزي'};
+const EN={};
+let lang='en';
+const T=k=>lang==='ar'&&AR[k]!=null?AR[k]:EN[k];
+$$('[data-t]').forEach(e=>{const k=e.dataset.t;if(EN[k]==null)EN[k]=e.innerHTML});
+$$('[data-tp]').forEach(e=>{EN[e.dataset.tp]=e.placeholder});
+/* copy for scripted parts */
+const C={
+en:{occ:['Everyday glow','Threading','Moroccan bath','Bridal','A treat with friends'],br:['Khalifa City A','Al Shamkhah','Al Zahiyah'],when:['Today','This week','The weekend'],
+ hi:'Hello Hajir, I would like to book',at:'at',br2:'branch',
+ faq:[['Is it ladies only?','Yes. Hajir is a ladies salon.'],['Where are you?','Three branches in Abu Dhabi: Khalifa City A (Sector 32), Al Shamkhah and Al Zahiyah.'],['Can I book online?','Yes. Book on Fresha, or message us here on WhatsApp and we will find you a time.'],['Do you do bridal?','Yes. Message us and we will plan your wedding look with you.'],['Do you have a Moroccan bath?','Yes. Ask us here and we will send you the bath menu.']],
+ hello:'Hello! How can we help you today?',stamp:'Done! The last stamp is on us. (sample reward)',vOk:'This is a concept — vouchers will work on your live site.',min:'min',none:'No bath',dl:['None','45 min','60 min','90 min'],bath:'Moroccan bath',book:'I would like to book:'},
+ar:{occ:['إطلالة يومية','تحديد الحواجب','الحمّام المغربي','العرائس','دلال مع الصديقات'],br:['مدينة خليفة أ','الشامخة','الزاهية'],when:['اليوم','هذا الأسبوع','عطلة نهاية الأسبوع'],
+ hi:'مرحباً هاجر، أودّ حجز',at:'في',br2:'فرع',
+ faq:[['هل الصالون للسيدات فقط؟','نعم، هاجر صالون للسيدات.'],['أين أنتم؟','ثلاثة فروع في أبوظبي: مدينة خليفة أ (القطاع 32)، والشامخة، والزاهية.'],['هل يمكنني الحجز أونلاين؟','نعم، احجزي عبر Fresha أو راسلينا هنا على واتساب ونجد لكِ موعداً.'],['هل تقدّمون خدمات العرائس؟','نعم، راسلينا ونخطّط إطلالة زفافك معكِ.'],['هل لديكم حمّام مغربي؟','نعم، اسألينا هنا ونرسل لكِ قائمة الحمّام.']],
+ hello:'أهلاً! كيف نساعدك اليوم؟',stamp:'تمّ! الختم الأخير علينا. (مكافأة تجريبية)',vOk:'هذا نموذج مبدئي — ستعمل القسائم على موقعكم الفعلي.',min:'دقيقة',none:'بدون حمّام',dl:['بدون','45 دقيقة','60 دقيقة','90 دقيقة'],bath:'الحمّام المغربي',book:'أودّ حجز:'}};
+const L=()=>C[lang];
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),3200)};
+
+/* hero word */
+const word=$('#word');
+function buildWord(){$$('.l',word).forEach(n=>n.remove());[...T('logo')].forEach((ch,i)=>{const s=document.createElement('span');s.className='l';s.style.setProperty('--i',i);s.textContent=ch;word.insertBefore(s,word.lastElementChild)})}
+buildWord();
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.add('go')));
+
+/* language */
+function setLang(l){lang=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+ $$('[data-t]').forEach(e=>{e.innerHTML=T(e.dataset.t)});$$('[data-tp]').forEach(e=>{e.placeholder=T(e.dataset.tp)});
+ $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+ const w=word.querySelectorAll('.l');buildWord();
+ renderBuild();renderFaq(true);renderConc();moveUl();voucher();
+}
+$$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* header, progress, mobile bar — one rAF scroll loop */
+const hd=$('#hd'),pr=$('#prog'),mb=$('#mbar');
+const tp=$('#tp'),tn=$('#tn'),tPct=$('#tPct'),tTxt=$('#tTxt'),art=$('.thread .art');
+const tLen=tp.getTotalLength();tp.style.strokeDasharray=tLen;tp.style.strokeDashoffset=tLen;
+let tick=false,artVis=false,vh=innerHeight;
+function frame(){tick=false;const y=scrollY,max=document.documentElement.scrollHeight-vh;
+ hd.classList.toggle('on',y>40);mb.classList.toggle('on',y>vh*.6);pr.style.transform='scaleX('+(max>0?y/max:0)+')';
+ if(artVis){const r=art.getBoundingClientRect();let p=(vh*.9-r.top)/(vh*.9-vh*.1+r.height*.2);p=Math.min(1,Math.max(0,p));
+  if(RM)p=1;tp.style.strokeDashoffset=tLen*(1-p);const pt=tp.getPointAtLength(tLen*p);tn.setAttribute('cx',pt.x);tn.setAttribute('cy',pt.y);
+  tPct.textContent=Math.round(p*100)+'%';tTxt.setAttribute('opacity',p>.92?(p-.92)/.08:0)}}
+const req=()=>{if(!tick){tick=true;requestAnimationFrame(frame)}};
+addEventListener('scroll',req,{passive:true});addEventListener('resize',()=>{vh=innerHeight;req()},{passive:true});
+new IntersectionObserver(es=>es.forEach(e=>{artVis=e.isIntersecting;req()})).observe(art);
+frame();
+
+/* reveals + count-up */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(e=>io.observe(e));
+const ease=t=>1-Math.pow(1-t,3);
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const n=e.target,to=+n.dataset.c,dec=+(n.dataset.dec||0),suf=n.dataset.suf||'';if(RM)return;const t0=performance.now();
+ (function f(t){const p=Math.min(1,(t-t0)/1600);n.textContent=(to*ease(p)).toFixed(dec)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('[data-c]').forEach(n=>cio.observe(n));
+/* star */
+const star=$('#star');new IntersectionObserver(es=>es.forEach(e=>{star.classList.toggle('run',e.isIntersecting);if(e.isIntersecting)star.classList.add('in')}),{threshold:.3}).observe(star);
+
+/* E2B builder */
+const dur=$('#dur'),sumEl=$('#sum'),lines=$('#lines'),dTot=$('#dTot'),bBook=$('#bBook');
+const BATH=[[0,0],[150,45],[200,60],[280,90]];let shown=235;
+function animTo(v){if(RM){sumEl.textContent=v;shown=v;return}const from=shown,t0=performance.now();cancelAnimationFrame(animTo.r);
+ (function f(t){const p=Math.min(1,(t-t0)/700);shown=Math.round(from+(v-from)*ease(p));sumEl.textContent=shown;if(p<1)animTo.r=requestAnimationFrame(f)})(t0)}
+function renderBuild(){const d=+dur.value,c=L();dur.style.setProperty('--p',(d/3*100)+'%');$('#durL').textContent=c.dl[d];
+ let tot=BATH[d][0],mins=BATH[d][1],items=[];if(d)items.push([c.bath+' · '+c.dl[d],BATH[d][0]]);
+ $$('#adds .sw').forEach(b=>{if(b.getAttribute('aria-pressed')==='true'){tot+=+b.dataset.p;mins+=+b.dataset.m;items.push([b.querySelector('.nm').textContent,+b.dataset.p])}});
+ lines.innerHTML=items.map(i=>'<li><span>'+i[0]+'</span><span>AED '+i[1]+'</span></li>').join('');
+ const h=Math.floor(mins/60),m=mins%60;dTot.textContent=mins?('≈ '+(h?h+(lang==='ar'?' س ':' h '):'')+(m?m+(lang==='ar'?' د':' min'):'')):'—';
+ bBook.href=WA+'?text='+encodeURIComponent(c.book+' '+items.map(i=>i[0]).join(' + '));animTo(tot)}
+dur.addEventListener('input',renderBuild);
+$$('#adds .sw').forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');renderBuild()}));
+renderBuild();
+
+/* branches tabs */
+const tabs=$$('#tabs [role=tab]'),ul=$('#tabs .ul'),panels=$$('#bp>div'),pins=$$('.map .pin');
+function moveUl(){const a=tabs.find(t=>t.getAttribute('aria-selected')==='true'),r=a.parentElement.getBoundingClientRect(),b=a.getBoundingClientRect();
+ ul.style.width='100px';ul.style.transform='translateX('+(b.left-r.left+a.parentElement.scrollLeft)+'px) scaleX('+(b.width/100)+')'}
+tabs.forEach((t,i)=>t.addEventListener('click',()=>{tabs.forEach((x,j)=>x.setAttribute('aria-selected',i===j));panels.forEach((p,j)=>p.classList.toggle('on',i===j));pins.forEach((p,j)=>p.classList.toggle('on',i===j));moveUl()}));
+moveUl();addEventListener('resize',moveUl,{passive:true});document.fonts&&document.fonts.ready.then(moveUl);
+
+/* E3B voucher */
+const env=$('#env'),iTo=$('#iTo'),iMsg=$('#iMsg');let amt='AED 300';
+function voucher(){$('#vTo').textContent=iTo.value||(lang==='ar'?'مريم':'Mariam');$('#vMsg').textContent=iMsg.value||(lang==='ar'?'عيد ميلاد سعيد — هذه لكِ.':'Happy birthday — this one is for you.');$('#vAmt').textContent=amt}
+iTo.addEventListener('input',()=>{env.classList.add('open');voucher()});iMsg.addEventListener('input',()=>{env.classList.add('open');voucher()});
+$('#seal').addEventListener('click',()=>env.classList.add('open'));
+$$('#amts button').forEach(b=>b.addEventListener('click',()=>{$$('#amts button').forEach(x=>x.setAttribute('aria-pressed',x===b));amt=b.textContent;env.classList.add('open');voucher()}));
+$('#vSend').addEventListener('click',()=>toast(L().vOk));voucher();
+
+/* E15B loyalty */
+const stamps=$$('#loy i'),lCnt=$('#lCnt');
+$('#lcard').addEventListener('click',()=>{let n=stamps.filter(s=>s.classList.contains('s')).length;
+ if(n>=8){stamps.forEach((s,i)=>i>2&&s.classList.remove('s'));lCnt.textContent='3 / 8';return}
+ stamps[n].classList.add('s');n++;lCnt.textContent=n+' / 8';if(n===8){toast(L().stamp);confetti()}});
+function confetti(){if(RM)return;const box=$('#loy');for(let i=0;i<26;i++){const c=document.createElement('i');c.className='conf';c.style.background=['#c9a86a','#e7cf9c','#f2e9df','#8d3a5e'][i%4];box.appendChild(c);
+ const a=Math.random()*Math.PI*2,d=80+Math.random()*120,x=Math.cos(a)*d,y=Math.sin(a)*d-60;
+ c.animate([{opacity:1,transform:'translate(0,0) rotate(0)'},{opacity:0,transform:'translate('+x+'px,'+(y+140)+'px) rotate('+(Math.random()*720)+'deg)'}],{duration:1400+Math.random()*600,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>c.remove()}}
+
+/* E13B FAQ chat */
+const msgs=$('#msgs'),fchips=$('#fchips');let busy=false;
+function bubble(cls,txt){const b=document.createElement('div');b.className='b '+cls;b.textContent=txt;msgs.appendChild(b);msgs.scrollTop=msgs.scrollHeight;return b}
+function renderFaq(reset){if(reset){msgs.innerHTML='';bubble('them',L().hello)}fchips.innerHTML='';
+ L().faq.forEach((q,i)=>{const b=document.createElement('button');b.type='button';b.textContent=q[0];b.addEventListener('click',()=>ask(i));fchips.appendChild(b)})}
+function ask(i){if(busy)return;busy=true;const q=L().faq[i];bubble('me',q[0]);
+ const t=bubble('them','');t.innerHTML='<span class="dots"><span></span><span></span><span></span></span>';
+ setTimeout(()=>{t.textContent='';let k=0;const s=q[1];if(RM){t.textContent=s;busy=false;return}
+  (function ty(){t.textContent=s.slice(0,k+=2);msgs.scrollTop=msgs.scrollHeight;if(k<s.length)setTimeout(ty,18);else busy=false})()},700)}
+renderFaq(true);
+
+/* X10 concierge */
+const steps=$$('.step'),dn=$$('#dn i');let pick={},cur=0;
+function go(n){cur=n;steps.forEach((s,i)=>s.classList.toggle('on',i===n));dn.forEach((d,i)=>d.classList.toggle('on',i<=n))}
+function renderConc(){const c=L();$$('.step .chips').forEach(box=>{const k=box.dataset.key;box.innerHTML='';c[k].forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.textContent=v;b.setAttribute('aria-pressed',pick[k]===i);
+ b.addEventListener('click',()=>{pick[k]=i;b.setAttribute('aria-pressed','true');setTimeout(()=>{go(+box.parentElement.dataset.s+1);summary()},260)});box.appendChild(b)})});summary()}
+function summary(){const c=L();if(pick.occ==null||pick.br==null||pick.when==null)return;
+ const s=c.occ[pick.occ]+' · '+c.br[pick.br]+' · '+c.when[pick.when];$('#sumline').textContent=s;
+ $('#cWa').href=WA+'?text='+encodeURIComponent(c.hi+': '+c.occ[pick.occ]+' — '+c.br2+' '+c.br[pick.br]+' — '+c.when[pick.when])}
+$('#restart').addEventListener('click',()=>{pick={};renderConc();go(0)});
+renderConc();
+})();
+</script>
 <script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/hajir-ladies-salon-abu-dhabi-exlf"}' async src="https://gc.zgo.at/count.js"></script></body>
 </html>
