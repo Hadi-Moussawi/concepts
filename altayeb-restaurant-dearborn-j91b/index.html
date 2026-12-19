@@ -4,619 +4,616 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AlTayeb Restaurant — Lebanese breakfast in Dearborn</title>
-<meta name="description" content="AlTayeb: Lebanese breakfast on Warren Ave, Dearborn, and Inkster Rd, Garden City. Rated 4.6 on Google from 1,388 reviews. Order ahead and skip the wait.">
+<meta name="description" content="AlTayeb Restaurant: Lebanese breakfast on W Warren Ave, Dearborn, and Inkster Rd, Garden City. Named among The New York Times' 50 best restaurants in America. Rated 4.6 on Google from 1,388 reviews.">
 <meta name="robots" content="noindex,nofollow">
-<meta property="og:title" content="AlTayeb — Tayeb means good. Come taste why.">
-<meta property="og:description" content="Lebanese breakfast in Dearborn and Garden City · 4.6 on Google · 1,388 reviews">
 <meta property="og:type" content="website">
+<meta property="og:title" content="AlTayeb — Good mornings, the Lebanese way">
+<meta property="og:description" content="Fatteh, labneh and the morning table in Dearborn. Order ahead from Warren Ave or Garden City.">
 <meta property="og:image" content="img/1.jpg">
-<meta name="theme-color" content="#f4ece0">
+<meta name="theme-color" content="#0f0b08">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f4ece0;--surface:#ebdfcc;--ink:#2a1c13;--muted:#5f4a3b;
-  --accent:#9c3f1a;--accent-ink:#fff8ef;--night:#1c130d;--night-ink:#f4ece0;
-  --line:rgba(42,28,19,.14);--overlay:linear-gradient(180deg,rgba(28,19,13,0) 35%,rgba(28,19,13,.62));
-  --f-head:"Abril Fatface",Georgia,serif;--f-body:"Work Sans",system-ui,sans-serif;
-  --hero:clamp(44px,7.2vw,88px);--h2:clamp(32px,5vw,58px);--body:clamp(17px,1.25vw,19px);
-  --pad:clamp(72px,10vw,128px);--gut:clamp(20px,4vw,48px);--max:1280px;
-  --r-s:4px;--r-m:10px;--r-l:16px;--shadow:0 10px 25px rgba(60,40,20,.12);
-  --ease:cubic-bezier(.2,.8,.2,1);--pop:cubic-bezier(.34,1.3,.64,1);
-  --t-fast:250ms;--t-base:650ms;--t-slow:1000ms;--stagger:90ms;
+  /* Direction: Dark luxury — "First light" */
+  --bg:#0f0b08;--surface:#1a130d;--surface-2:#231910;
+  --ink:#f3eadb;--muted:#bcae97;--line:rgba(243,234,219,.15);
+  --accent:#e9a23b;--accent-ink:#1b1006;
+  --day:#f6efe3;--day-2:#ede2d0;--day-ink:#22160e;--day-muted:#6a5644;--day-line:rgba(34,22,14,.15);
+  --overlay:linear-gradient(180deg,rgba(15,11,8,0) 30%,rgba(15,11,8,.82));
+  --f-head:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --f-body:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-ar:'Geeza Pro','Noto Naskh Arabic','Amiri','Arabic Typesetting',serif;
+  --hero:clamp(48px,8vw,112px);--h2:clamp(32px,5vw,60px);--body:clamp(16px,1.15vw,18px);
+  --wm:clamp(76px,19vw,270px);
+  --pad:clamp(96px,13vw,192px);--gut:clamp(22px,5vw,64px);--max:1280px;
+  --r-s:0;--r-m:0;--r-l:2px;
+  --ease:cubic-bezier(.65,0,.35,1);--ease-out:cubic-bezier(.2,.8,.2,1);
+  --t-fast:400ms;--t-base:1000ms;--t-slow:1600ms;--stagger:140ms;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:400 var(--body)/1.65 var(--f-body);overflow-x:hidden}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 var(--body)/1.7 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-.eyebrow{font:600 12px/1.2 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-h1,h2,h3{font-family:var(--f-head);font-weight:400;line-height:1.02;letter-spacing:-.005em;text-wrap:balance}
-h2{font-size:var(--h2)}
-p{text-wrap:pretty}
-.ph{background:linear-gradient(135deg,#c98a5b,#7a3f22)}
-.btn{position:relative;display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--f-body);text-decoration:none;overflow:hidden;isolation:isolate;transition:transform var(--t-fast) var(--ease)}
+h1,h2,h3{font-family:var(--f-head);font-weight:300;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0}
+[lang=ar]{font-family:var(--f-ar);letter-spacing:0!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{font:500 11px/1.4 var(--f-body);letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.eyebrow [lang=ar]{font-size:15px;letter-spacing:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--accent-ink);padding:10px 16px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* Buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:var(--r-l);font:500 12px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;overflow:hidden;isolation:isolate;transition:transform var(--t-fast) var(--ease-out),color var(--t-fast) var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform 700ms var(--ease)}
+.btn:hover::before{transform:scaleX(1)}
 .btn:active{transform:scale(.97)}
-.btn-p{background:var(--accent);color:var(--accent-ink)}
-.btn-p::before{content:"";position:absolute;inset:0;background:#7f3112;z-index:-1;transform:translateX(-101%);transition:transform 450ms var(--ease)}
-.btn-p:hover::before{transform:none}
-.btn .ar{transition:transform var(--t-fast) var(--ease)}
+.btn .ar{display:inline-block;transition:transform var(--t-fast) var(--ease-out)}
 .btn:hover .ar{transform:translateX(4px)}
-.btn-g{color:var(--ink);padding:0 6px;min-height:44px;border-radius:0;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
-.tag{display:inline-block;font:600 11px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;border:1px dashed currentColor;opacity:.85}
+.btn-p{background:var(--accent);color:var(--accent-ink)}
+.btn-p::before{background:#f3c57d}
+.btn-o{border:1px solid rgba(243,234,219,.55);color:var(--ink)}
+.btn-o::before{background:var(--ink)}
+.btn-o:hover{color:var(--bg)}
+.day .btn-o{border-color:var(--day-ink);color:var(--day-ink)}
+.day .btn-o::before{background:var(--day-ink)}
+.day .btn-o:hover{color:var(--day)}
 
-/* header */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:72px}
-.nav::before{content:"";position:absolute;inset:0;background:rgba(244,236,224,.78);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);opacity:0;transition:opacity 400ms var(--ease)}
-.nav.on::before{opacity:1}
-.nav .wrap{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;transform-origin:left center;transition:transform 400ms var(--ease)}
-.nav.on .logo{transform:scale(.9)}
-.logo b{font:400 28px/1 var(--f-head)}
-.logo span{font:600 15px/1 var(--f-body);color:var(--accent)}
-.nav ul{display:none;list-style:none;gap:30px}
-.nav ul a{font-weight:500;font-size:15px;text-decoration:none}
-.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
-@media(min-width:960px){.nav ul{display:flex}}
+/* Progress */
+.prog{position:fixed;inset:0 0 auto 0;height:2px;z-index:60;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
 
-/* HERO — zoom through the word */
-.hero{position:relative;height:250vh;background:var(--bg)}
-.stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.hp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.18);will-change:transform}
-.hshade{position:absolute;inset:0;background:var(--overlay);opacity:0}
-.mask{position:absolute;inset:0;width:100%;height:100%;overflow:visible;will-change:transform,opacity;pointer-events:none}
-.mask text{font-family:var(--f-head)}
-.hcopy{position:absolute;left:0;right:0;bottom:0;padding-bottom:max(28px,env(safe-area-inset-bottom));will-change:opacity,transform}
-.hcopy .wrap{display:grid;gap:18px}
-.htop{position:absolute;top:96px;left:0;right:0;will-change:opacity}
-.htop .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.chip{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--f-body);padding:9px 14px;border-radius:999px;background:var(--ink);color:var(--bg)}
-.chip i{width:7px;height:7px;border-radius:50%;background:#e3a35a;font-style:normal}
-.hero h1{font-size:var(--hero);max-width:15ch}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hsub{max-width:46ch;color:var(--muted)}
-.hacts{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.hend{position:absolute;left:0;right:0;bottom:12vh;color:#fff8ef;opacity:0;transform:translateY(24px);will-change:opacity,transform}
-.hend p{font:400 clamp(36px,6vw,80px)/1 var(--f-head);max-width:14ch}
-.hend small{display:block;margin-top:14px;font:600 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase}
-.hcue{position:absolute;right:var(--gut);bottom:32px;width:1px;height:56px;background:var(--line);overflow:hidden;display:none}
-.hcue::after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(-100%);animation:cue 2.4s var(--ease) infinite}
-@keyframes cue{60%,100%{transform:translateY(100%)}}
-@media(min-width:640px){.mask{top:116px;height:calc(100% - 400px)}}
-@media(min-width:960px){.hcopy .wrap{grid-template-columns:1.2fr 1fr;align-items:end;column-gap:64px}.hcopy .hsub{margin-bottom:8px}.hcue{display:block}}
-@media(max-width:639px){.hero{height:200vh}.mask{top:190px;bottom:auto;height:280px}.hsub{font-size:16px}}
+/* Header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50}
+.hd::before{content:"";position:absolute;inset:0;background:rgba(15,11,8,.9);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid var(--line);opacity:0;transition:opacity 600ms var(--ease)}
+.hd.on::before{opacity:1}
+.hd-in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px;max-width:var(--max);margin:0 auto;padding-inline:var(--gut)}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;transform-origin:left center;transition:transform 600ms var(--ease)}
+.hd.on .logo{transform:scale(.9)}
+.logo b{font:400 28px/1 var(--f-head);letter-spacing:.01em}
+.logo span{font-size:17px;color:var(--accent)}
+.nav{display:none;gap:36px}
+.nav a{position:relative;font:400 12px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--muted);transition:color var(--t-fast) var(--ease)}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:1px;background:var(--accent);transform:scaleX(0);transition:transform 500ms var(--ease)}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{transform:scaleX(1)}
+.hd .btn{min-height:42px;padding:0 18px;font-size:11px}
+@media(min-width:960px){.nav{display:flex}}
 
-/* BOARD — split flap */
-.board{background:var(--night);color:var(--night-ink);padding:56px 0 52px}
-.board .wrap{display:grid;gap:22px}
-.bhead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-.bhead .eyebrow{color:#e3a35a}
-.bhead p{font-size:14px;color:rgba(244,236,224,.72)}
-.tiles{display:grid;grid-template-columns:repeat(14,1fr);gap:clamp(3px,.5vw,8px);perspective:600px}
-.tile{position:relative;aspect-ratio:3/4;border-radius:var(--r-s);background:#2c2018;box-shadow:inset 0 -1px 0 rgba(0,0,0,.5);overflow:hidden}
-.tile::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55)}
-.tile span{position:absolute;inset:0;display:grid;place-items:center;font:600 clamp(14px,3.2vw,46px)/1 var(--f-body);color:#f4ece0;transform-origin:50% 50%;backface-visibility:hidden}
-.tile span.flip{animation:flip 520ms var(--ease) both}
-@keyframes flip{0%{transform:rotateX(-90deg);opacity:.2}100%{transform:none;opacity:1}}
-.bfoot{display:flex;gap:8px;flex-wrap:wrap}
-.bfoot button{font:500 13px/1 var(--f-body);color:var(--night-ink);background:transparent;border:1px solid rgba(244,236,224,.25);border-radius:999px;padding:9px 13px;cursor:pointer;transition:background var(--t-fast) var(--ease)}
-.bfoot button[aria-pressed=true]{background:rgba(244,236,224,.14)}
+/* HERO — first light */
+.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end;background:radial-gradient(120% 80% at 50% 40%,#3a2414,#0f0b08 70%)}
+.hero-media{position:absolute;inset:0;animation:heroIn 2600ms var(--ease) both}
+.hero-media img{position:absolute;inset:-6% 0 0 0;width:100%;height:106%;object-fit:cover;object-position:50% 50%;will-change:transform}
+.night{position:absolute;left:50%;top:40%;width:300vmax;height:300vmax;margin:-150vmax 0 0 -150vmax;background:radial-gradient(circle closest-side,rgba(15,11,8,0) 0 14%,rgba(15,11,8,.5) 26%,rgba(15,11,8,.86) 40%,#0f0b08 52%);transform:translateY(34vmax) scale(.28);animation:rise 2800ms var(--ease) 150ms forwards;pointer-events:none;will-change:transform}
+.sun{position:absolute;left:50%;top:40%;width:70vmax;height:70vmax;margin:-35vmax 0 0 -35vmax;border-radius:50%;background:radial-gradient(circle,rgba(233,162,59,.5),rgba(233,162,59,.16) 38%,rgba(233,162,59,0) 66%);opacity:0;transform:translateY(40vmax) scale(.6);animation:sun 3000ms var(--ease) 150ms forwards;pointer-events:none}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,11,8,.55) 0%,rgba(15,11,8,0) 26%,rgba(15,11,8,0) 38%,rgba(15,11,8,.7) 66%,rgba(15,11,8,.94) 100%);pointer-events:none}
+.hero-in{position:relative;z-index:2;width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gut) clamp(112px,14vh,140px);will-change:opacity,transform}
+.hero h1{display:block}
+.wm{display:flex;justify-content:flex-start;font:300 var(--wm)/.86 var(--f-head);letter-spacing:-.035em;margin:14px 0 6px -.04em;white-space:nowrap}
+.wm .l{display:inline-block;opacity:0;transform:translateY(.32em);animation:up 1400ms var(--ease-out) forwards;animation-delay:calc(1100ms + var(--i)*70ms)}
+.wm .l>span{display:inline-block;will-change:transform}
+.wm .l.it{font-style:italic;color:var(--accent)}
+.hl{display:block;font:400 clamp(28px,3.6vw,48px)/1.08 var(--f-head);font-style:italic;max-width:18ch}
+.hr{display:block;width:min(220px,40vw);height:1px;background:var(--accent);margin:22px 0;transform:scaleX(0);transform-origin:left;animation:draw 1600ms var(--ease) 1900ms forwards}
+.lede{max-width:44ch;color:#e5dac8}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font:400 13px/1 var(--f-body);letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(15,11,8,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.chip i{font-style:normal;color:var(--accent);letter-spacing:.1em}
+.ln{opacity:0;transform:translateY(24px);animation:up 1200ms var(--ease-out) forwards;animation-delay:calc(1500ms + var(--d,0)*var(--stagger))}
+.cue{position:absolute;z-index:2;right:var(--gut);bottom:36px;display:none;align-items:center;gap:14px;font:400 11px/1 var(--f-body);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.cue::after{content:"";width:1px;height:56px;background:linear-gradient(var(--accent),transparent);transform-origin:top;animation:cue 2400ms var(--ease) infinite}
+@media(max-width:639px){.hero .acts .btn-o{display:none}}
+@media(min-width:960px){.cue{display:flex}.hero-in{display:grid;grid-template-columns:7fr 5fr;column-gap:48px;align-items:end}.hero-in>.eyebrow,.hero h1{grid-column:1/-1}.lede-wrap{grid-column:1}.side{grid-column:2;justify-self:end;text-align:right}.side .acts{justify-content:flex-end}}
+@keyframes heroIn{from{transform:scale(1.1)}to{transform:none}}
+@keyframes rise{to{transform:translateY(0) scale(1.9)}}
+@keyframes sun{60%{opacity:1}to{opacity:.55;transform:translateY(-6vmax) scale(1.15)}}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes draw{to{transform:scaleX(1)}}
+@keyframes cue{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 
-/* reveal */
-.rv{opacity:0;transform:translateY(32px);transition:opacity var(--t-base) var(--ease),transform var(--t-base) var(--ease)}
+/* Reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity var(--t-base) var(--ease-out),transform var(--t-base) var(--ease-out);transition-delay:calc(var(--d,0)*var(--stagger))}
 .rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:90ms}.rv.d2{transition-delay:180ms}.rv.d3{transition-delay:270ms}
+.hair{display:block;height:1px;background:var(--accent);transform:scaleX(0);transition:transform var(--t-slow) var(--ease)}
+.in .hair,.hair.in{transform:scaleX(1)}
 
-/* SPOTLIGHT */
-.spot{background:var(--night);color:var(--night-ink);padding:var(--pad) 0;text-align:center}
-.spot .eyebrow{color:#e3a35a}
-.spot h2{margin:16px auto 14px;max-width:16ch}
-.spot .lead{max-width:44ch;margin:0 auto;color:rgba(244,236,224,.78)}
-.stage{position:relative;margin:48px auto 0;max-width:1080px;aspect-ratio:16/10;border-radius:var(--r-l);overflow:hidden;touch-action:pan-y;cursor:none}
-.stage img{width:100%;height:100%;object-fit:cover}
-.dark{position:absolute;left:-100%;top:-100%;width:300%;height:300%;pointer-events:none;will-change:transform;
-  background:radial-gradient(circle at 50% 50%,rgba(255,214,160,.10) 0,rgba(28,19,13,0) 9%,rgba(28,19,13,.5) 13%,rgba(28,19,13,.95) 19%)}
-.stage .cap{position:absolute;left:18px;bottom:16px;font:600 12px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:rgba(244,236,224,.85)}
-.hint{margin-top:18px;font-size:14px;color:rgba(244,236,224,.6)}
-@media(max-width:639px){.stage{aspect-ratio:4/5}.dark{background:radial-gradient(circle at 50% 50%,rgba(255,214,160,.10) 0,rgba(28,19,13,0) 14%,rgba(28,19,13,.5) 20%,rgba(28,19,13,.95) 29%)}}
+/* PRESS — centred monument */
+.press{padding:var(--pad) 0;text-align:center;background:linear-gradient(180deg,#0f0b08,#140e09)}
+.press .eyebrow{display:inline-flex;align-items:center;gap:14px}
+.press h2{font-size:var(--h2);line-height:1.08;max-width:20ch;margin:26px auto 0}
+.press h2 em{color:var(--accent)}
+.press .hair{width:120px;margin:40px auto 0}
+.stats{display:grid;grid-template-columns:1fr 1fr;max-width:1040px;margin:64px auto 0;border-top:1px solid var(--line)}
+.stat{padding:30px 12px;border-bottom:1px solid var(--line)}
+.stat:nth-child(odd){border-right:1px solid var(--line)}
+.stat b{display:block;font:300 clamp(46px,6vw,80px)/1 var(--f-head);font-variant-numeric:lining-nums tabular-nums}
+.stat small{display:block;margin-top:10px;font:400 11px/1.5 var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+@media(min-width:960px){.stats{grid-template-columns:repeat(4,1fr)}.stat{border-right:1px solid var(--line);border-bottom:0}.stat:last-child{border-right:0}}
 
-/* SLICES — the list */
-.list{padding:var(--pad) 0}
-.list .wrap{display:grid;gap:48px;align-items:center}
-.slices{position:relative;display:flex;aspect-ratio:4/5;border-radius:var(--r-l);overflow:hidden;background:var(--surface)}
-.sl{position:relative;flex:1;background:linear-gradient(135deg,#c98a5b,#7a3f22);overflow:hidden;transform:translateY(105%);transition:transform 1000ms var(--ease)}
-.sl:nth-child(even){transform:translateY(-105%)}
-.slices.in .sl{transform:none}
-.sl img{position:absolute;top:0;height:100%;max-width:none;object-fit:cover}
-.sl::after{content:"";position:absolute;inset:0;background:#000;opacity:.18;transition:opacity 400ms var(--ease)}
-.sl:hover::after{opacity:0}
-.sl:hover{transform:translateY(-10px)}
-.slices.in .sl:hover{transform:translateY(-10px);transition-duration:400ms;transition-delay:0s!important}
-.listtxt h2{margin:14px 0 20px}
-.listtxt p{max-width:44ch;color:var(--muted);margin-bottom:16px}
-.nyt{display:flex;gap:18px;align-items:center;margin:28px 0 30px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.nyt b{font:400 clamp(56px,8vw,96px)/.8 var(--f-head);color:var(--accent)}
-.nyt span{font-weight:500;line-height:1.4}
-@media(min-width:960px){.list .wrap{grid-template-columns:5fr 6fr;gap:96px}.slices{aspect-ratio:4/5}}
+/* TABLE — the wow (pinned) */
+.tbl{position:relative;height:340vh;background:#120d09}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(70% 60% at var(--cx,50%) 44%,#2b1b10,#120d09 72%)}
+.board{position:absolute;left:var(--cx,50%);top:var(--cy,44%);width:0;height:0}
+.disc{position:absolute;left:calc(var(--S)*-.45);top:calc(var(--S)*-.45);width:calc(var(--S)*.9);height:calc(var(--S)*.9);border-radius:50%;background:radial-gradient(circle at 40% 35%,#3d2717,#24170e 70%);box-shadow:inset 0 0 0 1px rgba(233,162,59,.28),inset 0 0 0 calc(var(--S)*.022) #1a110a,inset 0 0 0 calc(var(--S)*.024 + 1px) rgba(233,162,59,.18);will-change:transform}
+.ring{position:absolute;left:calc(var(--S)*-.49);top:calc(var(--S)*-.49);width:calc(var(--S)*.98);height:calc(var(--S)*.98);will-change:transform}
+.ring text{fill:rgba(233,162,59,.75);font:500 5.8px var(--f-body);letter-spacing:.24em}
+.plate{position:absolute;left:calc(var(--P)*-.5);top:calc(var(--P)*-.5);width:var(--P);height:var(--P);border-radius:50%;padding:calc(var(--P)*.06);background:radial-gradient(circle,#f6efe3 60%,#e3d6c1);box-shadow:0 18px 40px rgba(0,0,0,.45);will-change:transform}
+.plate img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:linear-gradient(135deg,#6b4423,#2a1a0f)}
+.mid{position:absolute;left:var(--cx,50%);top:var(--cy,44%);transform:translate(-50%,-50%);text-align:center;pointer-events:none}
+.mid-in{opacity:0;transform:scale(.88);transition:opacity 1000ms var(--ease),transform 1200ms var(--ease-out)}
+.mid.on .mid-in{opacity:1;transform:none}
+.mid b{display:block;font:400 italic calc(var(--S)*.1)/1 var(--f-head);color:var(--ink)}
+.mid span{display:block;margin-top:6px;font-size:calc(var(--S)*.05);color:var(--accent)}
+.caps{position:absolute;left:var(--gut);right:var(--gut);bottom:calc(92px + env(safe-area-inset-bottom));min-height:150px}
+.cap{position:absolute;left:0;right:0;bottom:0;opacity:0;transform:translateY(20px);transition:opacity 900ms var(--ease),transform 900ms var(--ease)}
+.cap.on{opacity:1;transform:none}
+.cap h2,.cap p.big{font:300 clamp(28px,4.4vw,54px)/1.08 var(--f-head);max-width:16ch}
+.cap p.sub{margin-top:12px;color:var(--muted);max-width:40ch;font-size:15px}
+.cap .eyebrow{margin-bottom:14px}
+.steps{position:absolute;left:var(--gut);top:96px;display:flex;gap:8px}
+.steps i{display:block;width:34px;height:2px;background:var(--line);overflow:hidden}
+.steps i::after{content:"";display:block;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 700ms var(--ease)}
+.steps i.on::after{transform:scaleX(1)}
+@media(min-width:960px){.tbl{--cx:64%;--cy:50%}.caps{right:auto;width:36%;left:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));top:50%;bottom:auto;transform:translateY(-50%);min-height:260px}.cap{bottom:auto;top:0}.steps{left:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));top:auto;bottom:64px}}
 
-/* SWIPE — two-tone band */
-.swipe{position:relative;padding:var(--pad) 0;background:linear-gradient(180deg,var(--bg) 0 38%,var(--surface) 38%)}
-.swipe .wrap{display:grid;gap:40px}
-.swhead{display:grid;gap:14px;max-width:640px}
-.swhead p{color:var(--muted)}
-.deckwrap{display:grid;gap:22px;justify-items:center}
-.deck{position:relative;width:min(100%,380px);aspect-ratio:3/4;touch-action:pan-y}
-.card{position:absolute;inset:0;border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);user-select:none;-webkit-user-select:none;cursor:grab;will-change:transform;transition:transform 500ms var(--pop),opacity 500ms var(--ease)}
-.card.drag{transition:none;cursor:grabbing}
-.card:nth-last-child(2){transform:translateY(14px) scale(.96)}
-.card:nth-last-child(3){transform:translateY(28px) scale(.92)}
-.card:nth-last-child(n+4){transform:translateY(28px) scale(.92);opacity:0}
-.card .num{font:600 13px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;opacity:.8}
-.card h3{font-size:clamp(36px,4.4vw,50px)}
-.card p{font-size:16px;line-height:1.5;opacity:.88}
-.c1{background:var(--accent);color:var(--accent-ink)}
-.c2{background:var(--night);color:var(--night-ink)}
-.cs{background:var(--bg);color:var(--muted);border:2px dashed rgba(95,74,59,.4);box-shadow:none}
-.cs h3{color:var(--muted)}
-.stamp{position:absolute;top:26px;right:22px;font:600 13px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border:2px solid currentColor;border-radius:6px;opacity:0;transform:rotate(8deg)}
-.stamp.no{right:auto;left:22px;transform:rotate(-8deg)}
-.deckbtns{display:flex;gap:14px}
-.round{width:60px;height:60px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;font:600 22px/1 var(--f-body);color:var(--ink);cursor:pointer;transition:transform var(--t-fast) var(--pop)}
-.round:hover{transform:scale(1.08)}.round:active{transform:scale(.94)}
-.round.yes{background:var(--accent);color:var(--accent-ink);border-color:transparent}
-.picks{width:min(100%,420px);background:var(--bg);border-radius:22px;padding:28px;box-shadow:var(--shadow);display:none}
-.picks.show{display:block;animation:up 600ms var(--ease) both}
-@keyframes up{from{opacity:0;transform:translateY(24px)}}
-.picks ol{margin:14px 0 22px 20px}
-.picks li{margin:4px 0}
-@media(min-width:960px){.swipe .wrap{grid-template-columns:1fr 1fr;align-items:center}.swipe{background:linear-gradient(90deg,var(--bg) 0 50%,var(--surface) 50%)}}
+/* DISH — asymmetric split + arch */
+.dish{position:relative;padding:var(--pad) 0;background:var(--surface);overflow:hidden}
+.ghost{position:absolute;left:0;top:50%;margin-top:-.5em;font:400 clamp(160px,30vw,460px)/1 var(--f-head);font-style:italic;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(233,162,59,.16);pointer-events:none;will-change:transform}
+.dish-g{position:relative;display:grid;gap:56px;align-items:center}
+.dish h2{font-size:var(--h2);line-height:1.05;margin-top:18px}
+.dish p.t{margin-top:22px;max-width:46ch;color:#e3d8c6}
+.orders{list-style:none;margin:34px 0 36px;padding:0;border-top:1px solid var(--line)}
+.orders li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.orders b{font:400 clamp(22px,2.2vw,28px)/1.2 var(--f-head)}
+.orders small{font-size:13px;color:var(--muted);text-align:right;max-width:22ch;line-height:1.4}
+.arch{position:relative;justify-self:center;width:min(100%,460px);aspect-ratio:4/5.4;border-radius:999px 999px var(--r-l) var(--r-l);overflow:hidden;background:linear-gradient(160deg,#6b4423,#24170e);transform:translateY(70px);opacity:0;transition:transform 1400ms var(--ease-out),opacity 1000ms var(--ease)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.18);transition:transform 2200ms var(--ease-out)}
+.arch.in{transform:none;opacity:1}.arch.in img{transform:none}
+.arch::after{content:"";position:absolute;inset:12px;border:1px solid rgba(243,234,219,.35);border-radius:999px 999px 0 0;pointer-events:none}
+.tag{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);padding:8px 14px;background:rgba(15,11,8,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;font:400 11px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+@media(min-width:960px){.dish-g{grid-template-columns:7fr 5fr;gap:96px}}
 
-/* MORNING — zig-zag timeline */
-.morning{padding:var(--pad) 0;background:var(--bg)}
-.mhead{max-width:640px;margin-bottom:56px}
-.mhead h2{margin-top:14px}
-.tl{position:relative;display:grid;gap:56px}
-.rail{position:absolute;left:19px;top:0;bottom:0;width:2px;background:var(--line);overflow:hidden}
-.rail i{position:absolute;inset:0;background:var(--accent);transform-origin:top;transform:scaleY(0);will-change:transform}
-.step{position:relative;display:grid;gap:18px;padding-left:56px}
-.dot{position:absolute;left:10px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
-.step .n{font:600 13px/1 var(--f-body);letter-spacing:.14em;color:var(--accent)}
-.step h3{font-size:clamp(28px,3.2vw,40px);margin:8px 0 8px}
-.step p{color:var(--muted);max-width:40ch}
-.pol{background:#fffaf2;padding:10px 10px 40px;border-radius:var(--r-s);box-shadow:var(--shadow);transform:rotate(var(--rot,-2deg))}
-.pol .ph{aspect-ratio:4/3;overflow:hidden}
-.pol img{width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path 1000ms var(--ease)}
-.step.in .pol img{clip-path:inset(0)}
-.pol.cta{background:var(--accent);color:var(--accent-ink);padding:28px;display:grid;gap:18px;align-content:center;min-height:220px}
-.pol.cta b{font:400 clamp(28px,3vw,38px)/1.05 var(--f-head)}
-.pol.cta .btn{background:var(--accent-ink);color:var(--accent);justify-self:start}
-@media(min-width:960px){
-  .rail{left:50%;margin-left:-1px}
-  .step{grid-template-columns:1fr 1fr;gap:96px;padding-left:0;align-items:center}
-  .dot{left:50%;margin-left:-10px;top:50%;margin-top:-10px}
-  .step:nth-child(odd) .txt{order:2}
-  .step:nth-child(even) .txt{text-align:right;justify-self:end}
-  .step:nth-child(even) .txt p{margin-left:auto}
-}
+/* DAWN — horizon band */
+.dawn{position:relative;height:clamp(420px,70vh,640px);overflow:hidden;background:linear-gradient(180deg,var(--surface) 0%,#3b2314 38%,#a8642a 68%,#e9b46a 84%,var(--day) 100%);display:flex;align-items:flex-start;justify-content:center;text-align:center}
+.dawn .orb{position:absolute;left:50%;top:58%;width:min(70vw,520px);aspect-ratio:1;margin-left:min(-35vw,-260px);border-radius:50%;background:radial-gradient(circle,#ffd59a 0 36%,rgba(233,162,59,.85) 52%,rgba(233,162,59,0) 70%);will-change:transform}
+.dawn .wrap{position:relative;z-index:1;padding-top:clamp(56px,9vh,96px)}
+.dawn p.big{font:300 clamp(34px,5.6vw,72px)/1.05 var(--f-head);max-width:15ch;margin:16px auto 0}
+.dawn p.big em{color:var(--accent)}
 
-/* BRANCHES — bento */
-.branches{padding:var(--pad) 0;background:var(--surface)}
-.brhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.brhead h2{margin-top:14px;max-width:12ch}
-.brhead p{max-width:38ch;color:var(--muted)}
-.bento{display:grid;gap:14px}
-.tileb{position:relative;border-radius:var(--r-l);overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:260px;transition:transform 400ms var(--ease)}
-.tileb:hover{transform:translateY(-4px)}
-.tileb h3{font-size:clamp(30px,3.4vw,44px)}
-.tileb address{font-style:normal;line-height:1.5}
-.links{display:flex;flex-wrap:wrap;gap:8px 18px}
-.links a{font-weight:600;font-size:15px;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding:6px 0}
-.big{color:#fff8ef;min-height:440px}
-.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 700ms var(--ease);z-index:-2}
-.big:hover img{transform:scale(1.05)}
-.big::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,19,13,.15),rgba(28,19,13,.78));z-index:-1}
-.big{isolation:isolate}
-.gc{background:var(--night);color:var(--night-ink)}
-.rate{background:var(--bg)}
-.rate b{font:400 clamp(64px,8vw,104px)/.85 var(--f-head);color:var(--accent)}
-.ig{background:var(--accent);color:var(--accent-ink)}
-.pill{display:inline-block;font:600 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;opacity:.85}
-@media(min-width:760px){.bento{grid-template-columns:repeat(2,1fr)}.big{grid-column:1/-1}}
-@media(min-width:1100px){.bento{grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto}.big{grid-column:1;grid-row:1/3;min-height:560px}.gc{grid-column:2/4}}
+/* ORDER — two-tone band, ticket */
+.day{background:var(--day);color:var(--day-ink)}
+.day .eyebrow{color:#9a5a12}
+.order{position:relative;padding:var(--pad) 0 calc(var(--pad)*.6);background:linear-gradient(180deg,var(--day) 0 72%,var(--day-2) 72% 100%)}
+.order-g{display:grid;gap:56px;align-items:start}
+.order h2{font-size:var(--h2);line-height:1.04;margin-top:18px}
+.order p.t{margin-top:20px;max-width:44ch;color:var(--day-muted)}
+.seg{display:inline-flex;margin-top:32px;padding:4px;border:1px solid var(--day-line);border-radius:999px;position:relative;background:var(--day)}
+.seg button{position:relative;z-index:1;appearance:none;border:0;background:none;padding:12px 18px;min-height:44px;font:500 11px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--day-muted);cursor:pointer;transition:color 500ms var(--ease)}
+.seg button[aria-pressed=true]{color:var(--day)}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;border-radius:999px;background:var(--day-ink);transition:transform 700ms var(--ease),width 0s;will-change:transform}
+.order .acts{margin-top:28px}
+.order .btn-p{background:var(--day-ink);color:var(--day)}
+.order .btn-p::before{background:#5a3a22}
+.printer{position:relative;justify-self:center;width:min(100%,380px)}
+.slot{height:18px;border-radius:9px;background:#1b120b;box-shadow:inset 0 3px 6px rgba(0,0,0,.6);position:relative;z-index:2}
+.paper{overflow:hidden;margin:-9px 16px 0;padding-top:9px}
+.ticket{position:relative;background:#fffaf1;color:#2a1c12;padding:30px 26px 40px;font:400 13px/1.55 var(--f-body);letter-spacing:.04em;box-shadow:0 30px 60px rgba(60,35,15,.18);transform:translateY(-102%);transition:transform 1500ms var(--ease);-webkit-mask:radial-gradient(circle 8px at 8px 100%,transparent 98%,#000) 0 0/16px 100% repeat-x;mask:radial-gradient(circle 8px at 8px 100%,transparent 98%,#000) 0 0/16px 100% repeat-x}
+.ticket.out{transform:none}
+.ticket .tt{display:flex;justify-content:space-between;align-items:baseline;font:500 22px/1 var(--f-head);letter-spacing:0}
+.ticket .tt span{font-size:20px}
+.ticket .k{margin-top:4px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#7a604b}
+.ticket hr{border:0;border-top:1px dashed rgba(42,28,18,.35);margin:16px 0}
+.ticket .row{display:flex;justify-content:space-between;gap:12px}
+.ticket .sample{color:#8a7461;font-style:italic}
+.ticket .note{margin-top:14px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#8a7461}
+.ticket .ready{margin-top:18px;text-align:center;font:500 12px/1 var(--f-body);letter-spacing:.3em;text-transform:uppercase}
+@media(min-width:960px){.order-g{grid-template-columns:6fr 5fr;gap:96px;align-items:center}}
 
-/* final */
-.final{background:var(--accent);color:var(--accent-ink);padding:clamp(72px,9vw,120px) 0;overflow:hidden}
-.final .wrap{display:grid;gap:28px;justify-items:start}
-.final h2{font-size:clamp(44px,8vw,112px);max-width:10ch}
-.final .btn{background:var(--accent-ink);color:var(--accent)}
-.final .btn.btn-g{color:var(--accent-ink);background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
-.final .acts{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-footer{background:var(--night);color:var(--night-ink);padding:64px 0 120px}
-footer .wrap{display:grid;gap:32px}
-.fw{font:400 clamp(64px,16vw,220px)/.8 var(--f-head);letter-spacing:-.01em;color:#3a2a1f}
-.fcols{display:grid;gap:24px;font-size:15px;color:rgba(244,236,224,.8)}
-.fcols b{display:block;color:var(--night-ink);margin-bottom:6px}
-.credit{font-size:13px;color:rgba(244,236,224,.6);border-top:1px solid rgba(244,236,224,.14);padding-top:22px}
-.credit a{color:rgba(244,236,224,.85)}
-@media(min-width:760px){.fcols{grid-template-columns:repeat(3,1fr)}footer{padding-bottom:64px}}
+/* VISIT — bento */
+.visit{padding:var(--pad) 0;background:var(--day-2)}
+.visit h2{font-size:var(--h2);line-height:1.05;margin-top:18px;max-width:17ch}
+.bento{display:grid;gap:14px;margin-top:56px}
+.tile{position:relative;border-radius:var(--r-l);background:var(--day);border:1px solid var(--day-line);padding:28px;overflow:hidden;transition:transform 600ms var(--ease-out)}
+.tile:hover{transform:translateY(-4px)}
+.tile h3{font:400 clamp(26px,2.6vw,34px)/1.1 var(--f-head)}
+.tile p{color:var(--day-muted);margin-top:8px}
+.tile .links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px}
+.tl{position:relative;font:500 11px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:8px 0}
+.tl::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(.3);transform-origin:left;transition:transform 500ms var(--ease)}
+.tl:hover::after{transform:scaleX(1)}
+.map{position:relative;height:200px;margin:-28px -28px 24px;background:#efe4d2;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:58%;top:52%;width:14px;height:14px;margin:-7px;border-radius:50%;background:#9a5a12}
+.pin::before{content:"";position:absolute;inset:0;border-radius:50%;background:#9a5a12;animation:pulse 2400ms var(--ease-out) infinite;animation-play-state:paused}
+.map.play .pin::before{animation-play-state:running}
+.pin b{position:absolute;left:22px;top:-6px;white-space:nowrap;font:500 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:var(--day-ink);color:var(--day);padding:7px 10px;border-radius:2px}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.6);opacity:0}}
+.rate{background:var(--day-ink);color:var(--day);border-color:transparent}
+.rate .num{font:300 clamp(72px,8vw,112px)/.9 var(--f-head)}
+.rate .stars{color:var(--accent);letter-spacing:.2em;margin-top:10px}
+.rate p{color:#d9cbb6}
+.ig{min-height:260px;color:var(--ink);border:0;display:flex;align-items:flex-end;background:#2a1a0f}
+.ig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1200ms var(--ease-out)}
+.ig::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,11,8,.05),rgba(15,11,8,.78))}
+.ig:hover img{transform:scale(1.05)}
+.ig .c{position:relative;z-index:2}
+.ig p{color:#e9dfcf}
+@media(min-width:640px){.bento{grid-template-columns:1fr 1fr}.t-a{grid-column:1/-1}}
+@media(min-width:960px){.bento{grid-template-columns:5fr 4fr 3fr;grid-template-rows:auto auto}.t-a{grid-column:1;grid-row:1/3}.t-b{grid-column:2}.t-c{grid-column:3}.t-d{grid-column:2/4}.map{height:300px}}
 
-/* mobile bar */
-.mbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:6px;padding:6px;border-radius:999px;background:rgba(42,28,19,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(140%);transition:transform 500ms var(--ease)}
+/* LAST — closing band */
+.last{position:relative;padding:var(--pad) 0;text-align:center;background:radial-gradient(60% 70% at 50% 100%,rgba(233,162,59,.28),rgba(233,162,59,0) 70%),var(--bg);overflow:hidden}
+.last h2{font-size:clamp(44px,7vw,104px);line-height:1;max-width:12ch;margin:22px auto 0}
+.last h2 em{color:var(--accent)}
+.last p{margin:22px auto 0;max-width:40ch;color:var(--muted)}
+.last .acts{justify-content:center;margin-top:36px}
+
+/* Footer */
+.ft{background:var(--bg);border-top:1px solid var(--line);padding:72px 0 calc(110px + env(safe-area-inset-bottom));color:var(--muted);font-size:15px}
+.ft-g{display:grid;gap:32px}
+.ft h3{font:500 11px/1 var(--f-body);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.ft a{text-decoration:none}.ft a:hover{color:var(--ink)}
+.big-wm{font:300 clamp(80px,22vw,330px)/.8 var(--f-head);letter-spacing:-.04em;color:var(--ink);margin:64px 0 28px;white-space:nowrap}
+.big-wm em{color:var(--accent)}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:22px;font-size:13px}
+@media(min-width:640px){.ft-g{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.ft{padding-bottom:48px}}
+
+/* Mobile action bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:6px;padding:6px;border-radius:999px;background:rgba(20,14,9,.78);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid var(--line);transform:translateY(140%);transition:transform 800ms var(--ease)}
 .mbar.on{transform:none}
-.mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;color:var(--bg);text-decoration:none;font:600 14px/1 var(--f-body)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;font:500 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .mbar a.p{background:var(--accent);color:var(--accent-ink)}
 .mbar svg{width:16px;height:16px}
 @media(min-width:960px){.mbar{display:none}}
-.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:70}
 
+/* Reduced motion */
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .hero{height:auto}.stick{position:relative}
-  .rv,.sl,.sl:nth-child(even){opacity:1;transform:none}
-  .pol img{clip-path:none}
-  .dark{display:none}.stage{cursor:auto}
-  .rail i{transform:none}
+  *,*::before,*::after{animation-duration:1ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:1ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+  .tbl{height:auto}.stage{position:relative;height:auto;min-height:100vh;padding:120px 0 360px}
+  .cap{position:relative;opacity:1;transform:none;margin-top:28px}.caps{position:relative;left:auto;right:auto;bottom:auto;top:auto;transform:none;width:auto;padding:0 var(--gut)}
+  .steps{display:none}.mid .mid-in{opacity:1;transform:none}
+  .pin::before{display:none}
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="prog" aria-hidden="true"></div>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="AlTayeb, home"><b>AlTayeb</b><span lang="ar">الطيب</span></a>
-    <ul>
-      <li><a href="#menu">Menu</a></li>
-      <li><a href="#story">The list</a></li>
-      <li><a href="#morning">A morning here</a></li>
-      <li><a href="#branches">Branches</a></li>
-    </ul>
-    <a class="btn btn-p" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a>
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="AlTayeb, back to top"><b>AlTayeb</b><span lang="ar">الطيب</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#dish">The fatteh</a>
+      <a href="#order">Order ahead</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-p" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar" aria-hidden="true">→</span></a>
   </div>
 </header>
 
-<main id="top">
-<!-- 1 · HERO: zoom through the word -->
-<section class="hero" id="hero" aria-label="AlTayeb">
-  <div class="stick">
-    <img class="hp ph" src="img/1.jpg" alt="AlTayeb Restaurant in Dearborn, from the restaurant's Google listing" fetchpriority="high" width="1600" height="1067">
-    <div class="hshade"></div>
-    <svg class="mask" id="mask" viewBox="0 0 1000 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-      <defs>
-        <mask id="m" maskUnits="userSpaceOnUse" x="-6000" y="-6000" width="13000" height="13000">
-          <rect x="-6000" y="-6000" width="13000" height="13000" fill="#fff"/>
-          <text x="500" y="285" text-anchor="middle" font-size="262" fill="#000">TAYEB</text>
-        </mask>
-      </defs>
-      <rect x="-6000" y="-6000" width="13000" height="13000" fill="#f4ece0" mask="url(#m)"/>
-      <text id="meas" x="500" y="285" text-anchor="middle" font-size="262" fill="none">TAYEB</text>
-    </svg>
-    <div class="htop">
-      <div class="wrap">
-        <p class="eyebrow">Lebanese breakfast · Warren Ave, Dearborn</p>
-        <span class="chip"><i></i>4.6 on Google · 1,388 reviews</span>
+<main id="main">
+<!-- HERO: first light -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="hero-media"><img id="heroImg" src="img/1.jpg" alt="AlTayeb Restaurant on Warren Ave, Dearborn, from the restaurant's Google photos" width="1600" height="1067" fetchpriority="high"></div>
+  <div class="sun" aria-hidden="true"></div>
+  <div class="night" aria-hidden="true"></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-in" id="heroIn">
+    <p class="eyebrow ln" style="--d:0"><span lang="ar">الطيب</span> &nbsp;·&nbsp; Lebanese breakfast &nbsp;·&nbsp; Dearborn</p>
+    <h1 id="hero-h">
+      <span class="wm" id="wm" aria-hidden="true"><span class="l" style="--i:0"><span>A</span></span><span class="l" style="--i:1"><span>l</span></span><span class="l it" style="--i:2"><span>T</span></span><span class="l it" style="--i:3"><span>a</span></span><span class="l it" style="--i:4"><span>y</span></span><span class="l it" style="--i:5"><span>e</span></span><span class="l it" style="--i:6"><span>b</span></span></span>
+      <span class="sr">AlTayeb — </span>
+      <span class="hl ln" style="--d:1">Good mornings, the Lebanese way.</span>
+    </h1>
+    <div class="lede-wrap">
+      <span class="hr" aria-hidden="true"></span>
+      <p class="lede ln" style="--d:2">Fatteh, labneh and a table made for sharing, on Warren Ave and in Garden City. Named among The New York Times' 50 best restaurants in America.</p>
+    </div>
+    <div class="side">
+      <div class="acts ln" style="--d:3">
+        <a class="btn btn-p" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar" aria-hidden="true">→</span></a>
+        <a class="btn btn-o" href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <a class="chip ln" style="--d:4" href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener"><i>★ 4.6</i> on Google · 1,388 reviews</a>
+    </div>
+  </div>
+  <div class="cue" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- PRESS: centred monument -->
+<section class="press" aria-labelledby="press-h">
+  <div class="wrap">
+    <p class="eyebrow rv">As named by The New York Times</p>
+    <h2 id="press-h" class="rv" style="--d:1">Fifty restaurants in all of America. <em>One</em> of them is a breakfast table in Dearborn.</h2>
+    <span class="hair rv" aria-hidden="true"></span>
+    <div class="stats">
+      <div class="stat rv" style="--d:1"><b>Top <span data-count="50">50</span></b><small>The New York Times' restaurants in America</small></div>
+      <div class="stat rv" style="--d:2"><b data-count="4.6" data-dec="1">4.6</b><small>Rating on Google</small></div>
+      <div class="stat rv" style="--d:3"><b data-count="1388">1,388</b><small>Google reviews</small></div>
+      <div class="stat rv" style="--d:4"><b data-count="2">2</b><small>Kitchens · Dearborn &amp; Garden City</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- TABLE: the wow — plates arrive, Sahtein -->
+<section class="tbl" id="tbl" aria-labelledby="tbl-h">
+  <div class="stage" id="stage">
+    <div class="board" id="board" aria-hidden="true">
+      <div class="disc" id="disc"></div>
+      <svg class="ring" id="ring" viewBox="0 0 200 200"><defs><path id="rp" d="M100,100 m-90,0 a90,90 0 1,1 180,0 a90,90 0 1,1 -180,0"/></defs><text><textPath href="#rp" textLength="560" lengthAdjust="spacing">SAHTEIN · TO YOUR HEALTH · BREAKFAST AT ALTAYEB · WARREN AVE · DEARBORN, MICHIGAN ·</textPath></text></svg>
+      <div class="plate"><img src="img/2.jpg" alt="" loading="lazy" width="600" height="600"></div>
+      <div class="plate"><img src="img/3.jpg" alt="" loading="lazy" width="600" height="600"></div>
+      <div class="plate"><img src="img/4.jpg" alt="" loading="lazy" width="600" height="600"></div>
+      <div class="plate"><img src="img/5.jpg" alt="" loading="lazy" width="600" height="600"></div>
+    </div>
+    <div class="mid" id="mid"><div class="mid-in"><b>Sahtein</b><span lang="ar">صحتين</span></div></div>
+    <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    <div class="caps">
+      <div class="cap on"><p class="eyebrow">The Lebanese table</p><h2 id="tbl-h">Breakfast here is never one plate.</h2><p class="sub">Four photos from AlTayeb's tables, arriving the way breakfast does.</p></div>
+      <div class="cap"><p class="eyebrow">For the middle</p><p class="big">Everything lands in the middle, for everyone.</p><p class="sub">Tear the bread, pass the plates, order one more.</p></div>
+      <div class="cap"><p class="eyebrow">Then one word</p><p class="big">Sahtein. <em>To your health.</em></p><p class="sub">It's how the Lebanese say "enjoy" — and the last word you'll hear before the first bite.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISH: asymmetric split + arch -->
+<section class="dish" id="dish" aria-labelledby="dish-h">
+  <div class="ghost" id="ghost" aria-hidden="true">fatteh · fatteh ·</div>
+  <div class="wrap dish-g">
+    <div>
+      <p class="eyebrow rv">What regulars order</p>
+      <h2 id="dish-h" class="rv" style="--d:1">The dish everyone tells you to order.</h2>
+      <p class="t rv" style="--d:2">Read through 1,388 reviews and one word keeps coming back: fatteh. Order it once and you'll see why.</p>
+      <ul class="orders rv" style="--d:3">
+        <li><b>Fatteh with labneh</b><small>The one guests single out by name</small></li>
+        <li><b>Fatteh with chunk meat</b><small>With crisp pita chips, praised by the Detroit Metro Times</small></li>
+      </ul>
+      <a class="btn btn-p rv" style="--d:4" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order the fatteh ahead <span class="ar" aria-hidden="true">→</span></a>
+    </div>
+    <figure class="arch" id="arch" style="margin:0">
+      <img src="img/6.jpg" alt="Breakfast at AlTayeb, from the restaurant's Google photos" loading="lazy" width="800" height="1080">
+      <figcaption class="tag">From AlTayeb's tables</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- DAWN: horizon -->
+<section class="dawn" id="dawn" aria-label="Morning on Warren Ave">
+  <div class="orb" id="orb" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow rv">Weekend mornings</p>
+    <p class="big rv" style="--d:1">The sun's up. <em>So is the line.</em></p>
+  </div>
+</section>
+
+<!-- ORDER: two-tone band + ticket -->
+<section class="order day" id="order" aria-labelledby="order-h">
+  <div class="wrap order-g">
+    <div>
+      <p class="eyebrow rv">Skip the wait</p>
+      <h2 id="order-h" class="rv" style="--d:1">Order on the way. Sit down sooner.</h2>
+      <p class="t rv" style="--d:2">Busy mornings come with being loved — guests mention the waits in their reviews. Order online from either kitchen and pick it up when it's ready.</p>
+      <div class="seg rv" style="--d:3" role="group" aria-label="Choose a branch">
+        <span class="pill" id="pill" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-b="0">Dearborn</button>
+        <button type="button" aria-pressed="false" data-b="1">Garden City</button>
+      </div>
+      <div class="acts rv" style="--d:4">
+        <a class="btn btn-p" id="orderLink" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Start my order <span class="ar" aria-hidden="true">→</span></a>
+        <a class="btn btn-o" id="ddLink" href="https://www.doordash.com/store/altayeb-of-dearborn-1709879/" target="_blank" rel="noopener">Delivery on DoorDash</a>
       </div>
     </div>
-    <div class="hcopy">
-      <div class="wrap">
-        <h1><em>Tayeb</em> means good. Come taste why.</h1>
-        <div>
-          <p class="hsub">The Lebanese breakfast The New York Times named among the 50 best restaurants in the U.S. Fatteh, labneh and plates for the table.</p>
-          <div class="hacts" style="margin-top:18px">
-            <a class="btn btn-p" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a>
-            <a class="btn btn-g" href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener">Get directions</a>
-          </div>
+    <div class="printer rv" style="--d:2" aria-live="polite">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="paper">
+        <div class="ticket" id="ticket">
+          <div class="tt">AlTayeb <span lang="ar">الطيب</span></div>
+          <div class="k">Order ahead · pickup</div>
+          <hr>
+          <div class="row"><span id="tkBranch">Warren Ave kitchen</span><span>Pickup</span></div>
+          <div id="tkAddr" style="color:#7a604b">15010 W Warren Ave, Ste 111, Dearborn</div>
+          <hr>
+          <div class="row"><span>1 × Fatteh with labneh</span><span>✓</span></div>
+          <div class="row sample"><span>1 × Your next favourite</span><span>—</span></div>
+          <div class="row sample"><span>Prices from your live menu</span><span>$ —</span></div>
+          <p class="note">Sample order — your live menu goes here</p>
+          <hr>
+          <p class="ready">Ready when you are</p>
         </div>
       </div>
     </div>
-    <div class="hend" aria-hidden="true"><div class="wrap"><p>Breakfast, Dearborn style.</p><small>Scroll for the table ↓</small></div></div>
-    <span class="hcue" aria-hidden="true"></span>
   </div>
 </section>
 
-<!-- 2 · W9 split-flap board -->
-<section class="board" aria-label="AlTayeb in numbers">
+<!-- VISIT: bento -->
+<section class="visit day" id="visit" aria-labelledby="visit-h">
   <div class="wrap">
-    <div class="bhead"><p class="eyebrow">The AlTayeb board</p><p>Everything on it is true.</p></div>
-    <div class="tiles" id="tiles" role="img" aria-label="Rated 4.6 on Google, 1,388 reviews, New York Times best 50, Warren Ave Dearborn, Inkster Rd Garden City"></div>
-    <div class="bfoot" id="bfoot" aria-hidden="true"></div>
-  </div>
-</section>
-
-<!-- 3 · X5 spotlight (wow) -->
-<section class="spot" id="menu" aria-labelledby="spot-h">
-  <div class="wrap">
-    <p class="eyebrow rv">What guests come back for</p>
-    <h2 id="spot-h" class="rv d1">Ask anyone. They'll say the fatteh.</h2>
-    <p class="lead rv d2">Reviewers keep naming the fatteh with labneh as the plate to order. Bring your light to the table.</p>
-    <div class="stage rv d2" id="stage">
-      <img class="ph" loading="lazy" src="img/2.jpg" alt="A table at AlTayeb, from the restaurant's Google photos" width="1600" height="1000">
-      <div class="dark" id="dark"></div>
-      <span class="cap">At AlTayeb · Dearborn</span>
-    </div>
-    <p class="hint" id="hint">Move your cursor across the photo.</p>
-  </div>
-</section>
-
-<!-- 4 · Z3 sliced reveal: the list -->
-<section class="list" id="story" aria-labelledby="list-h">
-  <div class="wrap">
-    <div class="slices" id="slices" data-src="img/3.jpg" role="img" aria-label="Photo of AlTayeb, from the restaurant's Google photos"></div>
-    <div class="listtxt">
-      <p class="eyebrow rv">The list</p>
-      <h2 id="list-h" class="rv d1">A breakfast spot on America's best-50 list.</h2>
-      <div class="nyt rv d2"><b>50</b><span>The New York Times named AlTayeb one of the 50 best restaurants in the United States.</span></div>
-      <p class="rv d2">It started with a Lebanese breakfast on Warren Avenue. Now there's a second home on Inkster Road in Garden City.</p>
-      <p class="rv d3">1,388 Google reviews later, the verdict hasn't changed: 4.6 stars, and a wait on busy mornings.</p>
-      <a class="btn btn-p rv d3" style="margin-top:10px" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Skip the wait, order ahead <span class="ar">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- 5 · Z5 swipe the menu -->
-<section class="swipe" aria-labelledby="sw-h">
-  <div class="wrap">
-    <div class="swhead">
-      <p class="eyebrow rv">Swipe the menu</p>
-      <h2 id="sw-h" class="rv d1">Build your table, one plate at a time.</h2>
-      <p class="rv d2">Swipe right to keep a plate, left to pass. Your picks become your order.</p>
-      <p class="rv d3"><span class="tag">Sample content — your details go here</span> Two plates are real favourites; the rest wait for your menu.</p>
-    </div>
-    <div class="deckwrap">
-      <div class="deck" id="deck" aria-live="polite">
-        <article class="card cs" data-name="Your house drink"><span class="stamp">Keep</span><span class="stamp no">Pass</span><span class="num">05 · Sample</span><div><h3>Your house drink</h3><p>Short description · price. Your details go here.</p></div></article>
-        <article class="card cs" data-name="Your morning classic"><span class="stamp">Keep</span><span class="stamp no">Pass</span><span class="num">04 · Sample</span><div><h3>Your morning classic</h3><p>Short description · price. Your details go here.</p></div></article>
-        <article class="card cs" data-name="Your signature plate"><span class="stamp">Keep</span><span class="stamp no">Pass</span><span class="num">03 · Sample</span><div><h3>Your signature plate</h3><p>Short description · price. Your details go here.</p></div></article>
-        <article class="card c2" data-name="Fatteh with chunk meat"><span class="stamp">Keep</span><span class="stamp no">Pass</span><span class="num">02 · From the kitchen</span><div><h3>Fatteh with chunk meat</h3><p>Finished with crisp pita chips on top.</p></div></article>
-        <article class="card c1" data-name="Fatteh with labneh"><span class="stamp">Keep</span><span class="stamp no">Pass</span><span class="num">01 · Guest favourite</span><div><h3>Fatteh with labneh</h3><p>The plate reviewers name first, again and again.</p></div></article>
-      </div>
-      <div class="deckbtns" id="deckbtns">
-        <button class="round" id="no" aria-label="Pass on this plate">✕</button>
-        <button class="round yes" id="yes" aria-label="Keep this plate">♥</button>
-      </div>
-      <div class="picks" id="picks" aria-live="polite">
-        <p class="eyebrow">Your picks</p>
-        <ol id="pickl"></ol>
-        <a class="btn btn-p" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order these ahead <span class="ar">→</span></a>
-        <button class="btn btn-g" id="again" style="margin-left:8px;background-color:transparent;border:0;cursor:pointer">Start over</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 · E12A a morning with us -->
-<section class="morning" id="morning" aria-labelledby="mo-h">
-  <div class="wrap">
-    <div class="mhead"><p class="eyebrow rv">A morning at AlTayeb</p><h2 id="mo-h" class="rv d1">How the table fills up.</h2></div>
-    <div class="tl" id="tl">
-      <div class="rail" aria-hidden="true"><i id="railfill"></i></div>
-      <div class="step"><span class="dot"></span>
-        <div class="txt"><span class="n">01</span><h3>The door opens</h3><p>Warren Avenue wakes up, and the first tables fill with families and friends.</p></div>
-        <div class="pol" style="--rot:-2deg"><div class="ph"><img loading="lazy" src="img/4.jpg" alt="AlTayeb, from the restaurant's Google photos" width="1600" height="1200"></div></div>
-      </div>
-      <div class="step"><span class="dot"></span>
-        <div class="txt"><span class="n">02</span><h3>Plates for the table</h3><p>Lebanese breakfast is made for sharing. Order a few plates and pass them around.</p></div>
-        <div class="pol" style="--rot:2deg"><div class="ph"><img loading="lazy" src="img/5.jpg" alt="Food at AlTayeb, from the restaurant's Google photos" width="1600" height="1200"></div></div>
-      </div>
-      <div class="step"><span class="dot"></span>
-        <div class="txt"><span class="n">03</span><h3>The fatteh lands</h3><p>The dish reviewers mention most arrives, and the conversation stops for a minute.</p></div>
-        <div class="pol" style="--rot:-1.5deg"><div class="ph"><img loading="lazy" src="img/6.jpg" alt="A morning at AlTayeb, from the restaurant's Google photos" width="1600" height="1200"></div></div>
-      </div>
-      <div class="step"><span class="dot"></span>
-        <div class="txt"><span class="n">04</span><h3>The busy-morning wait</h3><p>Popular means a line on busy days. Order ahead and pick up when it's ready.</p></div>
-        <div class="pol cta" style="--rot:1.5deg"><b>Your breakfast, ready when you are.</b><a class="btn" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar">→</span></a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 7 · branches bento -->
-<section class="branches" id="branches" aria-labelledby="br-h">
-  <div class="wrap">
-    <div class="brhead">
-      <div><p class="eyebrow rv">Two doors</p><h2 id="br-h" class="rv d1">Same breakfast, two addresses.</h2></div>
-      <p class="rv d2">Pick your branch, order ahead, or come sit down. Check today's hours on Google before you go.</p>
-    </div>
+    <p class="eyebrow rv">Come by</p>
+    <h2 id="visit-h" class="rv" style="--d:1">Two kitchens, one good morning.</h2>
     <div class="bento">
-      <article class="tileb big rv">
-        <img loading="lazy" class="ph" src="img/7.jpg" alt="AlTayeb Dearborn, from the restaurant's Google photos" width="1600" height="1200">
-        <span class="pill">Dearborn</span>
-        <div>
-          <h3>Warren Avenue</h3>
-          <address>15010 W Warren Ave, Ste 111<br>Dearborn, MI 48126<br><a href="tel:+13136331752" style="text-decoration:none">+1 313-633-1752</a></address>
-          <div class="links" style="margin-top:18px">
-            <a href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead</a>
-            <a href="https://www.doordash.com/store/altayeb-of-dearborn-1709879/" target="_blank" rel="noopener">DoorDash</a>
-            <a href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener">Directions &amp; hours</a>
-          </div>
+      <article class="tile t-a rv" style="--d:1">
+        <div class="map" id="map" aria-hidden="true">
+          <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#d8c8b0" stroke-width="10"><path d="M-20 170 L620 150"/><path d="M180 -20 L200 320"/><path d="M430 -20 L420 320"/></g><g fill="none" stroke="#e2d5c0" stroke-width="5"><path d="M-20 70 L620 60"/><path d="M-20 250 L620 240"/><path d="M80 -20 L95 320"/><path d="M300 -20 L310 320"/><path d="M530 -20 L520 320"/></g><text x="30" y="150" fill="#8f7a64" font-family="Jost,sans-serif" font-size="12" letter-spacing="3">W WARREN AVE</text></svg>
+          <span class="pin"><b>AlTayeb</b></span>
+        </div>
+        <h3>Dearborn</h3>
+        <p>15010 W Warren Ave, Ste 111<br>Dearborn, MI 48126</p>
+        <div class="links">
+          <a class="tl" href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener">Get directions</a>
+          <a class="tl" href="tel:+13136331752">(313) 633-1752</a>
+          <a class="tl" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead</a>
         </div>
       </article>
-      <article class="tileb gc rv d1">
-        <span class="pill">Garden City</span>
-        <div>
-          <h3>Inkster Road</h3>
-          <address>873 Inkster Rd<br>Garden City, MI</address>
-          <div class="links" style="margin-top:18px">
-            <a href="https://www.toasttab.com/local/order/altayeb-restaurant-garden-city-873-inkster-road" target="_blank" rel="noopener">Order ahead</a>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=AlTayeb+Restaurant+873+Inkster+Rd+Garden+City+MI" target="_blank" rel="noopener">Directions &amp; hours</a>
-          </div>
+      <article class="tile t-b rv" style="--d:2">
+        <h3>Garden City</h3>
+        <p>873 Inkster Rd<br>Garden City, MI</p>
+        <div class="links">
+          <a class="tl" href="https://www.google.com/maps/search/?api=1&amp;query=AlTayeb+Restaurant+873+Inkster+Rd+Garden+City+MI" target="_blank" rel="noopener">Get directions</a>
+          <a class="tl" href="https://www.toasttab.com/local/order/altayeb-restaurant-garden-city-873-inkster-road" target="_blank" rel="noopener">Order ahead</a>
         </div>
       </article>
-      <article class="tileb rate rv d2">
-        <span class="pill">On Google</span>
-        <div><b>4.6</b><p style="margin-top:12px;color:var(--muted)">From 1,388 reviews of the Dearborn branch.</p></div>
-      </article>
-      <article class="tileb ig rv d3">
-        <span class="pill">Instagram</span>
-        <div><h3 style="font-size:clamp(24px,2vw,30px);overflow-wrap:anywhere">@altayeb_restaurant</h3><div class="links" style="margin-top:14px"><a href="https://www.instagram.com/altayeb_restaurant/" target="_blank" rel="noopener">Follow the mornings →</a></div></div>
-      </article>
+      <a class="tile t-c rate rv" style="--d:3;text-decoration:none" href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener">
+        <div class="num">4.6</div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>1,388 reviews on Google</p>
+      </a>
+      <a class="tile t-d ig rv" style="--d:4;text-decoration:none" href="https://www.instagram.com/altayeb_restaurant/" target="_blank" rel="noopener">
+        <img src="img/7.jpg" alt="A table at AlTayeb, from the restaurant's Google photos" loading="lazy" width="800" height="533">
+        <div class="c"><h3>@altayeb_restaurant</h3><p>Follow the mornings on Instagram →</p></div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- 8 · final action -->
-<section class="final" aria-labelledby="fi-h">
+<!-- LAST -->
+<section class="last" aria-labelledby="last-h">
   <div class="wrap">
-    <p class="eyebrow rv" style="color:var(--accent-ink)">See you this morning</p>
-    <h2 id="fi-h" class="rv d1">Skip the wait. Order ahead.</h2>
-    <div class="acts rv d2">
-      <a class="btn" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order from Dearborn <span class="ar">→</span></a>
-      <a class="btn btn-g" href="https://www.toasttab.com/local/order/altayeb-restaurant-garden-city-873-inkster-road" target="_blank" rel="noopener">Order from Garden City</a>
+    <p class="eyebrow rv">Tomorrow, then?</p>
+    <h2 id="last-h" class="rv" style="--d:1">See you <em>first thing</em> in the morning.</h2>
+    <p class="rv" style="--d:2">Order ahead from Warren Ave or Inkster Rd, or just call and ask what's good today.</p>
+    <div class="acts rv" style="--d:3">
+      <a class="btn btn-p" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead <span class="ar" aria-hidden="true">→</span></a>
+      <a class="btn btn-o" href="tel:+13136331752">Call (313) 633-1752</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
+<footer class="ft">
   <div class="wrap">
-    <div class="fw" aria-hidden="true">AlTayeb</div>
-    <div class="fcols">
-      <div><b>Dearborn</b>15010 W Warren Ave, Ste 111<br>Dearborn, MI 48126<br><a href="tel:+13136331752">+1 313-633-1752</a></div>
-      <div><b>Garden City</b>873 Inkster Rd<br>Garden City, MI</div>
-      <div><b>Follow</b><a href="https://www.instagram.com/altayeb_restaurant/" target="_blank" rel="noopener">Instagram</a><br><a href="https://facebook.com/altayerestaurant" target="_blank" rel="noopener">Facebook</a></div>
+    <div class="ft-g">
+      <div><h3>Dearborn</h3><p>15010 W Warren Ave, Ste 111<br>Dearborn, MI 48126<br><a href="tel:+13136331752">(313) 633-1752</a></p></div>
+      <div><h3>Garden City</h3><p>873 Inkster Rd<br>Garden City, MI</p></div>
+      <div><h3>Follow</h3><p><a href="https://www.instagram.com/altayeb_restaurant/" target="_blank" rel="noopener">Instagram · @altayeb_restaurant</a></p></div>
     </div>
-    <p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com/" target="_blank" rel="noopener">hadimoussawi.com</a></p>
+    <div class="big-wm" aria-hidden="true">Al<em>Tayeb</em></div>
+    <div class="credit"><span>© AlTayeb Restaurant · Lebanese breakfast in Dearborn</span><a href="https://hadimoussawi.com/" target="_blank" rel="noopener">Homepage concept by Hadi Moussawi · hadimoussawi.com</a></div>
   </div>
 </footer>
 
 <nav class="mbar" id="mbar" aria-label="Quick actions">
-  <a href="tel:+13136331752"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
-  <a class="p" href="https://toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead</a>
-  <a href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Directions</a>
+  <a href="tel:+13136331752"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+  <a class="p" href="https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c" target="_blank" rel="noopener">Order ahead</a>
+  <a href="https://www.google.com/maps/place/AlTayeb+Restaurant/@42.3439266,-83.1912316,17z/data=!3m1!4b1!4m6!3m5!1s0x883b35831606c993:0x62273df5b1f17417!8m2!3d42.3439266!4d-83.1912316!16s%2Fg%2F11j4_8gfhp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Map</a>
 </nav>
 
 <script>
 (function(){
-  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
-  var $=function(s){return document.querySelector(s)};
-  var nav=$('#nav'),prog=$('.prog'),mbar=$('#mbar');
-  var hero=$('#hero'),mask=$('#mask'),hp=$('.hp'),hcopy=$('.hcopy'),htop=$('.htop'),hend=$('.hend'),hshade=$('.hshade'),meas=$('#meas');
-  var tl=$('#tl'),rail=$('#railfill');
-  var G={};
-  function phone(){return innerWidth<640}
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var hd=$('#hd'),mbar=$('#mbar'),prog=$('.prog');
+  var heroIn=$('#heroIn'),heroImg=$('#heroImg'),letters=$$('#wm .l>span');
+  var tbl=$('#tbl'),board=$('#board'),disc=$('#disc'),ring=$('#ring'),plates=$$('.plate'),mid=$('#mid'),caps=$$('.cap'),steps=$$('.steps i');
+  var ghost=$('#ghost'),orb=$('#orb');
+
+  /* Reveal on scroll */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+  $$('.rv,.arch').forEach(function(el){io.observe(el)});
+
+  /* Count-up (real numbers only) */
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0);if(RM){return}var t0=null,D=1800;function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/D),v=to*(1-Math.pow(1-k,4));el.textContent=dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US');if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.6});
+  $$('[data-count]').forEach(function(el){cio.observe(el)});
+
+  /* Map pin pulse only while visible */
+  var map=$('#map');new IntersectionObserver(function(es){map.classList.toggle('play',es[0].isIntersecting)}).observe(map);
+
+  /* Branch switch + ticket print */
+  var B=[{n:'Warren Ave kitchen',a:'15010 W Warren Ave, Ste 111, Dearborn',o:'https://www.toasttab.com/local/order/altayeb-restaurant-dearborn-1510-w-warren-ave-st-111/r-6ee91a8e-6c63-4a1b-8e3d-730a3062835c',dd:1},{n:'Inkster Rd kitchen',a:'873 Inkster Rd, Garden City',o:'https://www.toasttab.com/local/order/altayeb-restaurant-garden-city-873-inkster-road',dd:0}];
+  var ticket=$('#ticket'),pill=$('#pill'),segB=$$('.seg button'),busy=0;
+  function placePill(i){var b=segB[i];pill.style.width=b.offsetWidth+'px';pill.style.transform='translateX('+(b.offsetLeft-4)+'px)'}
+  placePill(0);
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){ticket.classList.add('out')}},{threshold:.35}).observe($('.printer'));
+  segB.forEach(function(b,i){b.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true'||busy)return;segB.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});placePill(i);var d=B[i];$('#orderLink').href=d.o;$('#ddLink').style.display=d.dd?'':'none';
+    if(RM){$('#tkBranch').textContent=d.n;$('#tkAddr').textContent=d.a;return}
+    busy=1;ticket.classList.remove('out');setTimeout(function(){$('#tkBranch').textContent=d.n;$('#tkAddr').textContent=d.a;ticket.classList.add('out');setTimeout(function(){busy=0},900)},900)})});
+
+  /* Layout cache (read only on load/resize, never during scroll frames) */
+  var vw,vh,tTop,tH,dTop,dH,gTop,gH,docH,S,P,R,starts=[],ends=[],desk;
   function measure(){
-    mask.setAttribute('viewBox',phone()?'55 60 890 290':'0 0 1000 400');
-    mask.style.transform='none';
-    G.vh=innerHeight;G.heroTop=hero.offsetTop;G.heroH=hero.offsetHeight;
-    G.tlTop=tl.getBoundingClientRect().top+scrollY;G.tlH=tl.offsetHeight;
-    G.docH=document.documentElement.scrollHeight;
-    try{
-      if(!G.pt)G.pt=thick();
-      var m=meas.getScreenCTM(),r=mask.getBoundingClientRect();
-      mask.style.transformOrigin=(m.a*G.pt[0]+m.e-r.left)+'px '+(m.d*G.pt[1]+m.f-r.top)+'px';
-    }catch(_){}
-    tick=true;
+    vw=window.innerWidth;vh=window.innerHeight;desk=vw>=960;
+    var y=window.scrollY;
+    var r=tbl.getBoundingClientRect();tTop=r.top+y;tH=tbl.offsetHeight;
+    r=$('#dish').getBoundingClientRect();gTop=r.top+y;gH=r.height;
+    r=$('#dawn').getBoundingClientRect();dTop=r.top+y;dH=r.height;
+    docH=document.documentElement.scrollHeight;
+    S=desk?Math.min(vw*.5,vh*.86,760):Math.min(vw*.94,vh*.56,520);
+    P=S*.3;R=S*.31;
+    tbl.style.setProperty('--S',S+'px');tbl.style.setProperty('--P',P+'px');
+    if(!desk){tbl.style.setProperty('--cy',(vh*.36)+'px')}else{tbl.style.removeProperty('--cy')}
+    var dirs=[[-1,-1],[1,-1],[1,1],[-1,1]];
+    starts=dirs.map(function(d,i){return{x:d[0]*vw*.62,y:d[1]*vh*.7,r:(i%2?50:-50)}});
+    ends=[[-1,-1],[1,-1],[1,1],[-1,1]].map(function(d){return{x:d[0]*R*.86,y:d[1]*R*.86}});
+    placePill(segB.findIndex(function(b){return b.getAttribute('aria-pressed')==='true'}));
+    need=true;
   }
-  /* find the thickest point of a letter stroke, so the zoom flies through the letter */
-  function thick(){
-    var W=500,H=200,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
-    x.font='131px "Abril Fatface", Georgia, serif';x.textAlign='center';x.fillText('TAYEB',250,142.5);
-    var d=x.getImageData(0,0,W,H).data,D=new Float32Array(W*H),i,j,k,B=1e9,best=0;
-    for(i=0;i<W*H;i++)D[i]=d[i*4+3]>128?B:0;
-    for(j=1;j<H;j++)for(i=1;i<W-1;i++){k=j*W+i;if(D[k])D[k]=Math.min(D[k],D[k-1]+1,D[k-W]+1,D[k-W-1]+1.4,D[k-W+1]+1.4)}
-    for(j=H-2;j>=0;j--)for(i=W-2;i>0;i--){k=j*W+i;if(D[k])D[k]=Math.min(D[k],D[k+1]+1,D[k+W]+1,D[k+W+1]+1.4,D[k+W-1]+1.4)}
-    for(i=0;i<W*H;i++)if(D[i]<B&&D[i]>D[best])best=i;
-    return [(best%W)*2,Math.floor(best/W)*2];
+
+  if(RM){
+    measure();
+    plates.forEach(function(p,i){p.style.transform='translate('+ends[i].x+'px,'+ends[i].y+'px)'});
+    mid.classList.add('on');caps.forEach(function(c){c.classList.add('on')});
+    hd.classList.add('on');mbar.classList.add('on');
+    window.addEventListener('scroll',function(){hd.classList.toggle('on',true)},{passive:true});
+    window.addEventListener('resize',function(){measure();plates.forEach(function(p,i){p.style.transform='translate('+ends[i].x+'px,'+ends[i].y+'px)'})});
+    return;
   }
-  var tick=true;
-  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+
+  /* Visibility flags so loops only run on screen */
+  var vis={hero:true,tbl:false,dish:false,dawn:false};
+  var vio=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.dataset.v]=e.isIntersecting});need=true;kick()},{rootMargin:'10% 0px'});
+  $('.hero').dataset.v='hero';tbl.dataset.v='tbl';$('#dish').dataset.v='dish';$('#dawn').dataset.v='dawn';
+  [$('.hero'),tbl,$('#dish'),$('#dawn')].forEach(function(el){vio.observe(el)});
+
   function clamp(v){return v<0?0:v>1?1:v}
+  function eio(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  var sy=window.scrollY,tp=0,cp=0,lastCap=-1,need=true,running=false,heroDone=false,lastHd=null,lastBar=null;
+  setTimeout(function(){heroDone=true;need=true;kick()},2600);
+
   function frame(){
-    if(tick){
-      tick=false;
-      var y=scrollY;
-      nav.classList.toggle('on',y>40);
-      mbar.classList.toggle('on',y>G.vh*.6);
-      prog.style.transform='scaleX('+clamp(y/(G.docH-G.vh))+')';
-      if(!RM){
-        var p=clamp((y-G.heroTop)/(G.heroH-G.vh));
-        if(y<G.heroTop+G.heroH){
-          var e=ease(p),s=Math.exp(e*Math.log(phone()?55:70));
-          mask.style.transform='scale('+s+')';
-          mask.style.opacity=1-clamp((p-.62)/.22);
-          hp.style.transform='scale('+(1.18-.18*e)+')';
-          hcopy.style.opacity=1-clamp(p*4);
-          hcopy.style.transform='translateY('+(-40*clamp(p*4))+'px)';
-          htop.style.opacity=1-clamp(p*5);
-          hshade.style.opacity=clamp((p-.55)/.3);
-          var q=clamp((p-.78)/.18);
-          hend.style.opacity=q;hend.style.transform='translateY('+(24*(1-q))+'px)';
-        }
-        var t=clamp((y+G.vh*.6-G.tlTop)/G.tlH);
-        rail.style.transform='scaleY('+t+')';
-      }
+    running=false;
+    var y=sy;
+    /* header + bar + progress */
+    var on=y>40;if(on!==lastHd){hd.classList.toggle('on',on);lastHd=on}
+    var bar=y>vh*.5;if(bar!==lastBar){mbar.classList.toggle('on',bar);lastBar=bar}
+    prog.style.transform='scaleX('+(y/Math.max(1,docH-vh)).toFixed(4)+')';
+    /* hero: parallax + letters drift apart + content fades */
+    if(vis.hero){
+      var hp=clamp(y/vh);
+      heroImg.style.transform='translate3d(0,'+(y*.28).toFixed(1)+'px,0)';
+      if(heroDone){heroIn.style.opacity=(1-hp*1.3).toFixed(3);heroIn.style.transform='translate3d(0,'+(-y*.12).toFixed(1)+'px,0)'}
+      for(var i=0;i<letters.length;i++){letters[i].style.transform='translate3d('+((i-3)*hp*vw*.035).toFixed(1)+'px,0,0)'}
     }
-    requestAnimationFrame(frame);
+    /* table: smoothed progress */
+    var more=false;
+    if(vis.tbl){
+      tp=clamp((y-tTop)/Math.max(1,tH-vh));
+      cp+= (tp-cp)*.12; if(Math.abs(tp-cp)>.0005)more=true; else cp=tp;
+      for(var j=0;j<plates.length;j++){
+        var k=eio(clamp((cp-j*.09)/.5)),s=starts[j],e=ends[j];
+        var x=s.x+(e.x-s.x)*k,yy=s.y+(e.y-s.y)*k,rot=s.r*(1-k);
+        plates[j].style.transform='translate3d('+x.toFixed(1)+'px,'+yy.toFixed(1)+'px,0) rotate('+rot.toFixed(2)+'deg) scale('+(.7+.3*k).toFixed(3)+')';
+      }
+      disc.style.transform='rotate('+(cp*28).toFixed(2)+'deg) scale('+(.86+.14*eio(clamp(cp/.4))).toFixed(3)+')';
+      ring.style.transform='rotate('+(-cp*120).toFixed(2)+'deg)';
+      board.style.transform='rotate('+(cp*-14).toFixed(2)+'deg)';
+      mid.classList.toggle('on',cp>.72);
+      var ci=cp<.34?0:cp<.68?1:2;
+      if(ci!==lastCap){caps.forEach(function(c,n){c.classList.toggle('on',n===ci)});steps.forEach(function(s,n){s.classList.toggle('on',n<=ci)});lastCap=ci}
+    }
+    if(vis.dish){var gp=clamp((y+vh-gTop)/(gH+vh));ghost.style.transform='translate3d('+(-gp*40).toFixed(2)+'%,0,0)'}
+    if(vis.dawn){var dp=clamp((y+vh-dTop)/(dH+vh));orb.style.transform='translate3d(0,'+((1-dp)*60-30).toFixed(1)+'%,0) scale('+(.8+dp*.35).toFixed(3)+')'}
+    if(more)kick();
   }
-  addEventListener('scroll',function(){tick=true},{passive:true});
-  addEventListener('resize',function(){clearTimeout(G.rt);G.rt=setTimeout(measure,120)});
-  measure();
-  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){G.pt=0;measure()});
-  addEventListener('load',measure);
-  requestAnimationFrame(frame);
-
-  /* reveals */
-  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -12% 0px'});
-  document.querySelectorAll('.rv,.step,#slices').forEach(function(el){io.observe(el)});
-
-  /* Z3 slices */
-  var sl=$('#slices'),src=sl.getAttribute('data-src'),n=phone()?6:9;
-  for(var i=0;i<n;i++){var d=document.createElement('div');d.className='sl';d.style.transitionDelay=(i*70)+'ms';
-    var im=new Image();im.src=src;im.alt='';im.loading='lazy';im.style.width=(n*100)+'%';im.style.left=(-i*100)+'%';d.appendChild(im);sl.appendChild(d)}
-
-  /* W9 board */
-  var W=14,msgs=['RATED 4.6','1,388 REVIEWS','NYT BEST 50','IN THE U.S.','WARREN AVE','INKSTER RD','FATTEH','TAYEB = GOOD'];
-  var tiles=$('#tiles'),bf=$('#bfoot'),cells=[],cur=0,bt=null;
-  for(var k=0;k<W;k++){var t=document.createElement('div');t.className='tile';var sp=document.createElement('span');t.appendChild(sp);tiles.appendChild(t);cells.push(t)}
-  function pad(m){var l=Math.floor((W-m.length)/2);return (Array(l+1).join(' ')+m+Array(W+1).join(' ')).slice(0,W)}
-  function show(i,anim){cur=i;var s=pad(msgs[i]);
-    cells.forEach(function(c,j){var old=c.firstChild;if(old.textContent===s[j]&&anim)return;var sp=document.createElement('span');sp.textContent=s[j];
-      if(anim&&!RM){sp.className='flip';sp.style.animationDelay=(j*35)+'ms'}c.replaceChild(sp,old)});
-    [].forEach.call(bf.children,function(b,j){b.setAttribute('aria-pressed',j===i)})}
-  msgs.forEach(function(m,i){var b=document.createElement('button');b.textContent=m;b.tabIndex=-1;b.onclick=function(){show(i,true);restart()};bf.appendChild(b)});
-  function restart(){clearInterval(bt);if(!RM)bt=setInterval(function(){show((cur+1)%msgs.length,true)},3200)}
-  show(0,false);
-  new IntersectionObserver(function(en){if(en[0].isIntersecting){restart()}else{clearInterval(bt)}}).observe(tiles);
-
-  /* X5 spotlight */
-  var stage=$('#stage'),dark=$('#dark'),hint=$('#hint'),S={x:.5,y:.5,tx:.5,ty:.5,on:false,user:false,t0:performance.now()};
-  if(!FINE)hint.textContent='Drag your finger across the photo.';
-  function sp(e){var r=stage.getBoundingClientRect();S.tx=(e.clientX-r.left)/r.width;S.ty=(e.clientY-r.top)/r.height;S.user=true;S.last=performance.now()}
-  stage.addEventListener('pointermove',sp,{passive:true});
-  stage.addEventListener('pointerdown',sp,{passive:true});
-  function loop(now){
-    if(!S.on)return;
-    if(!S.user||now-S.last>2600){var t=(now-S.t0)/1000;S.tx=.5+.32*Math.sin(t*.45);S.ty=.5+.22*Math.sin(t*.7+1)}
-    S.x+=(S.tx-S.x)*.09;S.y+=(S.ty-S.y)*.09;
-    dark.style.transform='translate3d('+((S.x-.5)*100/3)+'%,'+((S.y-.5)*100/3)+'%,0)';
-    requestAnimationFrame(loop)}
-  if(!RM)new IntersectionObserver(function(en){var v=en[0].isIntersecting;if(v&&!S.on){S.on=true;requestAnimationFrame(loop)}else if(!v)S.on=false}).observe(stage);
-
-  /* Z5 swipe deck */
-  var deck=$('#deck'),picks=[],pk=$('#picks'),btns=$('#deckbtns'),order=[].slice.call(deck.children).map(function(c){return c.cloneNode(true)});
-  function top(){var c=deck.querySelectorAll('.card:not(.gone)');return c[c.length-1]}
-  function out(card,dir){if(!card)return;card.classList.add('gone');card.classList.remove('drag');
-    card.style.transform='translate3d('+(dir*140)+'%,'+(-6)+'%,0) rotate('+(dir*18)+'deg)';card.style.opacity=0;
-    if(dir>0)picks.push(card.getAttribute('data-name'));
-    setTimeout(function(){card.remove();if(!top())done()},480)}
-  function done(){var ol=$('#pickl');ol.innerHTML='';(picks.length?picks:['Nothing yet, go back for the fatteh']).forEach(function(p){var li=document.createElement('li');li.textContent=p;ol.appendChild(li)});
-    deck.style.display='none';btns.style.display='none';pk.classList.add('show')}
-  var D=null;
-  deck.addEventListener('pointerdown',function(e){var c=top();if(!c||e.target.closest('button'))return;D={c:c,x:e.clientX,y:e.clientY,dx:0,dy:0};c.classList.add('drag');c.setPointerCapture(e.pointerId)});
-  deck.addEventListener('pointermove',function(e){if(!D)return;D.dx=e.clientX-D.x;D.dy=e.clientY-D.y;
-    if(!D.raf)D.raf=requestAnimationFrame(function(){if(!D)return;D.raf=0;D.c.style.transform='translate3d('+D.dx+'px,'+(D.dy*.15)+'px,0) rotate('+(D.dx*.05)+'deg)';
-      var st=D.c.querySelectorAll('.stamp');st[0].style.opacity=Math.max(0,Math.min(1,D.dx/90));st[1].style.opacity=Math.max(0,Math.min(1,-D.dx/90))})},{passive:true});
-  function up(){if(!D)return;var c=D.c,dx=D.dx;D=null;if(Math.abs(dx)>95){out(c,dx>0?1:-1)}else{c.classList.remove('drag');c.style.transform='';c.querySelectorAll('.stamp').forEach(function(s){s.style.opacity=0})}}
-  deck.addEventListener('pointerup',up);deck.addEventListener('pointercancel',up);
-  $('#yes').onclick=function(){var c=top();if(c){c.querySelector('.stamp').style.opacity=1;out(c,1)}};
-  $('#no').onclick=function(){var c=top();if(c){c.querySelector('.stamp.no').style.opacity=1;out(c,-1)}};
-  $('#again').onclick=function(){picks=[];deck.innerHTML='';order.forEach(function(c){deck.appendChild(c.cloneNode(true))});deck.style.display='';btns.style.display='';pk.classList.remove('show')};
+  function kick(){if(!running){running=true;requestAnimationFrame(frame)}}
+  window.addEventListener('scroll',function(){sy=window.scrollY;kick()},{passive:true});
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){measure();kick()},120)},{passive:true});
+  window.addEventListener('load',function(){measure();kick()});
+  measure();kick();
 })();
 </script>
 <script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/altayeb-restaurant-dearborn-j91b"}' async src="https://gc.zgo.at/count.js"></script></body>
