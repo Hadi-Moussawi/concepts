@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentle Dental &amp; Invisalign Clinic — Dental clinic in Abu Dhabi</title>
+<meta name="description" content="Gentle Dental &amp; Invisalign Clinic in Al Bateen, Abu Dhabi: Invisalign, implants, whitening and family dentistry. Rated 4.8 on Google from 333 reviews.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Gentle Dental &amp; Invisalign Clinic — Abu Dhabi">
+<meta property="og:description" content="Confident smiles, gentle care. Rated 4.8 on Google · 333 reviews.">
+<meta property="og:image" content="img/1.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--surface:#f4f7f9;--ink:#13262b;--muted:#4b5f66;
+  --accent:#2f6f77;--accent-2:#5ea5ae;--accent-ink:#ffffff;--mint:#dff5ea;--line:#e1e8eb;
+  --overlay:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,30,34,.6));
+  --f-head:"Plus Jakarta Sans",system-ui,sans-serif;--f-body:"Inter",system-ui,sans-serif;
+  --t-hero:clamp(2.25rem,1.4rem + 3.6vw,4rem);--t-h2:clamp(1.75rem,1.3rem + 1.9vw,2.75rem);--t-body:clamp(1.0625rem,1rem + .2vw,1.125rem);
+  --lh-hero:1.1;--lh-body:1.65;--pad:clamp(4rem,2.8rem + 5vw,7rem);--gut:clamp(1.25rem,.8rem + 2vw,2.5rem);
+  --r-s:8px;--r-m:16px;--r-l:24px;--shadow:0 4px 20px rgba(15,40,60,.08);--shadow-2:0 14px 40px rgba(15,40,60,.14);
+  --ease:cubic-bezier(.25,.1,.25,1);--d-fast:200ms;--d-base:550ms;--d-slow:900ms;--stagger:80ms;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f-body);font-size:var(--t-body);line-height:var(--lh-body);color:var(--ink);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);font-weight:600;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font-size:13px;letter-spacing:.04em;font-weight:600;color:var(--accent);text-transform:uppercase}
+.sec{padding:var(--pad) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(2rem,1.5rem + 2vw,3.5rem)}
+.sec-head h2{font-size:var(--t-h2);margin:.5rem 0 .75rem}
+.sec-head p{color:var(--muted)}
+.ph{background:linear-gradient(135deg,#cfe6e8,#eef6f4 60%,#dff5ea)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.6rem;font:600 1rem/1 var(--f-body);padding:1rem 1.35rem;border-radius:10px;text-decoration:none;border:0;cursor:pointer;overflow:hidden;transition:transform var(--d-fast) var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--accent);color:var(--accent-ink)}
+.btn-p::before{content:"";position:absolute;inset:0;background:#245a61;transform:translateX(-101%);transition:transform var(--d-base) var(--ease)}
+.btn-p:hover::before{transform:none}
+.btn span,.btn svg{position:relative}
+.btn svg{width:18px;height:18px;transition:transform var(--d-fast) var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-o{background:#fff;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50}
+.hdr::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity var(--d-base) var(--ease)}
+.hdr.on::before{opacity:1}
+.hdr .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font-family:var(--f-head);font-weight:700;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--accent-2);display:grid;place-items:center;color:#fff;font-style:normal;font-size:.9rem}
+.nav{display:none;gap:1.75rem;font-weight:500;font-size:.95rem}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.hdr .btn{padding:.75rem 1rem;font-size:.92rem}
+/* hero */
+.hero{padding:120px 0 var(--pad);background:linear-gradient(180deg,var(--surface),#fff)}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:var(--t-hero);line-height:var(--lh-hero);margin:.9rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{color:var(--muted);max-width:34ch;font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.75rem 0}
+.ticks{list-style:none;display:grid;gap:.6rem;font-size:.98rem}
+.ticks li{display:flex;gap:.6rem;align-items:center}
+.ticks svg{flex:none;width:20px;height:20px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-img{border-radius:var(--r-l);aspect-ratio:4/5;overflow:hidden;box-shadow:var(--shadow-2)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.loaded .hero-img img{transform:scale(1)}
+.float{position:absolute;background:#fff;border-radius:var(--r-m);box-shadow:var(--shadow-2);padding:.85rem 1rem;font-size:.9rem;display:flex;gap:.7rem;align-items:center}
+.float b{font-family:var(--f-head);font-size:1.4rem}
+.f1{left:-.75rem;bottom:1.5rem}
+.f2{right:-.5rem;top:1.25rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#2fae6f;box-shadow:0 0 0 0 rgba(47,174,111,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(47,174,111,0)}100%{box-shadow:0 0 0 0 rgba(47,174,111,0)}}
+.stars{color:#e0a526;letter-spacing:1px}
+/* proof */
+.proof{background:var(--accent);color:#fff}
+.proof .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding-top:2.25rem;padding-bottom:2.25rem}
+.stat b{display:block;font-family:var(--f-head);font-size:clamp(1.8rem,1.4rem + 1.6vw,2.6rem);line-height:1}
+.stat span{font-size:.92rem;opacity:.9}
+/* bento */
+.bento{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+.tile{position:relative;border-radius:var(--r-l);overflow:hidden;min-height:200px;box-shadow:var(--shadow);transition:transform var(--d-base) var(--ease)}
+.tile:hover{transform:translateY(-4px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 400ms var(--ease)}
+.tile:hover img{transform:scale(1.05)}
+.tile .cap{position:absolute;inset:auto 0 0;padding:1.1rem 1.2rem;color:#fff;background:var(--overlay)}
+.tile h3{font-size:1.2rem}
+.tile p{font-size:.92rem;opacity:.92}
+.t-big{grid-column:1/-1;min-height:300px}
+.t-text{background:var(--mint);box-shadow:none;padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between}
+.t-text h3{font-size:1.35rem}
+.t-text p{color:var(--muted);font-size:.95rem}
+.pill{align-self:flex-start;display:inline-block;font-size:.8rem;font-weight:600;padding:.35rem .7rem;border-radius:99px;background:#fff;color:var(--accent)}
+/* booking wow */
+.book{background:var(--surface)}
+.book .wrap{display:grid;gap:2.5rem;align-items:start}
+.card{background:#fff;border-radius:var(--r-l);box-shadow:var(--shadow-2);padding:clamp(1.25rem,1rem + 1.5vw,2.25rem)}
+.card h3{font-size:1.1rem;margin:1.25rem 0 .65rem}
+.card h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{font:500 .95rem var(--f-body);padding:.7rem 1rem;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:background var(--d-fast) var(--ease),border-color var(--d-fast) var(--ease),color var(--d-fast) var(--ease)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.msg{margin-top:1.5rem;background:#e9f7ef;border-radius:var(--r-m);padding:1rem 1.1rem;font-size:.95rem;position:relative}
+.msg small{display:block;color:var(--muted);font-size:.8rem;margin-bottom:.3rem}
+.note{margin-top:.9rem;font-size:.88rem;color:var(--accent);min-height:1.4em;opacity:0;transition:opacity var(--d-base) var(--ease)}
+.note.show{opacity:1}
+.card .btn{width:100%;justify-content:center;margin-top:1rem}
+.steps-mini{list-style:none;display:grid;gap:1rem;margin-top:1.5rem}
+.steps-mini li{display:flex;gap:.9rem}
+.steps-mini b{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:grid;place-items:center;font-family:var(--f-head);color:var(--accent)}
+/* journey */
+.journey{position:relative;display:grid;gap:0;max-width:820px}
+.journey::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.jline{position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:var(--accent);transform-origin:top;transform:scaleY(0)}
+.step{position:relative;display:grid;grid-template-columns:48px 1fr;gap:1.25rem;padding:0 0 2.25rem}
+.step .n{width:48px;height:48px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--f-head);font-weight:700;color:var(--accent);position:relative;z-index:1;transition:border-color var(--d-base) var(--ease)}
+.step.lit .n{border-color:var(--accent)}
+.step h3{font-size:1.2rem;margin:.6rem 0 .3rem}
+.step p{color:var(--muted)}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;color:var(--muted);background:var(--surface);border-radius:99px;padding:.3rem .7rem;margin-bottom:1rem}
+/* doctors */
+.docs{display:grid;gap:1.25rem;grid-template-columns:1fr}
+.doc{display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;background:var(--surface);border-radius:var(--r-l);padding:1rem;transition:transform var(--d-base) var(--ease)}
+.doc:hover{transform:translateY(-4px)}
+.doc .pic{aspect-ratio:1;border-radius:var(--r-m);overflow:hidden}
+.doc .pic img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.doc h3{font-size:1.2rem}
+.doc .role{color:var(--accent);font-weight:600;font-size:.9rem}
+.doc .bio{color:#7a8a90;font-size:.9rem;font-style:italic;margin-top:.35rem}
+/* inside */
+.inside{display:grid;gap:1rem}
+.inside figure{border-radius:var(--r-l);overflow:hidden;position:relative}
+.inside img{width:100%;height:100%;object-fit:cover}
+.in-a{aspect-ratio:4/3}.in-b{aspect-ratio:4/3}
+.reveal-img{clip-path:inset(0 0 100% 0);transition:clip-path var(--d-slow) var(--ease)}
+.in>.reveal-img,.reveal-img.in{clip-path:inset(0 0 0 0)}
+.in>.reveal-img+.reveal-img{transition-delay:120ms}
+/* band */
+.band{background:linear-gradient(120deg,#2f6f77,#3d8890);color:#fff;border-radius:var(--r-l);padding:clamp(2rem,1.5rem + 3vw,4rem);display:grid;gap:1.5rem;align-items:center}
+.band h2{font-size:var(--t-h2)}
+.band p{opacity:.92}
+.band .btn-p{background:#fff;color:var(--accent)}
+.band .btn-p::before{background:var(--mint)}
+.band .btn-o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+/* visit */
+.visit{display:grid;gap:1.5rem}
+.map{position:relative;border-radius:var(--r-l);overflow:hidden;min-height:280px;background:#e8f1f2}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:52%;top:46%;width:22px;height:22px;border-radius:50% 50% 50% 0;background:var(--accent);transform:translate(-50%,-100%) rotate(-45deg);box-shadow:0 6px 14px rgba(47,111,119,.4)}
+.pin::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff}
+.ring{position:absolute;left:52%;top:46%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:2px solid var(--accent-2);opacity:0;animation:ring 2.8s var(--ease) infinite}
+@keyframes ring{0%{transform:scale(.3);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.maplabel{position:absolute;left:1rem;bottom:1rem;background:#fff;border-radius:var(--r-s);padding:.6rem .85rem;font-size:.88rem;box-shadow:var(--shadow)}
+.info{display:grid;gap:1.1rem;align-content:start}
+.info .row{display:flex;gap:.8rem;align-items:flex-start}
+.info svg{flex:none;width:22px;height:22px;color:var(--accent);margin-top:2px}
+.info a{font-weight:600;text-decoration-color:var(--accent-2);text-underline-offset:3px}
+.info small{display:block;color:var(--muted);font-size:.88rem}
+/* footer */
+footer{background:#13262b;color:#cfdcdf;padding:3.5rem 0 7rem;margin-top:var(--pad)}
+footer .wrap{display:grid;gap:2rem}
+footer .logo{height:44px;width:auto}
+footer a{color:#fff}
+.credit{font-size:.85rem;color:#9fb2b6;border-top:1px solid rgba(255,255,255,.12);padding-top:1.25rem}
+/* mobile bar */
+.mbar{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:.4rem;padding:.4rem;border-radius:99px;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow-2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:.4rem;padding:.8rem .5rem;border-radius:99px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--ink)}
+.mbar a.p{background:var(--accent);color:#fff}
+.mbar svg{width:18px;height:18px}
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity var(--d-base) var(--ease),transform var(--d-base) var(--ease);transition-delay:calc(var(--i,0) * var(--stagger))}
+.rv.in{opacity:1;transform:none}
+.h-in{opacity:0;transform:translateY(24px);transition:opacity 600ms var(--ease),transform 600ms var(--ease);transition-delay:calc(var(--i,0) * 80ms)}
+.loaded .h-in{opacity:1;transform:none}
+@media (min-width:640px){
+  .proof .wrap{grid-template-columns:repeat(4,1fr)}
+  .bento{grid-template-columns:repeat(3,1fr)}
+  .t-big{grid-column:span 2;grid-row:span 2;min-height:420px}
+  .docs{grid-template-columns:1fr 1fr;max-width:720px}
+  .doc{grid-template-columns:1fr;padding:1.1rem}
+  .doc .pic{aspect-ratio:4/5}
+  .inside{grid-template-columns:1.4fr 1fr}
+  .in-a{aspect-ratio:auto;min-height:340px}
+  .inside{max-height:460px}
+}
+@media (min-width:960px){
+  .nav{display:flex}
+  .hero .wrap{grid-template-columns:1fr 1fr;gap:4rem}
+  .hero{padding-top:150px}
+  .book .wrap{grid-template-columns:1fr 1.1fr;gap:4rem}
+  .band{grid-template-columns:1.4fr 1fr}
+  .band .cta{justify-content:flex-end;margin:0}
+  .visit{grid-template-columns:1.2fr 1fr;gap:3rem}
+  .mbar{display:none}
+  footer{padding-bottom:3.5rem}
+  footer .wrap{grid-template-columns:1.4fr 1fr 1fr}
+  .f1{left:-2rem}.f2{right:-1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.h-in{opacity:1;transform:none}
+  .reveal-img{clip-path:none}
+  .hero-img img{transform:none}
+  .jline{transform:scaleY(1)}
+}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Gentle Dental home"><i aria-hidden="true">G</i>Gentle Dental</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#treatments">Treatments</a><a href="#invisalign">Invisalign</a><a href="#doctors">Doctors</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-p" href="#book"><span>Book a visit</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow h-in" style="--i:0">Dental &amp; Invisalign clinic · Al Bateen, Abu Dhabi</p>
+      <h1 class="h-in" style="--i:1">Confident smiles, <em>gentle care</em></h1>
+      <p class="lead h-in" style="--i:2">Invisalign, implants, whitening and everyday dentistry for the whole family, in a calm villa clinic in Al Bateen.</p>
+      <div class="cta h-in" style="--i:3">
+        <a class="btn btn-p" href="#book"><span>Book an appointment</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-o" href="tel:+97126764642"><span>Call us</span></a>
+      </div>
+      <ul class="ticks h-in" style="--i:4">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Rated 4.8 on Google · 333 reviews</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Invisalign aligners and orthodontics</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Implants, Hollywood Smile and whitening</li>
+      </ul>
+    </div>
+    <div class="hero-media h-in" style="--i:2">
+      <div class="hero-img ph"><img src="img/1.webp" alt="Smiling patient at Gentle Dental Clinic" fetchpriority="high" width="800" height="1000"></div>
+      <div class="float f1"><span class="stars" aria-hidden="true">★★★★★</span><div><b>4.8</b> <small>on Google · 333 reviews</small></div></div>
+      <div class="float f2"><span class="dot" aria-hidden="true"></span>WhatsApp booking</div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div class="stat rv"><b data-count="4.8" data-dec="1">4.8</b><span>Google rating</span></div>
+    <div class="stat rv" style="--i:1"><b data-count="333">333</b><span>Google reviews</span></div>
+    <div class="stat rv" style="--i:2"><b>Villa 6</b><span>Al Bateen, Abu Dhabi</span></div>
+    <div class="stat rv" style="--i:3"><b>2</b><span>Doctors leading the clinic</span></div>
+  </div>
+</section>
+
+<section class="sec" id="treatments">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Our treatments</p>
+      <h2>Everything your smile needs, under one roof</h2>
+      <p>From a first check-up to a full smile makeover, each treatment starts with a calm, unhurried consultation.</p>
+    </div>
+    <div class="bento">
+      <article class="tile t-big ph rv"><img src="img/2.webp" alt="Hollywood Smile result" loading="lazy" width="900" height="900"><div class="cap"><h3>Hollywood Smile</h3><p>A brighter, even smile, planned with you tooth by tooth.</p></div></article>
+      <article class="tile ph rv" style="--i:1"><img src="img/3.webp" alt="Dental implants" loading="lazy" width="600" height="600"><div class="cap"><h3>Implants</h3><p>A lasting way to replace missing teeth.</p></div></article>
+      <article class="tile ph rv" style="--i:2"><img src="img/4.webp" alt="Zoom whitening" loading="lazy" width="600" height="600"><div class="cap"><h3>Zoom whitening</h3><p>Professional whitening for a brighter smile.</p></div></article>
+      <article class="tile ph rv" style="--i:3"><img src="img/5.webp" alt="Orthodontic treatment" loading="lazy" width="600" height="600"><div class="cap"><h3>Orthodontics</h3><p>Straighter teeth at any age.</p></div></article>
+      <article class="tile t-text rv" style="--i:4"><span class="pill">In our name</span><div><h3>Invisalign aligners</h3><p>Clear, removable aligners — see how the journey works below.</p></div></article>
+      <article class="tile t-text rv" style="--i:5;background:var(--surface)"><span class="pill">Family</span><div><h3>Check-ups &amp; cleaning</h3><p>Regular care for adults and children.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Book in a minute</p>
+      <h2 style="font-size:var(--t-h2);margin:.5rem 0 .75rem">Pick a treatment and a time — we'll confirm on WhatsApp</h2>
+      <p style="color:var(--muted)">No forms, no waiting on hold. Choose what you need, and the clinic replies to confirm your slot.</p>
+      <ol class="steps-mini">
+        <li><b>1</b><div>Choose your treatment and a day that suits you.</div></li>
+        <li><b>2</b><div>Your WhatsApp message writes itself.</div></li>
+        <li><b>3</b><div>The team confirms your appointment.</div></li>
+      </ol>
+    </div>
+    <div class="card rv" style="--i:1" aria-label="Booking preview">
+      <h3>Treatment</h3>
+      <div class="chips" data-group="t">
+        <button class="chip" aria-pressed="true">Check-up &amp; cleaning</button><button class="chip" aria-pressed="false">Invisalign consultation</button><button class="chip" aria-pressed="false">Whitening</button><button class="chip" aria-pressed="false">Implants</button>
+      </div>
+      <h3>Day</h3>
+      <div class="chips" data-group="d" id="days"></div>
+      <h3>Time</h3>
+      <div class="chips" data-group="h">
+        <button class="chip" aria-pressed="true">Morning</button><button class="chip" aria-pressed="false">Afternoon</button><button class="chip" aria-pressed="false">Evening</button>
+      </div>
+      <div class="msg" aria-live="polite"><small>Your WhatsApp message</small><span id="msg">Hello Gentle Dental, I'd like to book a check-up &amp; cleaning.</span></div>
+      <button class="btn btn-p" id="send" type="button"><span>Send on WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="note" id="note" role="status">This is a concept — bookings will work on your live site.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="invisalign">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Invisalign at Gentle Dental</p>
+      <h2>Your aligner journey in four steps</h2>
+      <p>Clear answers before you start, and check-ins all the way to your final smile.</p>
+    </div>
+    <span class="tag">Sample content — your details go here</span>
+    <div class="journey" id="journey">
+      <span class="jline" id="jline" aria-hidden="true"></span>
+      <div class="step"><span class="n">01</span><div><h3>Consultation &amp; scan</h3><p>We check your teeth and talk through what you'd like to change.</p></div></div>
+      <div class="step"><span class="n">02</span><div><h3>Your treatment plan</h3><p>See how your teeth will move, and how long it should take, before you commit.</p></div></div>
+      <div class="step"><span class="n">03</span><div><h3>Wear your aligners</h3><p>Switch to each new set at home, with clear instructions from your dentist.</p></div></div>
+      <div class="step"><span class="n">04</span><div><h3>Check-ins &amp; retainer</h3><p>Regular visits keep things on track, then a retainer keeps your new smile.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="doctors" style="background:#fff;padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Meet the doctors</p>
+      <h2>The doctors behind the clinic</h2>
+    </div>
+    <div class="docs">
+      <article class="doc rv"><div class="pic ph"><img src="img/6.jpg" alt="Dr. Rajbala Jaju" loading="lazy" width="500" height="600"></div><div><h3>Dr. Rajbala Jaju</h3><p class="role">Founder</p><p class="bio">Sample content — a short note on her experience and approach goes here.</p></div></article>
+      <article class="doc rv" style="--i:1"><div class="pic ph"><img src="img/7.jpg" alt="Dr. Kushal Jaju" loading="lazy" width="500" height="600"></div><div><h3>Dr. Kushal Jaju</h3><p class="role">CEO</p><p class="bio">Sample content — a short note on his experience and approach goes here.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Inside the clinic">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow">Inside the clinic</p><h2>Bright, calm and close to home</h2></div>
+    <div class="inside">
+      <figure class="in-a ph reveal-img"><img src="img/8.jpg" alt="Gentle Dental Clinic in Abu Dhabi" loading="lazy" width="900" height="675"></figure>
+      <figure class="in-b ph reveal-img"><img src="img/9.jpg" alt="Treatment room at Gentle Dental Clinic" loading="lazy" width="700" height="525"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-label="Book">
+  <div class="band rv">
+    <div><h2>Ready for your next check-up?</h2><p>Message us on WhatsApp or call — we'll find a time that works for you.</p></div>
+    <div class="cta">
+      <a class="btn btn-p" href="#book"><span>Book an appointment</span></a>
+      <a class="btn btn-o" href="https://wa.me/971556764642"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap visit">
+    <div class="map rv" aria-label="Stylised map of Al Bateen">
+      <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="400" fill="#e8f1f2"/><path d="M0 300 C150 260 260 330 600 250 L600 400 L0 400Z" fill="#cfe5e8"/><g stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-20 120 L640 200"/><path d="M300 -20 L330 420"/><path d="M80 -20 L160 420"/></g><g stroke="#fff" stroke-width="6" fill="none"><path d="M0 60 L600 90"/><path d="M450 0 L480 400"/></g></svg>
+      <span class="ring"></span><span class="pin"></span>
+      <div class="maplabel"><b>Villa 6, Al Bateen</b><br>Junction of Delma St</div>
+    </div>
+    <div class="info rv" style="--i:1">
+      <p class="eyebrow">Visit us</p>
+      <h2 style="font-size:var(--t-h2)">Find us in Al Bateen</h2>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div>Junction of Delma St, Villa No. 6, Street 32, Al Bateen, Abu Dhabi<small><a href="https://www.google.com/maps/search/?api=1&amp;query=Gentle+Dental+%26+Invisalign+Clinic+Abu+Dhabi">Get directions</a></small></div></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><a href="tel:+97126764642">+971 2 676 4642</a><small>Call the clinic</small></div></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><div><a href="https://wa.me/971556764642">+971 55 676 4642</a><small>WhatsApp</small></div></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 8l9 6 9-6"/></svg><div><a href="mailto:care@gdcabudhabi.ae">care@gdcabudhabi.ae</a><small>Email</small></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img class="logo" src="img/10.png" alt="Gentle Dental Care logo" loading="lazy" width="180" height="44"><p style="margin-top:1rem;max-width:36ch">Gentle Dental &amp; Invisalign Clinic — Villa No. 6, Al Bateen, Abu Dhabi.</p></div>
+    <div><p><a href="tel:+97126764642">+971 2 676 4642</a></p><p><a href="mailto:care@gdcabudhabi.ae">care@gdcabudhabi.ae</a></p></div>
+    <div><p><a href="https://www.instagram.com/gentledentalabudhabi">Instagram</a></p><p><a href="https://www.facebook.com/GentleDCAbuDhabi/">Facebook</a></p></div>
+    <p class="credit">Homepage concept by Hadi Moussawi · <a href="https://hadimoussawi.com/">hadimoussawi.com</a></p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="https://wa.me/971556764642"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a href="tel:+97126764642"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="p" href="#book">Book now</a>
+</nav>
+
+<script>
+(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(function(){document.body.classList.add('loaded')});
+  // header background
+  var hdr=document.getElementById('hdr'),ticking=false;
+  function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(function(){hdr.classList.toggle('on',window.scrollY>40);ticking=false;journey();})}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  // reveals + count-up
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');var b=t.querySelector('[data-count]');if(b&&!rm)count(b);io.unobserve(t)})},{threshold:.15});
+  document.querySelectorAll('.rv,.inside').forEach(function(el){io.observe(el)});
+  function count(el){var to=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1),e=1-Math.pow(1-p,3);el.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  // journey line
+  var J=document.getElementById('journey'),L=document.getElementById('jline'),steps=J.querySelectorAll('.step'),jOn=false;
+  new IntersectionObserver(function(es){jOn=es[0].isIntersecting;if(jOn)journey()}).observe(J);
+  function journey(){if(!jOn||rm)return;var r=J.getBoundingClientRect(),vh=window.innerHeight;var p=Math.max(0,Math.min(1,(vh*.6-r.top)/r.height));var tops=[];steps.forEach(function(s){tops.push(s.offsetTop/J.offsetHeight)});L.style.transform='scaleY('+p+')';steps.forEach(function(s,i){s.classList.toggle('lit',p>=tops[i])})}
+  if(rm)steps.forEach(function(s){s.classList.add('lit')});
+  // booking preview
+  var days=document.getElementById('days'),names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],d=new Date();
+  for(var i=1;i<=5;i++){var x=new Date(d.getTime()+i*864e5);var b=document.createElement('button');b.className='chip';b.setAttribute('aria-pressed',i===1?'true':'false');b.textContent=names[x.getDay()]+' '+x.getDate();days.appendChild(b)}
+  var msg=document.getElementById('msg');
+  function sel(g){var c=document.querySelector('[data-group="'+g+'"] [aria-pressed="true"]');return c?c.textContent:''}
+  function upd(){msg.textContent='Hello Gentle Dental, I\'d like to book '+sel('t').toLowerCase()+' on '+sel('d')+', '+sel('h').toLowerCase()+' if possible. Thank you!'}
+  document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var c=e.target.closest('.chip');if(!c)return;g.querySelectorAll('.chip').forEach(function(k){k.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed','true');upd()})});
+  upd();
+  document.getElementById('send').addEventListener('click',function(){document.getElementById('note').classList.add('show')});
+})();
+</script>
+<script data-goatcounter="https://hadi-concepts.goatcounter.com/count" data-goatcounter-settings='{"path":"/gdcabudhabi-ae-jw4l"}' async src="https://gc.zgo.at/count.js"></script></body>
+</html>
